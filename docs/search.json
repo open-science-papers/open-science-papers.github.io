@@ -151,7 +151,7 @@
     "href": "pt-autores.html#modelos-e-preparação-dos-arquivos",
     "title": "Instruções aos autores",
     "section": "Modelos e preparação dos arquivos",
-    "text": "Modelos e preparação dos arquivos\nWord e LaTeX são formatos igualmente aceitos; a escolha do formato não influencia a avaliação científica. Escolha a versão no idioma do manuscrito e adapte os títulos e seções à contribuição. Os arquivos preenchíveis são separados dos exemplos de formatação. Os modelos rc3 estão disponíveis para consulta; a adoção definitiva permanece sujeita à aprovação editorial.\n\n\nWord\nModelo em português\nModelo em inglês · Exemplo em PDF (PT) · Pacote completo\n\n\nLaTeX\nPacote com fontes PT/EN\nExemplo em PDF (PT) · Exemplo em PDF (EN)"
+    "text": "Modelos e preparação dos arquivos\nWord e LaTeX são formatos igualmente aceitos; a escolha do formato não influencia a avaliação científica. Escolha a versão no idioma do manuscrito e adapte os títulos e seções à contribuição. Os arquivos preenchíveis são separados dos exemplos de formatação. Os modelos estão disponíveis para consulta; a adoção definitiva permanece sujeita à aprovação editorial.\n\n\nWord\nModelo em português\nModelo em inglês · Exemplo em PDF (PT) · Exemplo em PDF (EN) · Pacote completo\n\n\nLaTeX\nPacote com fontes PT/EN\nExemplo em PDF (PT) · Exemplo em PDF (EN)"
   },
   {
     "objectID": "pt-autores.html#coleções-e-organização-científica",
@@ -298,7 +298,7 @@
     "href": "authors.html#templates-and-file-preparation",
     "title": "Instructions for authors",
     "section": "Templates and file preparation",
-    "text": "Templates and file preparation\nWord and LaTeX are equally accepted formats; format choice does not affect scientific assessment. Choose the version in the manuscript language and adapt headings and sections to the contribution. Editable templates are separate from formatting examples. The rc3 templates are available for consultation; final adoption remains subject to editorial approval.\n\n\nWord\nEnglish template\nPortuguese template · PDF example (EN) · Complete package\n\n\nLaTeX\nPT/EN source package\nPDF example (EN) · PDF example (PT)"
+    "text": "Templates and file preparation\nWord and LaTeX are equally accepted formats; format choice does not affect scientific assessment. Choose the version in the manuscript language and adapt headings and sections to the contribution. Editable templates are separate from formatting examples. The templates are available for consultation; final adoption remains subject to editorial approval.\n\n\nWord\nEnglish template\nPortuguese template · PDF example (EN) · PDF example (PT) · Complete package\n\n\nLaTeX\nPT/EN source package\nPDF example (EN) · PDF example (PT)"
   },
   {
     "objectID": "authors.html#collections-and-scientific-organization",

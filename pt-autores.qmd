@@ -17,20 +17,20 @@ O Open Science Papers (OSP) publica contribuições científicas independentes e
 
 ## Modelos e preparação dos arquivos
 
-Word e LaTeX são formatos igualmente aceitos; a escolha do formato não influencia a avaliação científica. Escolha a versão no idioma do manuscrito e adapte os títulos e seções à contribuição. Os arquivos preenchíveis são separados dos exemplos de formatação. Os modelos rc3 estão disponíveis para consulta; a adoção definitiva permanece sujeita à aprovação editorial.
+Word e LaTeX são formatos igualmente aceitos; a escolha do formato não influencia a avaliação científica. Escolha a versão no idioma do manuscrito e adapte os títulos e seções à contribuição. Os arquivos preenchíveis são separados dos exemplos de formatação. Os modelos estão disponíveis para consulta; a adoção definitiva permanece sujeita à aprovação editorial.
 
 ::: {.osp-grid}
 ::: {.osp-panel}
 ### Word
-[Modelo em português](downloads/OSP_Word_PT_v0.9-rc3.docx){.btn .btn-primary}
+[Modelo em português](downloads/OSP_Word_PT.docx){.btn .btn-primary}
 
-[Modelo em inglês](downloads/OSP_Word_EN_v0.9-rc3.docx) · [Exemplo em PDF (PT)](downloads/OSP_Word_Example_PT_v0.9-rc3.pdf) · [Pacote completo](downloads/OSP_Word_Submission_v0.9-rc3.zip)
+[Modelo em inglês](downloads/OSP_Word_EN.docx) · [Exemplo em PDF (PT)](downloads/OSP_Word_Example_PT.pdf) · [Exemplo em PDF (EN)](downloads/OSP_Word_Example_EN.pdf) · [Pacote completo](downloads/OSP_Word_Submission.zip)
 :::
 ::: {.osp-panel}
 ### LaTeX
-[Pacote com fontes PT/EN](downloads/OSP_LaTeX_Submission_v0.9-rc3.zip){.btn .btn-primary}
+[Pacote com fontes PT/EN](downloads/OSP_LaTeX_Submission.zip){.btn .btn-primary}
 
-[Exemplo em PDF (PT)](downloads/OSP_LaTeX_Example_PT_v0.9-rc3.pdf) · [Exemplo em PDF (EN)](downloads/OSP_LaTeX_Example_EN_v0.9-rc3.pdf)
+[Exemplo em PDF (PT)](downloads/OSP_LaTeX_Example_PT.pdf) · [Exemplo em PDF (EN)](downloads/OSP_LaTeX_Example_EN.pdf)
 :::
 :::
 

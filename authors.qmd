@@ -17,20 +17,20 @@ Open Science Papers (OSP) publishes independent, multidisciplinary scholarly con
 
 ## Templates and file preparation
 
-Word and LaTeX are equally accepted formats; format choice does not affect scientific assessment. Choose the version in the manuscript language and adapt headings and sections to the contribution. Editable templates are separate from formatting examples. The rc3 templates are available for consultation; final adoption remains subject to editorial approval.
+Word and LaTeX are equally accepted formats; format choice does not affect scientific assessment. Choose the version in the manuscript language and adapt headings and sections to the contribution. Editable templates are separate from formatting examples. The templates are available for consultation; final adoption remains subject to editorial approval.
 
 ::: {.osp-grid}
 ::: {.osp-panel}
 ### Word
-[English template](downloads/OSP_Word_EN_v0.9-rc3.docx){.btn .btn-primary}
+[English template](downloads/OSP_Word_EN.docx){.btn .btn-primary}
 
-[Portuguese template](downloads/OSP_Word_PT_v0.9-rc3.docx) · [PDF example (EN)](downloads/OSP_Word_Example_EN_v0.9-rc3.pdf) · [Complete package](downloads/OSP_Word_Submission_v0.9-rc3.zip)
+[Portuguese template](downloads/OSP_Word_PT.docx) · [PDF example (EN)](downloads/OSP_Word_Example_EN.pdf) · [PDF example (PT)](downloads/OSP_Word_Example_PT.pdf) · [Complete package](downloads/OSP_Word_Submission.zip)
 :::
 ::: {.osp-panel}
 ### LaTeX
-[PT/EN source package](downloads/OSP_LaTeX_Submission_v0.9-rc3.zip){.btn .btn-primary}
+[PT/EN source package](downloads/OSP_LaTeX_Submission.zip){.btn .btn-primary}
 
-[PDF example (EN)](downloads/OSP_LaTeX_Example_EN_v0.9-rc3.pdf) · [PDF example (PT)](downloads/OSP_LaTeX_Example_PT_v0.9-rc3.pdf)
+[PDF example (EN)](downloads/OSP_LaTeX_Example_EN.pdf) · [PDF example (PT)](downloads/OSP_LaTeX_Example_PT.pdf)
 :::
 :::
 
