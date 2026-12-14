@@ -43,12 +43,12 @@ Propose one [primary collection](collections.qmd) and adapt the manuscript struc
 | OpenSci-RP — Research Papers | Problem, background, study design or theoretical development, results, interpretation and conclusion. |
 | OpenSci-MN — Mathematical Notes | Definitions, assumptions, propositions, proofs, examples or counterexamples. |
 | OpenSci-MM — Methods & Models | Motivation, method, assumptions, properties, relevant assessment or application, limitations. |
-| OpenSci-RV — Review Articles | Objective, scope, sources and criteria suited to the review type, synthesis and gaps. |
+| OpenSci-RA — Review Articles | Objective, scope, sources and criteria suited to the review type, synthesis and gaps. |
 | OpenSci-RC — Critical Reviews | Full reference of the work, context, accurate summary, reasoned critique and relevant conflicts. |
 | OpenSci-BI — Biographies & Interviews | Context, sources, chronology or interview guide, analysis and specific permissions. |
 | OpenSci-DP — Data Papers | Provenance, collection, variables, units, curation, quality, access, license and limitations. |
 | OpenSci-ER — Educational Resources | Audience, learning objectives, content, activities and guidance for use. |
-| OpenSci-BK — Books & Monographs | Scope, audience, chapter organization, development, references and relevant materials. |
+| OpenSci-BM — Books & Monographs | Scope, audience, chapter organization, development, references and relevant materials. |
 
 The interview authorization form must be adopted before submissions to OpenSci-BI can open. Record permissions separately for identity, affiliation, recording, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires specific authorization. Signed records remain restricted. Interviews used as empirical research data belong in OpenSci-RP. See the [editorial policies](policies.qmd). Provide data, code and simulations when relevant to the contribution. Theoretical works and reviews should provide the evidence appropriate to their nature.
 
