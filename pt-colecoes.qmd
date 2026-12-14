@@ -77,4 +77,4 @@ Livros científicos, monografias, tratados e obras de referência.
 
 ## Classificação
 
-Artigos de revisão sintetizam literatura; resenhas críticas avaliam uma obra ou conjunto delimitado. Entrevistas biográficas pertencem a OSP-BI; entrevistas utilizadas como dados de pesquisa empírica pertencem a OSP-RP. Filosofia da ciência é área temática; pesquisa computacional é abordagem; relatórios técnicos são classificados pela contribuição. Working papers podem integrar o catálogo de [preprints](pt-preprints.qmd). Consulte as [políticas](pt.qmd) sobre permissões e ética em entrevistas.
+Artigos de revisão sintetizam literatura; resenhas críticas avaliam uma obra ou conjunto delimitado. Entrevistas biográficas pertencem a OSP-BI; entrevistas utilizadas como dados de pesquisa empírica pertencem a OSP-RP. Working papers podem integrar o catálogo de [preprints](pt-preprints.qmd). Consulte as [políticas](pt.qmd) sobre permissões e ética em entrevistas.

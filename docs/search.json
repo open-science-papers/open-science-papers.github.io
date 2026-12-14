@@ -56,6 +56,13 @@
     "text": "Infraestrutura\nO portal reúne publicações editoriais e um catálogo independente de preprints. Os registros científicos persistentes são hospedados no Zenodo. O OSP ainda não é um periódico indexado."
   },
   {
+    "objectID": "pt-sobre.html#editora",
+    "href": "pt-sobre.html#editora",
+    "title": "Sobre o OSP",
+    "section": "Editora",
+    "text": "Editora\nLLA Publishing é a marca editorial vinculada ao Open Science Papers."
+  },
+  {
     "objectID": "pt-sobre.html#contato",
     "href": "pt-sobre.html#contato",
     "title": "Sobre o OSP",
@@ -109,7 +116,7 @@
     "href": "pt-conselho.html#conselho-editorial",
     "title": "Conselho Editorial",
     "section": "Conselho Editorial",
-    "text": "Conselho Editorial\nO Conselho define políticas, indica revisores e toma decisões editoriais. O ingresso requer aceite expresso; nomes e afiliações são divulgados com autorização."
+    "text": "Conselho Editorial\nO Conselho define políticas, indica revisores e toma decisões editoriais. O ingresso requer aceite expresso; nomes e afiliações são divulgados com autorização.\n\nMaicon Nardino — Universidade Federal de Viçosa (UFV), Brasil.\nRodrigo Barros Rocha"
   },
   {
     "objectID": "pt-conselho.html#revisores",
@@ -221,7 +228,7 @@
     "href": "collections.html#classification",
     "title": "Editorial collections",
     "section": "Classification",
-    "text": "Classification\nReview Articles synthesize literature; Critical Reviews assess a specific work or defined set. Biographical interviews belong in OSP-BI; interviews used as empirical research data belong in OSP-RP. Philosophy of science is a subject area; computational research is an approach; technical reports are classified by contribution. Working papers may be listed as preprints. See policies for interview permissions and ethics."
+    "text": "Classification\nReview Articles synthesize literature; Critical Reviews assess a specific work or defined set. Biographical interviews belong in OSP-BI; interviews used as empirical research data belong in OSP-RP. Working papers may be listed as preprints. See policies for interview permissions and ethics."
   },
   {
     "objectID": "authors.html",
@@ -287,6 +294,13 @@
     "text": "Infrastructure\nThe website provides access to editorial publications and a separate preprint catalogue. Persistent scientific records are hosted in Zenodo. OSP is not currently an indexed journal."
   },
   {
+    "objectID": "about.html#publisher",
+    "href": "about.html#publisher",
+    "title": "About OSP",
+    "section": "Publisher",
+    "text": "Publisher\nLLA Publishing is the editorial brand associated with Open Science Papers."
+  },
+  {
     "objectID": "about.html#contact",
     "href": "about.html#contact",
     "title": "About OSP",
@@ -312,7 +326,7 @@
     "href": "board.html#editorial-board",
     "title": "Editorial Board",
     "section": "Editorial Board",
-    "text": "Editorial Board\nThe Board defines policies, appoints reviewers and makes editorial decisions. Membership requires express acceptance; names and affiliations are published with permission."
+    "text": "Editorial Board\nThe Board defines policies, appoints reviewers and makes editorial decisions. Membership requires express acceptance; names and affiliations are published with permission.\n\nMaicon Nardino — Universidade Federal de Viçosa (UFV), Brazil.\nRodrigo Barros Rocha"
   },
   {
     "objectID": "board.html#reviewers",
@@ -375,7 +389,7 @@
     "href": "pt-colecoes.html#classificação",
     "title": "Coleções editoriais",
     "section": "Classificação",
-    "text": "Classificação\nArtigos de revisão sintetizam literatura; resenhas críticas avaliam uma obra ou conjunto delimitado. Entrevistas biográficas pertencem a OSP-BI; entrevistas utilizadas como dados de pesquisa empírica pertencem a OSP-RP. Filosofia da ciência é área temática; pesquisa computacional é abordagem; relatórios técnicos são classificados pela contribuição. Working papers podem integrar o catálogo de preprints. Consulte as políticas sobre permissões e ética em entrevistas."
+    "text": "Classificação\nArtigos de revisão sintetizam literatura; resenhas críticas avaliam uma obra ou conjunto delimitado. Entrevistas biográficas pertencem a OSP-BI; entrevistas utilizadas como dados de pesquisa empírica pertencem a OSP-RP. Working papers podem integrar o catálogo de preprints. Consulte as políticas sobre permissões e ética em entrevistas."
   },
   {
     "objectID": "pt-estatisticas.html",

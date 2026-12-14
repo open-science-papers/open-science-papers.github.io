@@ -15,6 +15,9 @@ toc: false
 
 O Conselho define políticas, indica revisores e toma decisões editoriais. O ingresso requer aceite expresso; nomes e afiliações são divulgados com autorização.
 
+- **Maicon Nardino** — Universidade Federal de Viçosa (UFV), Brasil.
+- **Rodrigo Barros Rocha**
+
 ## Revisores
 
 Pesquisadores são convidados conforme competência e disponibilidade. Emitem pareceres fundamentados. As decisões editoriais cabem ao Conselho. O conselheiro que avaliar uma contribuição fica impedido de decidir o mesmo caso; seu parecer é identificado como interno.

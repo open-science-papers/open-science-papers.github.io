@@ -7,12 +7,23 @@ toc: false
 
 [English](index.qmd){.osp-language} · [Início](pt-inicio.qmd)
 
+::: {.osp-home-layout}
+::: {.osp-cover-panel}
+[![Capa do Open Science Papers — Interconexão do conhecimento](assets/osp-cover.jpg){.osp-cover}](assets/osp-cover.jpg)
+
+Capa oficial
+:::
 ::: {.osp-hero}
 ![Open Science Papers — Free, Independent, For All](assets/osp-logo.png){.osp-brand}
 
 O Open Science Papers (OSP) é uma iniciativa independente e multidisciplinar de publicação científica, dedicada ao conhecimento aberto, à liberdade acadêmica e à integridade científica.
 
 As publicações são disponibilizadas em fluxo contínuo. O OSP não cobra taxas de submissão ou publicação.
+
+::: {.osp-publisher}
+![](assets/lla-publishing.svg){.osp-publisher-mark fig-alt="LLA Publishing"}
+:::
+:::
 :::
 
 ## Explore o OSP

@@ -23,6 +23,10 @@ Matemática, estatística, ciências naturais e agrárias, humanidades e pesquis
 
 O portal reúne publicações editoriais e um catálogo independente de preprints. Os registros científicos persistentes são hospedados no [Zenodo](https://zenodo.org/communities/open-science-papers). O OSP ainda não é um periódico indexado.
 
+## Editora
+
+LLA Publishing é a marca editorial vinculada ao Open Science Papers.
+
 ## Contato
 
 [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com)

@@ -77,4 +77,4 @@ Scholarly books, monographs, treatises and reference works.
 
 ## Classification
 
-Review Articles synthesize literature; Critical Reviews assess a specific work or defined set. Biographical interviews belong in OSP-BI; interviews used as empirical research data belong in OSP-RP. Philosophy of science is a subject area; computational research is an approach; technical reports are classified by contribution. Working papers may be listed as [preprints](preprints.qmd). See [policies](policies.qmd) for interview permissions and ethics.
+Review Articles synthesize literature; Critical Reviews assess a specific work or defined set. Biographical interviews belong in OSP-BI; interviews used as empirical research data belong in OSP-RP. Working papers may be listed as [preprints](preprints.qmd). See [policies](policies.qmd) for interview permissions and ethics.

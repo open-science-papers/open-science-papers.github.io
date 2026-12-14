@@ -15,6 +15,9 @@ toc: false
 
 The Board defines policies, appoints reviewers and makes editorial decisions. Membership requires express acceptance; names and affiliations are published with permission.
 
+- **Maicon Nardino** — Universidade Federal de Viçosa (UFV), Brazil.
+- **Rodrigo Barros Rocha**
+
 ## Reviewers
 
 Researchers are invited according to their expertise and availability. They provide reasoned reports. Editorial decisions remain with the Board. A Board member who reviews a contribution may not decide the same case; their report is identified as internal.
