@@ -1,6 +1,6 @@
 ---
 title: "Instruções aos autores"
-description: "Modelos de manuscrito, requisitos e procedimentos editoriais."
+description: "Preparação, formatação e modelos de manuscrito."
 lang: pt-BR
 toc: true
 ---
@@ -8,40 +8,96 @@ toc: true
 [English](authors.qmd){.osp-language}
 
 ::: {.callout-important}
-As submissões editoriais estão fechadas. A abertura será anunciada aqui. Mantenha os manuscritos inéditos em acesso restrito. Não há taxas de submissão ou publicação.
+As submissões editoriais estão fechadas. Por enquanto, envie somente consultas.
 :::
 
-## Modelos de manuscrito
+## Escopo e condições de publicação
 
-Word e LaTeX são formatos igualmente aceitos. Os modelos e exemplos estão disponíveis para consulta; a adoção definitiva está pendente. Os exemplos ilustram a formatação.
+O Open Science Papers (OSP) publica contribuições científicas independentes e multidisciplinares, em fluxo contínuo. A leitura, a submissão e a publicação são gratuitas. **Não há taxas nem limites fixos de páginas ou palavras.** A extensão deve ser adequada ao conteúdo, com organização clara e apresentação legível. Casos especiais de formatação podem ser consultados com o editor-chefe, quando designado pelo Conselho Editorial; até essa designação, consulte o Conselho pelo [contato institucional](mailto:open.science.papers@gmail.com).
+
+## Modelos e preparação dos arquivos
+
+Os modelos Word e LaTeX possuem a mesma finalidade editorial. Escolha a versão no idioma do manuscrito e adapte os títulos e seções à contribuição. Os arquivos preenchíveis são separados dos exemplos de formatação. Os modelos rc3 estão disponíveis para consulta; a adoção definitiva permanece sujeita à aprovação editorial.
 
 ::: {.osp-grid}
 ::: {.osp-panel}
-### LaTeX
-[ZIP com fontes](downloads/OSP_LaTeX_Submission_v0.9-rc2.zip){.btn .btn-primary}
+### Word
+[Modelo em português](downloads/OSP_Word_PT_v0.9-rc3.docx){.btn .btn-primary}
 
-[Exemplo em PDF](downloads/OSP_LaTeX_Example_v0.9-rc2.pdf)
+[Modelo em inglês](downloads/OSP_Word_EN_v0.9-rc3.docx) · [Exemplo em PDF (PT)](downloads/OSP_Word_Example_PT_v0.9-rc3.pdf) · [Pacote completo](downloads/OSP_Word_Submission_v0.9-rc3.zip)
 :::
 ::: {.osp-panel}
-### Word
-[DOCX editável](downloads/OSP_Submission_Template_v0.9-rc2.docx){.btn .btn-primary}
+### LaTeX
+[Pacote com fontes PT/EN](downloads/OSP_LaTeX_Submission_v0.9-rc3.zip){.btn .btn-primary}
 
-[ZIP com instruções](downloads/OSP_Word_Submission_v0.9-rc2.zip) · [Exemplo em PDF](downloads/OSP_Word_Example_v0.9-rc2.pdf)
+[Exemplo em PDF (PT)](downloads/OSP_LaTeX_Example_PT_v0.9-rc3.pdf) · [Exemplo em PDF (EN)](downloads/OSP_LaTeX_Example_EN_v0.9-rc3.pdf)
 :::
 :::
 
-## Preparação do manuscrito
+## Coleções e organização científica
 
-Indique uma [coleção](pt-colecoes.qmd). Inclua título, nomes dos autores, afiliações autorizadas, ORCID quando disponível, autor correspondente, resumo, palavras-chave, manuscrito, referências e versão. Apresente hipóteses e demonstrações, delineamento e incerteza, ou escopo e critérios de seleção da revisão, conforme o trabalho. Dados, código e simulações são exigidos somente quando pertinentes.
+Indique uma [coleção principal](pt-colecoes.qmd). A organização abaixo é orientativa; não existe uma estrutura IMRaD obrigatória para todos os trabalhos.
 
-Confirme a concordância dos autores, contribuições, financiamento, conflitos, ética, direitos, licença proposta, disponibilidade de dados e código e uso substantivo de IA (ferramenta e finalidade). Substitua os campos de exemplo; o OSP atribui os identificadores editoriais, a modalidade de avaliação e o DOI durante a publicação.
+| Coleção | Elementos recomendados |
+|---|---|
+| OSP-RP — Artigos de pesquisa | Problema, fundamentação, desenho ou desenvolvimento teórico, resultados, interpretação e conclusão. |
+| OSP-MN — Notas matemáticas | Definições, hipóteses, proposições, demonstrações, exemplos ou contraexemplos. |
+| OSP-MM — Métodos e modelos | Motivação, método, pressupostos, propriedades, avaliação ou aplicação pertinente, limitações. |
+| OSP-RV — Artigos de revisão | Objetivo, escopo, fontes e critérios coerentes com o tipo de revisão, síntese e lacunas. |
+| OSP-RC — Resenhas críticas | Referência completa da obra, contexto, síntese fiel, análise argumentada e conflitos pertinentes. |
+| OSP-BI — Biografias e entrevistas | Contexto, fontes, cronologia ou roteiro, análise e permissões específicas. |
+| OSP-DP — Artigos de dados | Proveniência, coleta, variáveis, unidades, curadoria, qualidade, acesso, licença e limitações. |
+| OSP-ER — Recursos educacionais | Público, objetivos de aprendizagem, conteúdo, atividades e orientações de uso. |
+| OSP-BK — Livros e monografias | Escopo, público, organização em capítulos, desenvolvimento, referências e materiais pertinentes. |
 
-## Procedimento de submissão
+Para OSP-BI, a recepção depende da adoção do formulário de autorização F09. Registre separadamente as permissões para identidade, afiliação, gravação, transcrição, citações, fotografias, áudio e vídeo; eventual transcrição ou tradução por IA exige autorização específica. Os documentos assinados permanecem em acesso restrito. Entrevistas empregadas como dados de pesquisa empírica integram OSP-RP. Consulte as [políticas editoriais](pt.qmd). Dados, scripts e simulações são pertinentes apenas quando sustentam a contribuição; trabalhos teóricos e revisões não precisam criar materiais inexistentes.
 
-Após a abertura, envie para [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com), com assunto **OSP Submission — Título curto**, coleção proposta, tipo e versão. Envie PDF e ZIP das fontes editáveis para LaTeX, ou DOCX editável para Word, com material suplementar e declarações pertinentes. Limite: 20 MB por mensagem. Solicite transferência com acesso restrito para arquivos maiores. Mantenha materiais sensíveis ou confidenciais fora do e-mail e de links públicos.
+## Formatação do manuscrito
 
-## Avaliação e publicação
+| Elemento | Padrão recomendado |
+|---|---|
+| Página | A4, uma coluna, margens de 2,5 cm. |
+| Texto | Fonte serifada legível, 11 pt, entrelinha confortável; use os estilos do modelo. |
+| Título | Informativo e conciso; sem abreviaturas desnecessárias. |
+| Autoria | Nome completo, afiliação autorizada, ORCID quando disponível e e-mail do correspondente. |
+| Resumo e palavras-chave | Síntese autônoma da contribuição; termos específicos para recuperação bibliográfica. |
+| Seções | Hierarquia consistente; numeração quando útil. |
+| Notação e unidades | Símbolos definidos na primeira ocorrência; unidades SI quando apropriadas; precisão numérica coerente. |
+| Referências | Estilo científico consistente, preferencialmente autor-data; DOI ou URL persistente quando disponível. |
 
-Todos os autores devem autorizar expressamente a assistência editorial por IA para cada versão submetida, antes do processamento, após conhecer as condições da ferramenta e de privacidade. Os autores aprovam mudanças substantivas e a versão final; a responsabilidade permanece com editores e revisores humanos. Entrevistas exigem as permissões e salvaguardas éticas aplicáveis.
+Preserve a identidade do modelo sem atribuir ao manuscrito código editorial OSP, DOI de publicação, aceite ou modalidade de avaliação. Esses elementos são atribuídos ou verificados na produção editorial. Utilize o mesmo padrão de idioma, abreviaturas, separadores decimais e notação ao longo do texto.
 
-Consulte as [políticas editoriais](pt.qmd) sobre avaliação, publicação, licenciamento e privacidade.
+## Equações, tabelas e figuras
+
+- Equações editáveis no Word ou em LaTeX; numere as que forem citadas. Defina símbolos, operadores e índices. Use ambientes de teorema e demonstração quando pertinentes.
+- Tabelas editáveis, numeradas e citadas no texto. Título acima, notas e unidades claras, sem linhas verticais desnecessárias. Evite duplicar resultados no texto e nas tabelas.
+- Figuras numeradas, citadas e acompanhadas de legenda autônoma abaixo da imagem. Prefira arquivos vetoriais para gráficos e diagramas; imagens raster com resolução suficiente para o tamanho final (300 dpi como referência prática). Inclua texto alternativo ou descrição equivalente e não dependa somente da cor para comunicar diferenças.
+- Posicione figuras e tabelas próximas à primeira menção quando isso favorecer a leitura. Forneça arquivos originais editáveis ou de alta qualidade quando pertinentes.
+
+## Referências e materiais suplementares
+
+Confira a correspondência entre citações e referências e a exatidão de autores, títulos, datas e identificadores. Cite também conjuntos de dados, software e versões utilizados. Material suplementar deve ser identificado no texto e entregue em arquivos claros e organizados. Demonstrações extensas, resultados adicionais, dados e códigos podem permanecer no suplemento quando isso preservar a compreensão do texto principal. Inclua instruções de reprodução e restrições de acesso quando aplicáveis. Não envie credenciais, dados identificáveis ou materiais privados por canais públicos.
+
+## Declarações dos autores
+
+Inclua, conforme a contribuição, autoria e contribuições (CRediT é uma opção), financiamento, conflitos de interesse, ética e consentimento, disponibilidade de dados e código, direitos de terceiros, licença proposta (CC BY 4.0 é preferencial para textos quando os direitos permitirem), uso substantivo de IA e agradecimentos. Quando algo não se aplicar, indique isso de forma verdadeira. Todos os autores devem concordar com a submissão e aprovar a versão final.
+
+O uso substantivo de IA deve identificar ferramenta, finalidade, alcance e verificação humana. A assistência editorial por IA depende de autorização expressa e informada de todos os autores para cada versão, antes do processamento, conforme as condições de privacidade e da ferramenta. Pessoas permanecem responsáveis pela autoria, avaliação e decisão editorial. Consulte as [políticas editoriais](pt.qmd) para as regras completas.
+
+## Submissão e avaliação editorial
+
+**As submissões estão fechadas.** Após a abertura oficial, envie a mensagem para [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com), com assunto `OSP Submission — Título curto`, coleção proposta, tipo de contribuição e versão. Para Word, envie DOCX editável (PDF adicional se necessário para conferir a apresentação); para LaTeX, PDF compilado e ZIP das fontes editáveis, incluindo bibliografia e figuras necessárias. Anexe suplementos e declarações pertinentes. O limite operacional de 20 MB por mensagem refere-se ao transporte de arquivos, não à extensão científica; para arquivos maiores, solicite transferência nominal restrita. Enquanto o recebimento estiver fechado, encaminhe somente consultas.
+
+A triagem, a verificação técnica e a revisão independente são procedimentos distintos. A modalidade efetivamente realizada será identificada conforme as [políticas editoriais](pt.qmd). A liberação requer decisão editorial, aprovação final autoral, conferência técnica e registro do DOI. A listagem de preprints é um [fluxo separado](pt-preprints.qmd).
+
+## Checklist de preparação
+
+- [ ] Coleção proposta, título, autoria, afiliações, correspondente, resumo e palavras-chave.
+- [ ] Estrutura, notação, equações, figuras, tabelas e referências conferidas.
+- [ ] Declarações verdadeiras, permissões e concordância dos autores registradas.
+- [ ] Fontes editáveis e suplementos pertinentes organizados; acesso e licenças identificados.
+- [ ] Arquivos conferidos, sem exemplos residuais ou identificadores editoriais inventados.
+
+## Contato
+
+Dúvidas sobre formatação, casos especiais ou preparação: [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com).

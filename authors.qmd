@@ -1,6 +1,6 @@
 ---
 title: "Instructions for authors"
-description: "Manuscript templates, submission requirements and editorial procedures."
+description: "Manuscript preparation, formatting and templates."
 lang: en
 toc: true
 ---
@@ -8,40 +8,96 @@ toc: true
 [Português](pt-autores.qmd){.osp-language}
 
 ::: {.callout-important}
-Editorial submissions are closed. The opening will be announced here. Please keep unpublished manuscripts private. There are no submission or publication fees.
+Editorial submissions are closed. For now, send inquiries only.
 :::
 
-## Manuscript templates
+## Scope and publishing conditions
 
-Word and LaTeX are equally accepted formats. The templates and examples are available for consultation; final adoption is pending. Examples illustrate formatting.
+Open Science Papers (OSP) publishes independent, multidisciplinary scholarly contributions on a continuous basis. Reading, submission and publication are free of charge. **There are no fees or fixed page or word limits.** Length should suit the content, with clear organization and readable presentation. Special formatting cases may be discussed with the Editor-in-Chief when designated by the Editorial Board; until such designation, contact the Board through the [institutional email](mailto:open.science.papers@gmail.com).
+
+## Templates and file preparation
+
+Word and LaTeX templates serve the same editorial purpose. Choose the version in the manuscript language and adapt headings and sections to the contribution. Editable templates are separate from formatting examples. The rc3 templates are available for consultation; final adoption remains subject to editorial approval.
 
 ::: {.osp-grid}
 ::: {.osp-panel}
-### LaTeX
-[Source ZIP](downloads/OSP_LaTeX_Submission_v0.9-rc2.zip){.btn .btn-primary}
+### Word
+[English template](downloads/OSP_Word_EN_v0.9-rc3.docx){.btn .btn-primary}
 
-[Example PDF](downloads/OSP_LaTeX_Example_v0.9-rc2.pdf)
+[Portuguese template](downloads/OSP_Word_PT_v0.9-rc3.docx) · [PDF example (EN)](downloads/OSP_Word_Example_EN_v0.9-rc3.pdf) · [Complete package](downloads/OSP_Word_Submission_v0.9-rc3.zip)
 :::
 ::: {.osp-panel}
-### Word
-[Editable DOCX](downloads/OSP_Submission_Template_v0.9-rc2.docx){.btn .btn-primary}
+### LaTeX
+[PT/EN source package](downloads/OSP_LaTeX_Submission_v0.9-rc3.zip){.btn .btn-primary}
 
-[ZIP with instructions](downloads/OSP_Word_Submission_v0.9-rc2.zip) · [Example PDF](downloads/OSP_Word_Example_v0.9-rc2.pdf)
+[PDF example (EN)](downloads/OSP_LaTeX_Example_EN_v0.9-rc3.pdf) · [PDF example (PT)](downloads/OSP_LaTeX_Example_PT_v0.9-rc3.pdf)
 :::
 :::
 
-## Prepare the manuscript
+## Collections and scientific organization
 
-Propose one [collection](collections.qmd). Include title, author names, authorized affiliations, ORCID where available, corresponding author, abstract, keywords, manuscript, references and version. Present assumptions and proofs, study design and uncertainty, or review scope and selection criteria as appropriate. Data, code and simulations are required only when relevant.
+Propose one [primary collection](collections.qmd). The following organization is guidance; a single IMRaD structure is not mandatory for all contributions.
 
-Confirm all authors’ agreement, contributions, funding, conflicts, ethics, rights, proposed license, data and code availability, and substantive AI use (tool and purpose). Replace template placeholders; OSP assigns editorial identifiers, assessment status and DOI during publication.
+| Collection | Recommended elements |
+|---|---|
+| OSP-RP — Research Papers | Problem, background, study design or theoretical development, results, interpretation and conclusion. |
+| OSP-MN — Mathematical Notes | Definitions, assumptions, propositions, proofs, examples or counterexamples. |
+| OSP-MM — Methods & Models | Motivation, method, assumptions, properties, relevant assessment or application, limitations. |
+| OSP-RV — Review Articles | Objective, scope, sources and criteria suited to the review type, synthesis and gaps. |
+| OSP-RC — Critical Reviews | Full reference of the work, context, accurate summary, reasoned critique and relevant conflicts. |
+| OSP-BI — Biographies & Interviews | Context, sources, chronology or interview guide, analysis and specific permissions. |
+| OSP-DP — Data Papers | Provenance, collection, variables, units, curation, quality, access, license and limitations. |
+| OSP-ER — Educational Resources | Audience, learning objectives, content, activities and guidance for use. |
+| OSP-BK — Books & Monographs | Scope, audience, chapter organization, development, references and relevant materials. |
 
-## Submission procedure
+For OSP-BI, intake depends on adoption of the F09 authorization form. Record permissions separately for identity, affiliation, recording, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires specific authorization. Signed records remain restricted. Interviews used as empirical research data belong in OSP-RP. See the [editorial policies](policies.qmd). Data, scripts and simulations are relevant only when they support the contribution; theoretical works and reviews need not create nonexistent materials.
 
-After opening, email [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com) with subject **OSP Submission — Short title**, proposed collection, contribution type and version. Send PDF and editable source ZIP for LaTeX, or editable DOCX for Word, with relevant supplementary materials and declarations. Limit: 20 MB per message. Request a restricted transfer for larger files. Keep sensitive or confidential material out of email and public links.
+## Manuscript formatting
 
-## Assessment and publication
+| Element | Recommended standard |
+|---|---|
+| Page | A4, single column, 2.5 cm margins. |
+| Text | Readable serif typeface, 11 pt, comfortable line spacing; use the template styles. |
+| Title | Informative and concise; avoid unnecessary abbreviations. |
+| Authorship | Full name, authorized affiliation, ORCID when available and corresponding author email. |
+| Abstract and keywords | Self-contained summary of the contribution; specific terms for bibliographic retrieval. |
+| Sections | Consistent hierarchy; numbering where useful. |
+| Notation and units | Define symbols at first use; SI units where appropriate; consistent numerical precision. |
+| References | Consistent scholarly style, preferably author–date; DOI or persistent URL when available. |
 
-All authors must expressly authorize editorial AI assistance for each submitted version before processing, after reviewing the tool and privacy conditions. Authors approve substantive changes and the final version; human editors and reviewers retain responsibility. Interviews require the applicable permissions and research-ethics safeguards.
+Preserve the template identity without assigning an OSP publication code, publication DOI, acceptance or assessment mode to the submission. These elements are assigned or verified during editorial production. Use consistent language conventions, abbreviations, decimal separators and notation throughout.
 
-See [editorial policies](policies.qmd) for assessment, publication, licensing and privacy.
+## Equations, tables and figures
+
+- Use editable equations in Word or LaTeX; number equations cited in the text. Define symbols, operators and indices. Use theorem and proof environments where relevant.
+- Provide editable, numbered tables cited in the text. Place titles above, define notes and units, and avoid unnecessary vertical rules. Avoid duplicating results in prose and tables.
+- Number figures, cite them in the text and place self-contained captions below. Prefer vector files for plots and diagrams; use raster images of adequate resolution at their final size (300 dpi as a practical reference). Include alternative text or an equivalent description and do not rely solely on color to communicate differences.
+- Place figures and tables near their first mention when this aids reading. Supply original editable or high-quality files where relevant.
+
+## References and supplementary materials
+
+Check correspondence between citations and references and the accuracy of authors, titles, dates and identifiers. Cite datasets, software and versions used. Identify supplementary materials in the text and provide clearly organized files. Extended proofs, additional results, data and code may be placed in supplements when this preserves the intelligibility of the main text. Include reproduction instructions and access restrictions where applicable. Do not send credentials, identifiable data or private materials through public channels.
+
+## Author declarations
+
+Include, as appropriate to the contribution, authorship and contributions (CRediT is an option), funding, competing interests, ethics and consent, data and code availability, third-party rights, proposed license (CC BY 4.0 is preferred for texts where rights permit), substantive AI use and acknowledgments. Where an item does not apply, state this truthfully. All authors must agree to submission and approve the final version.
+
+Substantive AI use must identify the tool, purpose, scope and human verification. Editorial AI assistance requires express and informed authorization from all authors for each version before processing, subject to the tool and privacy conditions. Humans remain responsible for authorship, assessment and editorial decisions. See the [editorial policies](policies.qmd) for the full rules.
+
+## Submission and editorial assessment
+
+**Submissions are closed.** After official opening, email [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com) with subject `OSP Submission — Short title`, proposed collection, contribution type and version. For Word, provide editable DOCX (an additional PDF if needed to check layout); for LaTeX, provide a compiled PDF and editable source ZIP, including the necessary bibliography and figures. Attach relevant supplements and declarations. The operational 20 MB limit per message concerns file transfer, not scholarly length; request named restricted transfer for larger files. While intake remains closed, send inquiries only.
+
+Screening, technical verification and independent peer review are distinct procedures. The actual assessment mode will be identified according to the [editorial policies](policies.qmd). Release requires an editorial decision, final author approval, technical clearance and DOI registration. Preprint listing is a [separate workflow](preprints.qmd).
+
+## Preparation checklist
+
+- [ ] Proposed collection, title, authors, affiliations, corresponding author, abstract and keywords.
+- [ ] Structure, notation, equations, figures, tables and references checked.
+- [ ] Truthful declarations, permissions and author agreement recorded.
+- [ ] Editable sources and relevant supplements organized; access and licenses identified.
+- [ ] Files checked, with no residual examples or invented editorial identifiers.
+
+## Contact
+
+Questions about formatting, special cases or manuscript preparation: [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com).
