@@ -45,7 +45,7 @@ website:
     right: '[Contact](mailto:open.science.papers@gmail.com)'
   search: true
   site-url: https://open-science-papers.github.io/
-  favicon: assets/favicon.png
+  favicon: assets/osp-favicon.png
   open-graph:
     image: assets/osp-logo.png
     image-alt: Open Science Papers — Free, Independent, For All
