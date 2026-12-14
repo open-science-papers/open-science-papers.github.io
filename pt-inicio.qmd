@@ -7,24 +7,28 @@ toc: false
 
 [English](index.qmd){.osp-language} · [Início](pt-inicio.qmd)
 
-::: {.osp-home-layout}
-::: {.osp-cover-panel}
-[![Capa do Open Science Papers — Interconexão do conhecimento](assets/osp-cover.jpg){.osp-cover}](assets/osp-cover.jpg)
+```{=html}
+<div class="osp-front">
+<div class="osp-facts" role="group" aria-label="Informações institucionais">
+<a class="osp-fact" href="pt-colecoes.html"><strong>9</strong><span>Coleções</span></a>
+<a class="osp-fact" href="index.html"><strong>2</strong><span>Idiomas</span></a>
+<a class="osp-fact" href="pt-sobre.html"><strong>Contínuo</strong><span>Fluxo de publicação</span></a>
+<a class="osp-fact" href="pt-autores.html"><strong>0</strong><span>Taxas</span></a>
+</div>
 
-Capa oficial
-:::
-::: {.osp-hero}
-![Open Science Papers — Free, Independent, For All](assets/osp-logo.png){.osp-brand}
-
-O Open Science Papers (OSP) é uma iniciativa independente e multidisciplinar de publicação científica, dedicada ao conhecimento aberto, à liberdade acadêmica e à integridade científica.
-
-As publicações são disponibilizadas em fluxo contínuo. O OSP não cobra taxas de submissão ou publicação.
-
-::: {.osp-publisher}
-![](assets/lla-publishing.svg){.osp-publisher-mark fig-alt="LLA Publishing"}
-:::
-:::
-:::
+<div class="osp-home-layout">
+<div class="osp-cover-panel"><a href="assets/osp-cover.jpg" aria-label="Capa oficial do Open Science Papers"><img src="assets/osp-cover.jpg" class="osp-cover" alt="Capa oficial do Open Science Papers" width="848" height="1200"></a></div>
+<div class="osp-home-copy">
+<img src="assets/osp-logo.png" class="osp-brand" alt="Open Science Papers — Free, Independent, For All">
+<p>O Open Science Papers (OSP) é uma iniciativa independente e multidisciplinar de publicação científica, dedicada ao conhecimento aberto, à liberdade acadêmica e à integridade científica.</p>
+<p>As publicações são disponibilizadas em fluxo contínuo. O OSP não cobra taxas de submissão ou publicação.</p>
+<div class="osp-home-actions"><a href="pt-autores.html">Instruções aos autores</a><a href="pt-estatisticas.html">Estatísticas</a></div>
+<div class="osp-publisher"><img src="assets/lla-publishing.svg" class="osp-publisher-mark" alt="LLA Publishing"></div>
+</div>
+</div>
+<div class="osp-closed"><strong>Submissões editoriais fechadas.</strong> A abertura será anunciada neste portal.</div>
+</div>
+```
 
 ## Explore o OSP
 
@@ -46,5 +50,3 @@ Nove tipos de contribuição científica.
 Orientações de submissão e modelos de manuscrito.
 :::
 :::
-
-**As submissões editoriais estão fechadas.** A abertura será anunciada neste portal.

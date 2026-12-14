@@ -7,24 +7,28 @@ toc: false
 
 [Português](pt-inicio.qmd){.osp-language}
 
-::: {.osp-home-layout}
-::: {.osp-cover-panel}
-[![Open Science Papers cover — Interconnection of knowledge](assets/osp-cover.jpg){.osp-cover}](assets/osp-cover.jpg)
+```{=html}
+<div class="osp-front">
+<div class="osp-facts" role="group" aria-label="Institutional information">
+<a class="osp-fact" href="collections.html"><strong>9</strong><span>Collections</span></a>
+<a class="osp-fact" href="pt-inicio.html"><strong>2</strong><span>Languages</span></a>
+<a class="osp-fact" href="about.html"><strong>Continuous</strong><span>Publication model</span></a>
+<a class="osp-fact" href="authors.html"><strong>0</strong><span>Fees</span></a>
+</div>
 
-Official cover
-:::
-::: {.osp-hero}
-![Open Science Papers — Free, Independent, For All](assets/osp-logo.png){.osp-brand}
-
-Open Science Papers (OSP) is an independent, multidisciplinary scientific publishing initiative dedicated to open knowledge, academic freedom and scientific integrity.
-
-Publications are released continuously. OSP charges no submission or publication fees.
-
-::: {.osp-publisher}
-![](assets/lla-publishing.svg){.osp-publisher-mark fig-alt="LLA Publishing"}
-:::
-:::
-:::
+<div class="osp-home-layout">
+<div class="osp-cover-panel"><a href="assets/osp-cover.jpg" aria-label="Open Science Papers official cover"><img src="assets/osp-cover.jpg" class="osp-cover" alt="Open Science Papers official cover" width="848" height="1200"></a></div>
+<div class="osp-home-copy">
+<img src="assets/osp-logo.png" class="osp-brand" alt="Open Science Papers — Free, Independent, For All">
+<p>Open Science Papers (OSP) is an independent, multidisciplinary scientific publishing initiative dedicated to open knowledge, academic freedom and scientific integrity.</p>
+<p>Publications are released continuously. OSP charges no submission or publication fees.</p>
+<div class="osp-home-actions"><a href="authors.html">Guide for authors</a><a href="statistics.html">Statistics</a></div>
+<div class="osp-publisher"><img src="assets/lla-publishing.svg" class="osp-publisher-mark" alt="LLA Publishing"></div>
+</div>
+</div>
+<div class="osp-closed"><strong>Editorial submissions closed.</strong> Opening will be announced on this website.</div>
+</div>
+```
 
 ## Explore OSP
 
@@ -46,5 +50,3 @@ Nine types of scholarly contribution.
 Submission guidance and manuscript templates.
 :::
 :::
-
-**Editorial submissions are closed.** Opening will be announced on this website.
