@@ -76,14 +76,29 @@ h1,h2,h3 { color:var(--osp-ink); } a { color:#11675d; }
 .navbar .osp-lang-switch {border:1px solid #ffffff70;border-radius:4px;padding:.35rem .8rem!important;white-space:nowrap;display:inline-block;}
 .navbar .osp-lang-switch:hover,.navbar .osp-lang-switch:focus-visible {background:#ffffff20;color:#fff!important;}
 
-/* Authors2: justified continuous prose; retain natural alignment of interface elements. */
-@media (min-width: 700px) {
-  main.content > p, main.content > section > p, main.content section section > p, main.content .osp-home-copy > p { text-align:justify; hyphens:auto; }
-  main.content p:has(> a.osp-language), main.content .osp-panel p, main.content .callout p, main.content .osp-record p { text-align:start; hyphens:manual; }
-  main.content p a { overflow-wrap:anywhere; }
+/* Typography: automatic hyphenation only for continuous prose on wide screens. */
+html {hyphens:none;}
+main.content {overflow-wrap:break-word;}
+main.content p {text-align:start;hyphens:none;}
+@media (min-width:700px) {
+  main.content > p, main.content section > p, main.content .osp-home-copy > p {
+    text-align:justify;hyphens:auto;hyphenate-limit-chars:6 3 3;
+    hyphenate-limit-lines:2;hyphenate-limit-last:always;
+  }
 }
-@media (max-width: 699px) { main.content p { text-align:start; } }
-
-/* Bibliographic examples retain natural spacing and readable persistent links. */
+main.content p:has(> a.osp-language),
+main.content .osp-panel p, main.content .callout p, main.content .osp-record p,
+main.content li p, main.content td p, main.content th p,
+main.content figcaption p, main.content .caption p,
 main.content section[id^="reference-examples"] > p:not(:first-of-type),
-main.content section[id^="exemplos-de-refer"] > p:not(:first-of-type) {text-align:start;hyphens:manual;}
+main.content section[id^="exemplos-de-refer"] > p:not(:first-of-type),
+main.content .csl-entry, main.content .references p {
+  text-align:start;hyphens:none;
+}
+main.content h1, main.content h2, main.content h3, main.content h4, main.content h5,
+main.content li, main.content table, main.content figcaption, main.content .caption,
+main.content a, main.content code, main.content pre, main.content .math,
+.navbar, .sidebar, #TOC, footer {hyphens:none;}
+main.content a {overflow-wrap:anywhere;word-break:normal;}
+main.content table {word-break:normal;overflow-wrap:anywhere;}
+/* Preserve grammatical hyphens; automatic break opportunities depend on the browser. */

@@ -57,7 +57,7 @@ For OSP-BI, intake depends on adoption of the F09 authorization form. Record per
 | Element | Recommended standard |
 |---|---|
 | Page | A4, single column, 2.5 cm margins. |
-| Text | Readable serif typeface, 11 pt, comfortable line spacing; use the template styles. |
+| Text | Readable serif typeface, 11 pt, comfortable line spacing; use the template styles. Justify continuous prose with controlled automatic hyphenation in the manuscript language. Keep headings, author names, affiliations, captions and references naturally aligned without automatic hyphenation. |
 | Title | Informative and concise; avoid unnecessary abbreviations. |
 | Authorship | Full name, authorized affiliation, ORCID when available and corresponding author email. |
 | Abstract and keywords | Self-contained summary of the contribution; specific terms for bibliographic retrieval. |

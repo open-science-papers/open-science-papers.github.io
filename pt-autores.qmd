@@ -57,7 +57,7 @@ Para OSP-BI, a recepção depende da adoção do formulário de autorização F0
 | Elemento | Padrão recomendado |
 |---|---|
 | Página | A4, uma coluna, margens de 2,5 cm. |
-| Texto | Fonte serifada legível, 11 pt, entrelinha confortável; use os estilos do modelo. |
+| Texto | Fonte serifada legível, 11 pt, entrelinha confortável; use os estilos do modelo. Justifique o texto corrido com hifenização automática controlada no idioma do manuscrito. Mantenha títulos, nomes de autores, afiliações, legendas e referências com alinhamento natural e sem hifenização automática. |
 | Título | Informativo e conciso; sem abreviaturas desnecessárias. |
 | Autoria | Nome completo, afiliação autorizada, ORCID quando disponível e e-mail do correspondente. |
 | Resumo e palavras-chave | Síntese autônoma da contribuição; termos específicos para recuperação bibliográfica. |
