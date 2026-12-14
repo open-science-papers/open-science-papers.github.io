@@ -43,12 +43,12 @@ Indique uma [coleção principal](pt-colecoes.qmd). Adapte a estrutura do manusc
 | OpenSci-RP — Artigos de pesquisa | Problema, fundamentação, delineamento do estudo ou desenvolvimento teórico, resultados, interpretação e conclusão. |
 | OpenSci-MN — Notas matemáticas | Definições, hipóteses, proposições, demonstrações, exemplos ou contraexemplos. |
 | OpenSci-MM — Métodos e modelos | Motivação, método, pressupostos, propriedades, avaliação ou aplicação pertinente, limitações. |
-| OpenSci-RV — Artigos de revisão | Objetivo, escopo, fontes e critérios coerentes com o tipo de revisão, síntese e lacunas. |
+| OpenSci-RA — Artigos de revisão | Objetivo, escopo, fontes e critérios coerentes com o tipo de revisão, síntese e lacunas. |
 | OpenSci-RC — Resenhas críticas | Referência completa da obra, contexto, síntese fiel, análise argumentada e conflitos pertinentes. |
 | OpenSci-BI — Biografias e entrevistas | Contexto, fontes, cronologia ou roteiro, análise e permissões específicas. |
 | OpenSci-DP — Artigos de dados | Proveniência, coleta, variáveis, unidades, curadoria, qualidade, acesso, licença e limitações. |
 | OpenSci-ER — Recursos educacionais | Público, objetivos de aprendizagem, conteúdo, atividades e orientações de uso. |
-| OpenSci-BK — Livros e monografias | Escopo, público, organização em capítulos, desenvolvimento, referências e materiais pertinentes. |
+| OpenSci-BM — Livros e monografias | Escopo, público, organização em capítulos, desenvolvimento, referências e materiais pertinentes. |
 
 A recepção de trabalhos na coleção OpenSci-BI depende da adoção do formulário de autorização de entrevistas. Registre separadamente as permissões para identidade, afiliação, gravação, transcrição, citações, fotografias, áudio e vídeo; eventual transcrição ou tradução por IA exige autorização específica. Os documentos assinados permanecem em acesso restrito. Entrevistas empregadas como dados de pesquisa empírica integram OpenSci-RP. Consulte as [políticas editoriais](pt.qmd). Forneça dados, códigos e simulações quando pertinentes à contribuição. Trabalhos teóricos e revisões devem apresentar fundamentação adequada à sua natureza.
 
