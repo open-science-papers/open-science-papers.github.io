@@ -71,3 +71,7 @@ h1,h2,h3 { color:var(--osp-ink); } a { color:#11675d; }
 .navbar #quarto-search svg {color:#fff;fill:currentColor;}
 .navbar #quarto-search {color:#fff;}
 .table th {overflow-wrap:normal;word-break:normal;}
+
+/* Direct language switch: independent of dropdown JavaScript. */
+.navbar .osp-lang-switch {border:1px solid #ffffff70;border-radius:4px;padding:.35rem .8rem!important;white-space:nowrap;display:inline-block;}
+.navbar .osp-lang-switch:hover,.navbar .osp-lang-switch:focus-visible {background:#ffffff20;color:#fff!important;}

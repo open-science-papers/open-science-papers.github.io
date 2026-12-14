@@ -29,27 +29,35 @@ pairs = {
  'board.html': ('pt-conselho.html','Editorial Board','Conselho Editorial'),
 }
 reverse = {v[0]:(k,v[1],v[2]) for k,v in pairs.items()}
+# A direct native link switches to the corresponding page, without JS/dropdown.
 for p in sorted(docs.glob('*.html')):
- if p.name not in reverse: continue
+ if p.name not in pairs and p.name not in reverse: continue
  s=p.read_text(encoding='utf8')
- if 'data-osp-localized="pt-BR"' in s: continue
- m=re.search(r'<nav class="navbar\b.*?</nav>',s,re.S)
+ m=re.search(r'<nav\b[^>]*class="navbar\b.*?</nav>',s,re.S)
  assert m,p
  nav=m.group()
- left,right=nav.split('<ul class="navbar-nav navbar-nav-scroll ms-auto">',1)
- for en,(pt,el,pl) in pairs.items():
-  left=left.replace('href="./'+en+'"','href="./'+pt+'"')
-  left=left.replace('>'+el+'</span>','>'+pl+'</span>')
- left=left.replace('>About</span>','>Sobre</span>')
- for pt,(en,el,pl) in reverse.items():
-  right=right.replace('href="./'+pt+'"','href="./'+en+'"')
-  # Replace the label at each linked item, not every identical text.
-  pat=r'(href="\./'+re.escape(en)+r'">\s*<span class="dropdown-text">)[^<]*(</span>)'
-  right=re.sub(pat,lambda m:m.group(1)+el+m.group(2),right)
- right=right.replace('>Português</span>','>English</span>')
- left=re.sub(r'[ \t]+$', '',left,flags=re.M)
- nav=left+'<ul class="navbar-nav navbar-nav-scroll ms-auto">'+right
- nav=nav.replace('<nav class="navbar','<nav data-osp-localized="pt-BR" class="navbar',1)
+ pt=p.name in reverse
+ if pt and 'data-osp-localized="pt-BR"' not in nav:
+  left,right=nav.split('<ul class="navbar-nav navbar-nav-scroll ms-auto">',1)
+  for en,(dest,el,pl) in pairs.items():
+   left=left.replace('href="./'+en+'"','href="./'+dest+'"')
+   left=left.replace('>'+el+'</span>','>'+pl+'</span>')
+  left=left.replace('>About</span>','>Sobre</span>')
+  left=re.sub(r'[ \t]+$', '',left,flags=re.M)
+  nav=left+'<ul class="navbar-nav navbar-nav-scroll ms-auto">'+right
+  nav=nav.replace('<nav class="navbar','<nav data-osp-localized="pt-BR" class="navbar',1)
+ target=reverse[p.name][0] if pt else pairs[p.name][0]
+ label='English' if pt else 'Português'
+ lang='en' if pt else 'pt-BR'
+ link='<ul class="navbar-nav navbar-nav-scroll ms-auto">\n<li class="nav-item"><a class="nav-link osp-lang-switch" href="./'+target+'" lang="'+lang+'" hreflang="'+lang+'"><span class="menu-text">'+label+'</span></a></li>\n</ul>'
+ nav,n=re.subn(r'<ul class="navbar-nav navbar-nav-scroll ms-auto">.*?</ul>',lambda _:link,nav,count=1,flags=re.S)
+ assert n==1,p
  s=s[:m.start()]+nav+s[m.end():]
- s=s.replace('>Contact</a></p>','>Contato</a></p>')
+ if pt:s=s.replace('>Contact</a></p>','>Contato</a></p>')
  p.write_text(s,encoding='utf8',newline='\n')
+
+# Quarto emits trailing spaces in the 404 navbar; keep the generated diff clean.
+p=docs/'404.html'
+s=p.read_text(encoding='utf8')
+s=re.sub(r'(<a class="nav-link" href="/pt-inicio.html">)[ \t]+$',r'\1',s,flags=re.M)
+p.write_text(s,encoding='utf8',newline='\n')

@@ -38,28 +38,8 @@ website:
       - href: board.qmd
         text: Editorial Board
     right:
-    - text: Português
-      menu:
-      - href: pt-inicio.qmd
-        text: Início
-      - href: pt-preprints.qmd
-        text: Preprints
-      - href: pt-publicacoes.qmd
-        text: Publicações
-      - href: pt-colecoes.qmd
-        text: Coleções
-      - href: pt-autores.qmd
-        text: Para autores
-      - href: pt-estatisticas.qmd
-        text: Estatísticas
-      - href: pt-sobre.qmd
-        text: Sobre
-      - href: pt-recursos.qmd
-        text: Recursos
-      - href: pt.qmd
-        text: Políticas editoriais
-      - href: pt-conselho.qmd
-        text: Conselho Editorial
+    - href: pt-inicio.qmd
+      text: Português
   page-footer:
     left: Open Science Papers
     right: '[Contact](mailto:open.science.papers@gmail.com)'
