@@ -77,5 +77,6 @@ for p in sorted(docs.glob('*.html')):
   assert m,p
   label='Ir para o conteúdo' if pt else 'Skip to content'
   s=re.sub(r'(<body\b[^>]*>)',lambda m:m.group(1)+'\n<a class="osp-skip-link" href="#'+re.search(r'<main\b[^>]*id="([^"]+)"',s).group(1)+'">'+label+'</a>',s,count=1)
+ s=re.sub(r'(<main\b(?![^>]*\btabindex=)[^>]*id="quarto-document-content")',r'\1 tabindex="-1"',s,count=1)
  s=s.replace('aria-controls="navbarCollapse" role="menu"','aria-controls="navbarCollapse"')
  p.write_text(s,encoding='utf8',newline='\n')
