@@ -8,7 +8,7 @@ toc: true
 [Português](pt-autores.qmd){.osp-language}
 
 ::: {.callout-important}
-Editorial submissions are closed. For now, send inquiries only.
+Editorial submissions are closed. The institutional email remains available for inquiries.
 :::
 
 ## Scope and publishing conditions
