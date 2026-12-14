@@ -23,6 +23,8 @@ As [coleções](pt-colecoes.qmd) classificam contribuições; as [instruções a
 
 Os [preprints](pt-preprints.qmd) são listagens bibliográficas fora das modalidades de avaliação OSP; os critérios de listagem aplicam-se igualmente a todos os autores. A curadoria realizada separadamente segue o fluxo editorial.
 
+A listagem de um preprint no OSP não implica exclusividade, transferência de direitos autorais, submissão editorial ou compromisso de publicação no OSP. Os autores podem submeter o manuscrito a qualquer outro periódico de sua escolha, sem necessidade de autorização do OSP, observadas as políticas de preprints e submissão do periódico de destino e os direitos e acordos aplicáveis. Caso o trabalho seja publicado posteriormente, informe ao OSP o DOI ou a URL da publicação para atualização do registro bibliográfico.
+
 ## Entrevistas
 
 OSP-BI requer a adoção do formulário de autorização antes da abertura das submissões. Registre permissões específicas para identidade, afiliação, gravação, transcrição, citações, fotografias, áudio e vídeo; transcrição ou tradução por IA exige autorização específica. Entrevistados podem conferir transcrições e citações factuais; os autores mantêm a responsabilidade pela análise e autoria. Mantenha permissões e materiais não públicos em acesso restrito. A autorização editorial é distinta da base legal de tratamento de dados e da aprovação ética aplicável. Entrevistas de pesquisa empírica pertencem a OSP-RP.

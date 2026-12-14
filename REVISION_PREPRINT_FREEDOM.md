@@ -1,0 +1,7 @@
+# Preprint listing and freedom of submission / Listagem de preprints e liberdade de submissão
+
+14/12/2026. Clarification requested by the founder; no exclusivity, copyright transfer or commitment to OSP arises from listing. Destination journal policies and applicable agreements remain relevant. Applies to bibliographic listing only; no change to rules for formal editorial submissions. Submissions remain closed.
+
+A listagem de um preprint no OSP não implica exclusividade, transferência de direitos autorais, submissão editorial ou compromisso de publicação no OSP. Os autores podem submeter o manuscrito a qualquer outro periódico de sua escolha, sem necessidade de autorização do OSP, observadas as políticas de preprints e submissão do periódico de destino e os direitos e acordos aplicáveis. Caso o trabalho seja publicado posteriormente, informe ao OSP o DOI ou a URL da publicação para atualização do registro bibliográfico.
+
+Listing a preprint in OSP does not entail exclusivity, copyright transfer, editorial submission or a commitment to publish in OSP. Authors may submit the manuscript to any other journal of their choice without seeking OSP's permission, subject to the destination journal's preprint and submission policies and applicable rights and agreements. If the work is subsequently published, inform OSP of the publication DOI or URL so the bibliographic record can be updated.

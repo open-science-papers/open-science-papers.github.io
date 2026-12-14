@@ -23,6 +23,8 @@ The [collections](collections.qmd) classify contributions; the [author instructi
 
 [Preprints](preprints.qmd) are bibliographic listings outside OSP assessment modes; listing criteria apply equally to all authors. Separate curation follows the editorial workflow.
 
+Listing a preprint in OSP does not entail exclusivity, copyright transfer, editorial submission or a commitment to publish in OSP. Authors may submit the manuscript to any other journal of their choice without seeking OSP's permission, subject to the destination journal's preprint and submission policies and applicable rights and agreements. If the work is subsequently published, inform OSP of the publication DOI or URL so the bibliographic record can be updated.
+
 ## Interviews
 
 OSP-BI requires adoption of the interview authorization form before submissions open. Record specific permissions for identity, affiliation, recordings, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires separate permission. Interviewees may check transcripts and factual quotations; authors retain responsibility for analysis and authorship. Store permissions and non-public material under restricted access. Editorial permission is separate from lawful data processing and applicable research ethics approval. Empirical research interviews belong in OSP-RP.

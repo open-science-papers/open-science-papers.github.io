@@ -9,6 +9,10 @@ toc: false
 
 The catalogue provides bibliographic access to manuscripts made public by their authors before formal peer-reviewed publication. Listing is separate from OSP editorial assessment; review status is reported only when supported by public evidence.
 
+## Freedom to submit to other journals
+
+Listing a preprint in OSP does not entail exclusivity, copyright transfer, editorial submission or a commitment to publish in OSP. Authors may submit the manuscript to any other journal of their choice without seeking OSP's permission, subject to the destination journal's preprint and submission policies and applicable rights and agreements. If the work is subsequently published, inform OSP of the publication DOI or URL so the bibliographic record can be updated.
+
 ## Catalogue
 
 {{< include _metrics_preprint.qmd >}}

@@ -9,6 +9,10 @@ toc: false
 
 O catálogo oferece acesso bibliográfico a manuscritos disponibilizados pelos autores antes da publicação formal com revisão por pares. A listagem é independente da avaliação editorial do OSP; o estado da revisão é informado apenas quando há evidência pública.
 
+## Liberdade de submissão a outros periódicos
+
+A listagem de um preprint no OSP não implica exclusividade, transferência de direitos autorais, submissão editorial ou compromisso de publicação no OSP. Os autores podem submeter o manuscrito a qualquer outro periódico de sua escolha, sem necessidade de autorização do OSP, observadas as políticas de preprints e submissão do periódico de destino e os direitos e acordos aplicáveis. Caso o trabalho seja publicado posteriormente, informe ao OSP o DOI ou a URL da publicação para atualização do registro bibliográfico.
+
 ## Catálogo
 
 {{< include _metrics_preprint_pt.qmd >}}
