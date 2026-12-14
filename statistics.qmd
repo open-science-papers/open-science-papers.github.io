@@ -13,7 +13,7 @@ toc: true
 
 These descriptive indicators measure usage, not scientific quality, citations or distinct readers. A dash indicates unavailable data, not zero.
 
-**Zenodo.** Unique views and downloads of the specified version (`version_unique_views`, `version_unique_downloads`) are deduplicated events under Zenodo’s methodology. Avoid summing versions or concepts without checking overlap. Preprints deposited elsewhere are outside these counts.
+**Zenodo.** Unique views and downloads of the specified version (`version_unique_views`, `version_unique_downloads`) are deduplicated events under Zenodo’s methodology. Avoid summing counts across versions or records that group versions without checking for overlap. Preprints deposited elsewhere are outside these counts.
 
 **Portal.** Cloudflare Web Analytics measures aggregate page views and visits over the reporting period, separately from Zenodo. Monthly history covers completed calendar months with reported counts. Estimates may be affected by sampling, browser blocking and network conditions.
 

@@ -5,7 +5,7 @@ lang: pt-BR
 toc: true
 ---
 
-[English](policies.qmd){.osp-language} · [Início](pt-inicio.qmd)
+[English](policies.qmd){.osp-language}
 
 ## Avaliação editorial
 
@@ -15,13 +15,13 @@ toc: true
 | B — Verificação técnica | Verificações técnicas documentadas |
 | C — Revisão independente por pares | Parecer humano independente qualificado, resposta dos autores e decisão editorial documentadas |
 
-A e B não correspondem à revisão por pares. A modalidade C exige dois pareceres independentes para artigos de pesquisa; um pode ser suficiente para notas curtas ou recursos de escopo limitado, com escopo e número informados. Pareceres de conselheiros são identificados como internos; revisores não decidem o mesmo caso. A avaliação descreve o procedimento realizado, não um nível de qualidade. Consulte a [governança](pt-conselho.qmd).
+A e B não correspondem à revisão por pares. A modalidade C exige dois pareceres independentes para artigos de pesquisa; um pode ser suficiente para notas curtas ou recursos de escopo limitado, com escopo e número informados. Pareceres de conselheiros são identificados como internos; revisores não decidem o mesmo caso. A avaliação descreve o procedimento realizado, não uma classificação de qualidade. Consulte a [governança](pt-conselho.qmd).
 
 ## Integridade e publicação
 
 As [coleções](pt-colecoes.qmd) classificam contribuições; as [instruções aos autores](pt-autores.qmd) definem requisitos de submissão. A decisão editorial e a liberação técnica exigem duas pessoas distintas, sem conflito de interesse. A aprovação final dos autores e o registro do DOI precedem a publicação em fluxo contínuo. A data original e o identificador OSP permanecem estáveis. Qualquer alteração do PDF publicado, inclusive tipográfica, exige nova versão identificada; correções de metadados são registradas. Mudanças substantivas exigem reavaliação proporcional. Correções e retiradas são documentadas e vinculadas ao registro afetado.
 
-Os [preprints](pt-preprints.qmd) são listagens bibliográficas fora das modalidades de avaliação OSP; os critérios de listagem aplicam-se igualmente a todos os autores. A curadoria segue o fluxo editorial.
+Os [preprints](pt-preprints.qmd) são listagens bibliográficas fora das modalidades de avaliação OSP; os critérios de listagem aplicam-se igualmente a todos os autores. A curadoria realizada separadamente segue o fluxo editorial.
 
 ## Entrevistas
 
@@ -29,7 +29,7 @@ OSP-BI requer a adoção do formulário de autorização antes da abertura das s
 
 ## Inteligência artificial
 
-Todos os autores devem autorizar expressa e informadamente a assistência editorial por IA a cada versão submetida, antes do processamento. A IA pode auxiliar na redação, tradução, formatação e conferências científicas documentadas; pessoas verificam os resultados materiais, avaliam as contribuições e tomam decisões. Os autores aprovam mudanças substantivas e a versão final. Declare o uso substantivo de IA pelos autores e pela equipe editorial, incluindo ferramenta, finalidade, alcance e verificação humana.
+Todos os autores devem autorizar expressa e informadamente a assistência editorial por IA para cada versão submetida, antes do processamento. A IA pode auxiliar na redação, tradução, formatação e conferências científicas documentadas; a equipe humana verifica os resultados relevantes, avaliam as contribuições e tomam decisões. Os autores aprovam mudanças substantivas e a versão final. Declare o uso substantivo de IA pelos autores e pela equipe editorial, incluindo ferramenta, finalidade, alcance e verificação humana.
 
 Antes de processar material confidencial, verifique as condições de retenção, treinamento, acesso, transferência e confidencialidade da ferramenta. Serviços que reutilizem material confidencial para treinamento ou cuja confidencialidade não possa ser verificada são inadequados. Minimize dados, restrinja o acesso e evite dados sensíveis por padrão. A autorização não substitui a base legal aplicável.
 

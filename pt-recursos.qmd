@@ -5,7 +5,7 @@ lang: pt-BR
 toc: false
 ---
 
-[English](resources.qmd){.osp-language} · [Início](pt-inicio.qmd)
+[English](resources.qmd){.osp-language}
 
 ## Modelos de manuscrito
 

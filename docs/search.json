@@ -11,7 +11,7 @@
     "href": "statistics.html#methods-and-interpretation",
     "title": "Statistics & Reach",
     "section": "Methods and interpretation",
-    "text": "Methods and interpretation\nThese descriptive indicators measure usage, not scientific quality, citations or distinct readers. A dash indicates unavailable data, not zero.\nZenodo. Unique views and downloads of the specified version (version_unique_views, version_unique_downloads) are deduplicated events under Zenodo’s methodology. Avoid summing versions or concepts without checking overlap. Preprints deposited elsewhere are outside these counts.\nPortal. Cloudflare Web Analytics measures aggregate page views and visits over the reporting period, separately from Zenodo. Monthly history covers completed calendar months with reported counts. Estimates may be affected by sampling, browser blocking and network conditions.\nGeography. Country-level estimates use only portal traffic. Published country cells require at least ten views; suppressed or missing categories can cause totals to differ. The threshold alone does not ensure anonymity. Stable article paths allow page-level measurement; portal and repository events can involve the same person.\nPrivacy. Portal analytics are currently inactive. The privacy notice and configuration must be completed before activation. OSP publishes aggregated data, never individual profiles, IP addresses or exact locations.\nSources: Zenodo usage statistics, Cloudflare Web Analytics, Cloudflare dimensions. Editorial policies."
+    "text": "Methods and interpretation\nThese descriptive indicators measure usage, not scientific quality, citations or distinct readers. A dash indicates unavailable data, not zero.\nZenodo. Unique views and downloads of the specified version (version_unique_views, version_unique_downloads) are deduplicated events under Zenodo’s methodology. Avoid summing counts across versions or records that group versions without checking for overlap. Preprints deposited elsewhere are outside these counts.\nPortal. Cloudflare Web Analytics measures aggregate page views and visits over the reporting period, separately from Zenodo. Monthly history covers completed calendar months with reported counts. Estimates may be affected by sampling, browser blocking and network conditions.\nGeography. Country-level estimates use only portal traffic. Published country cells require at least ten views; suppressed or missing categories can cause totals to differ. The threshold alone does not ensure anonymity. Stable article paths allow page-level measurement; portal and repository events can involve the same person.\nPrivacy. Portal analytics are currently inactive. The privacy notice and configuration must be completed before activation. OSP publishes aggregated data, never individual profiles, IP addresses or exact locations.\nSources: Zenodo usage statistics, Cloudflare Web Analytics, Cloudflare dimensions. Editorial policies."
   },
   {
     "objectID": "publications.html",
@@ -32,14 +32,14 @@
     "href": "pt-sobre.html",
     "title": "Sobre o OSP",
     "section": "",
-    "text": "English · Início\nCriado em 2026, o Open Science Papers promove a divulgação, a preservação e a discussão do conhecimento científico em diferentes áreas."
+    "text": "English\nCriado em 2026, o Open Science Papers promove a divulgação, a preservação e a discussão do conhecimento científico em diferentes áreas."
   },
   {
     "objectID": "pt-sobre.html#princípios",
     "href": "pt-sobre.html#princípios",
     "title": "Sobre o OSP",
     "section": "Princípios",
-    "text": "Princípios\nLiberdade acadêmica, acesso gratuito, rigor metodológico, respeito à autoria, independência das decisões editoriais e transparência da avaliação orientam nosso trabalho.\nO OSP é uma iniciativa independente. Sua identidade institucional distingue-se das universidades e agências de fomento às quais os colaboradores possam estar vinculados."
+    "text": "Princípios\nLiberdade acadêmica, acesso gratuito, rigor metodológico, respeito à autoria, independência das decisões editoriais e transparência da avaliação orientam nosso trabalho.\nO OSP é uma iniciativa independente. Sua identidade institucional é distinta das instituições de pesquisa e das agências de fomento às quais os colaboradores possam estar vinculados."
   },
   {
     "objectID": "pt-sobre.html#escopo",
@@ -60,7 +60,7 @@
     "href": "pt-sobre.html#editora",
     "title": "Sobre o OSP",
     "section": "Editora",
-    "text": "Editora\nLLA Publishing é a marca editorial vinculada ao Open Science Papers."
+    "text": "Editora\nLLA Publishing é a marca editorial do Open Science Papers."
   },
   {
     "objectID": "pt-sobre.html#contato",
@@ -74,7 +74,7 @@
     "href": "pt-publicacoes.html",
     "title": "Publicações",
     "section": "",
-    "text": "English · Início\nAs publicações são disponibilizadas em fluxo contínuo após decisão editorial, aprovação final dos autores, liberação técnica e registro do DOI. O catálogo é organizado pelo ano da primeira publicação e pela coleção. Cada contribuição tem identificador OSP permanente, DOI específico da versão e informações documentadas sobre a avaliação.\nColeções · Avaliação editorial · Preprints"
+    "text": "English\nAs publicações são disponibilizadas em fluxo contínuo após decisão editorial, aprovação final dos autores, liberação técnica e registro do DOI. O catálogo é organizado pelo ano da primeira publicação e pela coleção. Cada contribuição tem identificador OSP permanente, DOI específico da versão e informações documentadas sobre a avaliação.\nColeções · Avaliação editorial · Preprints"
   },
   {
     "objectID": "pt-publicacoes.html#catálogo",
@@ -88,7 +88,7 @@
     "href": "pt-inicio.html",
     "title": "Open Science Papers",
     "section": "",
-    "text": "English · Início"
+    "text": "English"
   },
   {
     "objectID": "pt-inicio.html#explore-o-osp",
@@ -102,14 +102,14 @@
     "href": "pt-conselho.html",
     "title": "Conselho Editorial",
     "section": "",
-    "text": "English · Início"
+    "text": "English"
   },
   {
     "objectID": "pt-conselho.html#fundador",
     "href": "pt-conselho.html#fundador",
     "title": "Conselho Editorial",
     "section": "Fundador",
-    "text": "Fundador\nWillian Silva Barros (Universidade Federal de Pelotas — UFPel, Brasil) — administração, infraestrutura e identidade institucional."
+    "text": "Fundador\nWillian Silva Barros — Universidade Federal de Pelotas (UFPel), Brasil.\nResponsável pela administração, infraestrutura e identidade institucional."
   },
   {
     "objectID": "pt-conselho.html#conselho-editorial",
@@ -137,7 +137,7 @@
     "href": "pt-autores.html",
     "title": "Instruções aos autores",
     "section": "",
-    "text": "English · Início"
+    "text": "English"
   },
   {
     "objectID": "pt-autores.html#modelos-de-manuscrito",
@@ -165,7 +165,7 @@
     "href": "pt-autores.html#avaliação-e-publicação",
     "title": "Instruções aos autores",
     "section": "Avaliação e publicação",
-    "text": "Avaliação e publicação\nTodos os autores devem autorizar expressamente a assistência editorial por IA a cada versão submetida, antes do processamento, após conhecer as condições da ferramenta e de privacidade. Os autores aprovam mudanças substantivas e a versão final; a responsabilidade permanece com editores e revisores humanos. Entrevistas exigem as permissões e salvaguardas éticas aplicáveis.\nConsulte as políticas editoriais sobre avaliação, publicação, licenciamento e privacidade."
+    "text": "Avaliação e publicação\nTodos os autores devem autorizar expressamente a assistência editorial por IA para cada versão submetida, antes do processamento, após conhecer as condições da ferramenta e de privacidade. Os autores aprovam mudanças substantivas e a versão final; a responsabilidade permanece com editores e revisores humanos. Entrevistas exigem as permissões e salvaguardas éticas aplicáveis.\nConsulte as políticas editoriais sobre avaliação, publicação, licenciamento e privacidade."
   },
   {
     "objectID": "policies.html",
@@ -277,7 +277,7 @@
     "href": "about.html#principles",
     "title": "About OSP",
     "section": "Principles",
-    "text": "Principles\nAcademic freedom, free access, methodological rigor, respect for authorship, independent editorial decisions and transparent assessment guide our work.\nOSP is an independent initiative. Its institutional identity is distinct from the universities and funding agencies with which contributors may be affiliated."
+    "text": "Principles\nAcademic freedom, free access, methodological rigor, respect for authorship, independent editorial decisions and transparent assessment guide our work.\nOSP is an independent initiative. Its institutional identity is distinct from the research institutions and funding agencies with which contributors may be affiliated."
   },
   {
     "objectID": "about.html#scope",
@@ -298,7 +298,7 @@
     "href": "about.html#publisher",
     "title": "About OSP",
     "section": "Publisher",
-    "text": "Publisher\nLLA Publishing is the editorial brand associated with Open Science Papers."
+    "text": "Publisher\nLLA Publishing is the editorial brand of Open Science Papers."
   },
   {
     "objectID": "about.html#contact",
@@ -319,7 +319,7 @@
     "href": "board.html#founder",
     "title": "Editorial Board",
     "section": "Founder",
-    "text": "Founder\nWillian Silva Barros (Universidade Federal de Pelotas — UFPel, Brazil) — administration, infrastructure and institutional identity."
+    "text": "Founder\nWillian Silva Barros — Universidade Federal de Pelotas (UFPel), Brazil.\nResponsible for administration, infrastructure and institutional identity."
   },
   {
     "objectID": "board.html#editorial-board",
@@ -382,35 +382,35 @@
     "href": "pt-colecoes.html",
     "title": "Coleções editoriais",
     "section": "",
-    "text": "English · Início\nCada publicação tem uma coleção principal, definida pela natureza da contribuição. Áreas e métodos são registrados como palavras-chave; a avaliação é informada separadamente."
+    "text": "English\nCada publicação tem uma coleção principal, definida pela natureza da contribuição. Áreas e métodos são registrados como palavras-chave; a avaliação é informada separadamente."
   },
   {
     "objectID": "pt-colecoes.html#classificação",
     "href": "pt-colecoes.html#classificação",
     "title": "Coleções editoriais",
     "section": "Classificação",
-    "text": "Classificação\nArtigos de revisão sintetizam literatura; resenhas críticas avaliam uma obra ou conjunto delimitado. Entrevistas biográficas pertencem a OSP-BI; entrevistas utilizadas como dados de pesquisa empírica pertencem a OSP-RP. Working papers podem integrar o catálogo de preprints. Consulte as políticas sobre permissões e ética em entrevistas."
+    "text": "Classificação\nArtigos de revisão sintetizam literatura; resenhas críticas avaliam uma obra ou conjunto delimitado. Entrevistas biográficas pertencem a OSP-BI; entrevistas utilizadas como dados de pesquisa empírica pertencem a OSP-RP. Textos de trabalho (working papers) podem integrar o catálogo de preprints. Consulte as políticas sobre permissões e ética em entrevistas."
   },
   {
     "objectID": "pt-estatisticas.html",
     "href": "pt-estatisticas.html",
     "title": "Estatísticas e alcance",
     "section": "",
-    "text": "English · Início\nPeríodo de referência: Indisponível."
+    "text": "English\nPeríodo de referência: Indisponível."
   },
   {
     "objectID": "pt-estatisticas.html#métodos-e-interpretação",
     "href": "pt-estatisticas.html#métodos-e-interpretação",
     "title": "Estatísticas e alcance",
     "section": "Métodos e interpretação",
-    "text": "Métodos e interpretação\nOs indicadores descritivos medem utilização, não qualidade científica, citações ou leitores distintos. O travessão indica dado indisponível, não zero.\nZenodo. Visualizações e downloads únicos da versão indicada (version_unique_views, version_unique_downloads) são eventos deduplicados conforme a metodologia do Zenodo. Evite somar versões ou conceitos sem conferir sobreposição. Preprints de outros repositórios ficam fora dessas contagens.\nPortal. O Cloudflare Web Analytics mede visualizações e visitas agregadas no período de referência, separadamente do Zenodo. O histórico mensal cobre meses completos com contagens informadas. Amostragem, bloqueio no navegador e condições de rede podem afetar as estimativas.\nGeografia. As estimativas por país utilizam somente acessos ao portal. Exibem-se células com pelo menos dez visualizações; categorias suprimidas ou ausentes podem causar diferenças nos totais. O limiar isoladamente não garante anonimato. Endereços estáveis dos artigos permitem medir acessos por página; eventos no portal e no repositório podem referir-se à mesma pessoa.\nPrivacidade. As estatísticas do portal estão desativadas. O aviso de privacidade e a configuração devem ser concluídos antes da ativação. O OSP publica dados agregados, nunca perfis individuais, endereços IP ou localizações exatas.\nFontes: Estatísticas do Zenodo, Cloudflare Web Analytics, Dimensões do Cloudflare. Políticas editoriais."
+    "text": "Métodos e interpretação\nOs indicadores descritivos medem utilização, não qualidade científica, citações ou leitores distintos. O travessão indica dado indisponível, não zero.\nZenodo. Visualizações e downloads únicos da versão indicada (version_unique_views, version_unique_downloads) são eventos deduplicados conforme a metodologia do Zenodo. Evite somar versões ou registros que agrupam versões sem verificar a sobreposição. Preprints de outros repositórios ficam fora dessas contagens.\nPortal. O Cloudflare Web Analytics mede visualizações e visitas agregadas no período de referência, separadamente do Zenodo. O histórico mensal cobre meses completos com contagens informadas. Amostragem, bloqueio no navegador e condições de rede podem afetar as estimativas.\nGeografia. As estimativas por país utilizam somente acessos ao portal. Exibem-se células com pelo menos dez visualizações; categorias suprimidas ou ausentes podem causar diferenças nos totais. O limiar isoladamente não garante anonimato. Endereços estáveis dos artigos permitem medir acessos por página; eventos no portal e no repositório podem referir-se à mesma pessoa.\nPrivacidade. As estatísticas do portal estão desativadas. O aviso de privacidade e a configuração devem ser concluídos antes da ativação. O OSP publica dados agregados, nunca perfis individuais, endereços IP ou localizações exatas.\nFontes: Estatísticas do Zenodo, Cloudflare Web Analytics, Dimensões do Cloudflare. Políticas editoriais."
   },
   {
     "objectID": "pt-preprints.html",
     "href": "pt-preprints.html",
     "title": "Preprints",
     "section": "",
-    "text": "English · Início\nO catálogo oferece acesso bibliográfico a manuscritos disponibilizados pelos autores antes da publicação formal com revisão por pares. A listagem é independente da avaliação editorial do OSP; o estado da revisão é informado apenas quando há evidência pública."
+    "text": "English\nO catálogo oferece acesso bibliográfico a manuscritos disponibilizados pelos autores antes da publicação formal com revisão por pares. A listagem é independente da avaliação editorial do OSP; o estado da revisão é informado apenas quando há evidência pública."
   },
   {
     "objectID": "pt-preprints.html#catálogo",
@@ -424,14 +424,14 @@
     "href": "pt-preprints.html#inclusão-de-um-preprint",
     "title": "Preprints",
     "section": "Inclusão de um preprint",
-    "text": "Inclusão de um preprint\nQuando a listagem externa estiver aberta, encaminhe ao OSP a URL pública ou DOI, título, autores, versão, data e licença. Obtenha a concordância dos coautores e confira direitos autorais, ética, confidencialidade e a política de preprints do periódico de destino antes do depósito.\nSão necessários apenas metadados públicos e links autorizados. Utilize registros existentes, identifique cada versão e vincule separadamente eventual publicação posterior em periódico. A curadoria e a avaliação seguem as políticas editoriais."
+    "text": "Inclusão de um preprint\nQuando os pedidos de inclusão estiverem abertos, encaminhe ao OSP a URL pública ou DOI, título, autores, versão, data e licença. Obtenha a concordância dos coautores e confira direitos autorais, ética, confidencialidade e a política de preprints do periódico de destino antes do depósito.\nSão necessários apenas metadados públicos e links autorizados. Utilize registros existentes, identifique cada versão e vincule separadamente eventual publicação posterior em periódico. A curadoria e a avaliação realizadas separadamente seguem as políticas editoriais."
   },
   {
     "objectID": "pt-recursos.html",
     "href": "pt-recursos.html",
     "title": "Recursos científicos",
     "section": "",
-    "text": "English · Início"
+    "text": "English"
   },
   {
     "objectID": "pt-recursos.html#modelos-de-manuscrito",
@@ -452,21 +452,21 @@
     "href": "pt.html",
     "title": "Políticas editoriais",
     "section": "",
-    "text": "English · Início"
+    "text": "English"
   },
   {
     "objectID": "pt.html#avaliação-editorial",
     "href": "pt.html#avaliação-editorial",
     "title": "Políticas editoriais",
     "section": "Avaliação editorial",
-    "text": "Avaliação editorial\n\n\n\n\n\n\n\nModalidade\nProcedimento\n\n\n\n\nA — Curadoria editorial\nEscopo, direitos, metadados e adequação editorial\n\n\nB — Verificação técnica\nVerificações técnicas documentadas\n\n\nC — Revisão independente por pares\nParecer humano independente qualificado, resposta dos autores e decisão editorial documentadas\n\n\n\nA e B não correspondem à revisão por pares. A modalidade C exige dois pareceres independentes para artigos de pesquisa; um pode ser suficiente para notas curtas ou recursos de escopo limitado, com escopo e número informados. Pareceres de conselheiros são identificados como internos; revisores não decidem o mesmo caso. A avaliação descreve o procedimento realizado, não um nível de qualidade. Consulte a governança."
+    "text": "Avaliação editorial\n\n\n\n\n\n\n\nModalidade\nProcedimento\n\n\n\n\nA — Curadoria editorial\nEscopo, direitos, metadados e adequação editorial\n\n\nB — Verificação técnica\nVerificações técnicas documentadas\n\n\nC — Revisão independente por pares\nParecer humano independente qualificado, resposta dos autores e decisão editorial documentadas\n\n\n\nA e B não correspondem à revisão por pares. A modalidade C exige dois pareceres independentes para artigos de pesquisa; um pode ser suficiente para notas curtas ou recursos de escopo limitado, com escopo e número informados. Pareceres de conselheiros são identificados como internos; revisores não decidem o mesmo caso. A avaliação descreve o procedimento realizado, não uma classificação de qualidade. Consulte a governança."
   },
   {
     "objectID": "pt.html#integridade-e-publicação",
     "href": "pt.html#integridade-e-publicação",
     "title": "Políticas editoriais",
     "section": "Integridade e publicação",
-    "text": "Integridade e publicação\nAs coleções classificam contribuições; as instruções aos autores definem requisitos de submissão. A decisão editorial e a liberação técnica exigem duas pessoas distintas, sem conflito de interesse. A aprovação final dos autores e o registro do DOI precedem a publicação em fluxo contínuo. A data original e o identificador OSP permanecem estáveis. Qualquer alteração do PDF publicado, inclusive tipográfica, exige nova versão identificada; correções de metadados são registradas. Mudanças substantivas exigem reavaliação proporcional. Correções e retiradas são documentadas e vinculadas ao registro afetado.\nOs preprints são listagens bibliográficas fora das modalidades de avaliação OSP; os critérios de listagem aplicam-se igualmente a todos os autores. A curadoria segue o fluxo editorial."
+    "text": "Integridade e publicação\nAs coleções classificam contribuições; as instruções aos autores definem requisitos de submissão. A decisão editorial e a liberação técnica exigem duas pessoas distintas, sem conflito de interesse. A aprovação final dos autores e o registro do DOI precedem a publicação em fluxo contínuo. A data original e o identificador OSP permanecem estáveis. Qualquer alteração do PDF publicado, inclusive tipográfica, exige nova versão identificada; correções de metadados são registradas. Mudanças substantivas exigem reavaliação proporcional. Correções e retiradas são documentadas e vinculadas ao registro afetado.\nOs preprints são listagens bibliográficas fora das modalidades de avaliação OSP; os critérios de listagem aplicam-se igualmente a todos os autores. A curadoria realizada separadamente segue o fluxo editorial."
   },
   {
     "objectID": "pt.html#entrevistas",
@@ -480,7 +480,7 @@
     "href": "pt.html#inteligência-artificial",
     "title": "Políticas editoriais",
     "section": "Inteligência artificial",
-    "text": "Inteligência artificial\nTodos os autores devem autorizar expressa e informadamente a assistência editorial por IA a cada versão submetida, antes do processamento. A IA pode auxiliar na redação, tradução, formatação e conferências científicas documentadas; pessoas verificam os resultados materiais, avaliam as contribuições e tomam decisões. Os autores aprovam mudanças substantivas e a versão final. Declare o uso substantivo de IA pelos autores e pela equipe editorial, incluindo ferramenta, finalidade, alcance e verificação humana.\nAntes de processar material confidencial, verifique as condições de retenção, treinamento, acesso, transferência e confidencialidade da ferramenta. Serviços que reutilizem material confidencial para treinamento ou cuja confidencialidade não possa ser verificada são inadequados. Minimize dados, restrinja o acesso e evite dados sensíveis por padrão. A autorização não substitui a base legal aplicável."
+    "text": "Inteligência artificial\nTodos os autores devem autorizar expressa e informadamente a assistência editorial por IA para cada versão submetida, antes do processamento. A IA pode auxiliar na redação, tradução, formatação e conferências científicas documentadas; a equipe humana verifica os resultados relevantes, avaliam as contribuições e tomam decisões. Os autores aprovam mudanças substantivas e a versão final. Declare o uso substantivo de IA pelos autores e pela equipe editorial, incluindo ferramenta, finalidade, alcance e verificação humana.\nAntes de processar material confidencial, verifique as condições de retenção, treinamento, acesso, transferência e confidencialidade da ferramenta. Serviços que reutilizem material confidencial para treinamento ou cuja confidencialidade não possa ser verificada são inadequados. Minimize dados, restrinja o acesso e evite dados sensíveis por padrão. A autorização não substitui a base legal aplicável."
   },
   {
     "objectID": "pt.html#privacidade-e-licenciamento",

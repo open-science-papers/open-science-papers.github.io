@@ -1,0 +1,5 @@
+# Bilingual review / Revisão bilíngue
+
+14 December 2026. Reviewed all ten corresponding English/Portuguese content pages. Localized primary navigation, language menu destinations and footer on Portuguese pages; removed redundant self/home links; aligned editorial terminology and institutional wording; standardized founder affiliation layout. Preserved the three confirmed affiliations, all visual assets, the nine collections, governance rules, assessment modes, downloads, submission closure and inactive analytics. No new bibliometric claims or legal decisions.
+
+14 de dezembro de 2026. Revisados os dez pares de páginas de conteúdo em inglês e português. Menu principal, destinos do seletor de idioma e rodapé localizados nas páginas portuguesas; retirados links redundantes; terminologia editorial e redação institucional harmonizadas; apresentação da afiliação do fundador padronizada. Preservados afiliações confirmadas, identidade visual, nove coleções, governança, modalidades de avaliação, downloads, submissões fechadas e estatísticas inativas. Nenhuma nova métrica bibliométrica ou decisão jurídica.

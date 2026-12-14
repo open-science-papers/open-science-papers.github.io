@@ -5,7 +5,7 @@ lang: pt-BR
 toc: true
 ---
 
-[English](authors.qmd){.osp-language} · [Início](pt-inicio.qmd)
+[English](authors.qmd){.osp-language}
 
 ::: {.callout-important}
 As submissões editoriais estão fechadas. A abertura será anunciada aqui. Mantenha os manuscritos inéditos em acesso restrito. Não há taxas de submissão ou publicação.
@@ -42,6 +42,6 @@ Após a abertura, envie para [open.science.papers@gmail.com](mailto:open.science
 
 ## Avaliação e publicação
 
-Todos os autores devem autorizar expressamente a assistência editorial por IA a cada versão submetida, antes do processamento, após conhecer as condições da ferramenta e de privacidade. Os autores aprovam mudanças substantivas e a versão final; a responsabilidade permanece com editores e revisores humanos. Entrevistas exigem as permissões e salvaguardas éticas aplicáveis.
+Todos os autores devem autorizar expressamente a assistência editorial por IA para cada versão submetida, antes do processamento, após conhecer as condições da ferramenta e de privacidade. Os autores aprovam mudanças substantivas e a versão final; a responsabilidade permanece com editores e revisores humanos. Entrevistas exigem as permissões e salvaguardas éticas aplicáveis.
 
 Consulte as [políticas editoriais](pt.qmd) sobre avaliação, publicação, licenciamento e privacidade.

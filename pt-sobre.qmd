@@ -5,7 +5,7 @@ lang: pt-BR
 toc: false
 ---
 
-[English](about.qmd){.osp-language} · [Início](pt-inicio.qmd)
+[English](about.qmd){.osp-language}
 
 Criado em 2026, o Open Science Papers promove a divulgação, a preservação e a discussão do conhecimento científico em diferentes áreas.
 
@@ -13,7 +13,7 @@ Criado em 2026, o Open Science Papers promove a divulgação, a preservação e 
 
 Liberdade acadêmica, acesso gratuito, rigor metodológico, respeito à autoria, independência das decisões editoriais e transparência da avaliação orientam nosso trabalho.
 
-O OSP é uma iniciativa independente. Sua identidade institucional distingue-se das universidades e agências de fomento às quais os colaboradores possam estar vinculados.
+O OSP é uma iniciativa independente. Sua identidade institucional é distinta das instituições de pesquisa e das agências de fomento às quais os colaboradores possam estar vinculados.
 
 ## Escopo
 
@@ -25,7 +25,7 @@ O portal reúne publicações editoriais e um catálogo independente de preprint
 
 ## Editora
 
-LLA Publishing é a marca editorial vinculada ao Open Science Papers.
+LLA Publishing é a marca editorial do Open Science Papers.
 
 ## Contato
 

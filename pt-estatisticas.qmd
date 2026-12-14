@@ -5,7 +5,7 @@ lang: pt-BR
 toc: true
 ---
 
-[English](statistics.qmd){.osp-language} · [Início](pt-inicio.qmd)
+[English](statistics.qmd){.osp-language}
 
 {{< include _metrics_overview_pt.qmd >}}
 
@@ -13,7 +13,7 @@ toc: true
 
 Os indicadores descritivos medem utilização, não qualidade científica, citações ou leitores distintos. O travessão indica dado indisponível, não zero.
 
-**Zenodo.** Visualizações e downloads únicos da versão indicada (`version_unique_views`, `version_unique_downloads`) são eventos deduplicados conforme a metodologia do Zenodo. Evite somar versões ou conceitos sem conferir sobreposição. Preprints de outros repositórios ficam fora dessas contagens.
+**Zenodo.** Visualizações e downloads únicos da versão indicada (`version_unique_views`, `version_unique_downloads`) são eventos deduplicados conforme a metodologia do Zenodo. Evite somar versões ou registros que agrupam versões sem verificar a sobreposição. Preprints de outros repositórios ficam fora dessas contagens.
 
 **Portal.** O Cloudflare Web Analytics mede visualizações e visitas agregadas no período de referência, separadamente do Zenodo. O histórico mensal cobre meses completos com contagens informadas. Amostragem, bloqueio no navegador e condições de rede podem afetar as estimativas.
 

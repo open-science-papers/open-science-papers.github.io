@@ -5,11 +5,13 @@ lang: pt-BR
 toc: false
 ---
 
-[English](board.qmd){.osp-language} · [Início](pt-inicio.qmd)
+[English](board.qmd){.osp-language}
 
 ## Fundador
 
-**Willian Silva Barros** (Universidade Federal de Pelotas — UFPel, Brasil) — administração, infraestrutura e identidade institucional.
+**Willian Silva Barros** — Universidade Federal de Pelotas (UFPel), Brasil.
+
+Responsável pela administração, infraestrutura e identidade institucional.
 
 ## Conselho Editorial
 

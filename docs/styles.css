@@ -66,3 +66,8 @@ h1,h2,h3 { color:var(--osp-ink); } a { color:#11675d; }
 /* Full original OSP symbol, high-resolution monochrome navigation */
 .navbar-logo {max-height:46px;width:auto;}
 @media(max-width:650px){.navbar-logo{max-height:36px;}}
+
+/* Bilingual navigation and readable tables */
+.navbar #quarto-search svg {color:#fff;fill:currentColor;}
+.navbar #quarto-search {color:#fff;}
+.table th {overflow-wrap:normal;word-break:normal;}

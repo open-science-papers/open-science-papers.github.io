@@ -13,7 +13,7 @@ Established in 2026, Open Science Papers promotes the dissemination, preservatio
 
 Academic freedom, free access, methodological rigor, respect for authorship, independent editorial decisions and transparent assessment guide our work.
 
-OSP is an independent initiative. Its institutional identity is distinct from the universities and funding agencies with which contributors may be affiliated.
+OSP is an independent initiative. Its institutional identity is distinct from the research institutions and funding agencies with which contributors may be affiliated.
 
 ## Scope
 
@@ -25,7 +25,7 @@ The website provides access to editorial publications and a separate preprint ca
 
 ## Publisher
 
-LLA Publishing is the editorial brand associated with Open Science Papers.
+LLA Publishing is the editorial brand of Open Science Papers.
 
 ## Contact
 
