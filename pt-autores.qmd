@@ -8,7 +8,7 @@ toc: true
 [English](authors.qmd){.osp-language}
 
 ::: {.callout-important}
-As submissões editoriais estão fechadas. Por enquanto, envie somente consultas.
+As submissões editoriais estão fechadas. O contato institucional permanece disponível para consultas.
 :::
 
 ## Escopo e condições de publicação
