@@ -1,5 +1,0 @@
-# Visual identity update / Atualização visual
-
-14 December 2026. Approved cover: Interconnection of knowledge. Original OSP logo unchanged. LLA Publishing approved vector mark added separately. Maicon Nardino and Rodrigo Barros Rocha listed in both language versions following founder confirmation of acceptance and direction to publish names; individual signed records remain separate. Removed the redundant classification sentence in both languages; nine collections preserved. Submissions and analytics remain closed/inactive. No change to existing downloads or scientific records.
-
-14 de dezembro de 2026. Capa aprovada: Interconexão do conhecimento. Logotipo original do OSP preservado; marca vetorial LLA Publishing adicionada separadamente. Maicon Nardino e Rodrigo Barros Rocha incluídos no Conselho nos dois idiomas, conforme confirmação de aceite e instrução de divulgação do fundador; registros individuais assinados permanecem separados. Frase classificatória redundante retirada; nove coleções preservadas. Submissões fechadas e estatísticas desativadas. Downloads e registros científicos anteriores preservados.

@@ -18,7 +18,7 @@
     "href": "publications.html",
     "title": "Publications",
     "section": "",
-    "text": "Português\nContributions will be published continuously once the editorial decision, final author approval, technical clearance and DOI registration are complete. The catalogue is organized by year of first publication and collection. Each contribution has a stable OpenSci identifier, a version-specific DOI and documented assessment information.\nCollections · Editorial assessment · Preprints"
+    "text": "Português\nContributions are published continuously after the editorial decision, final author approval, technical clearance and DOI registration. The catalogue is organized by year of first publication and collection. Each contribution has a stable OpenSci identifier, a version-specific DOI and documented assessment information.\nCollections · Editorial assessment · Preprints"
   },
   {
     "objectID": "publications.html#catalogue",
@@ -39,7 +39,7 @@
     "href": "pt-sobre.html#princípios",
     "title": "Sobre o OpenSci",
     "section": "Princípios",
-    "text": "Princípios\nLiberdade acadêmica, acesso gratuito, rigor metodológico, respeito à autoria, independência das decisões editoriais e transparência da avaliação orientam nosso trabalho.\nO OpenSci é uma iniciativa independente. O OpenSci tem identidade institucional própria, distinta das instituições de pesquisa e agências de fomento às quais seus colaboradores estejam vinculados."
+    "text": "Princípios\nLiberdade acadêmica, acesso gratuito, rigor metodológico, respeito à autoria, independência das decisões editoriais e transparência da avaliação orientam nosso trabalho.\nO OpenSci é uma iniciativa independente, com identidade institucional própria, distinta das instituições de pesquisa e agências de fomento às quais seus colaboradores estejam vinculados."
   },
   {
     "objectID": "pt-sobre.html#escopo",
@@ -74,7 +74,7 @@
     "href": "pt-publicacoes.html",
     "title": "Publicações",
     "section": "",
-    "text": "English\nOs trabalhos serão publicados em fluxo contínuo após a decisão editorial, a aprovação final dos autores, a liberação técnica e o registro do DOI. O catálogo é organizado pelo ano da primeira publicação e pela coleção. Cada contribuição tem identificador OpenSci permanente, DOI específico da versão e informações documentadas sobre a avaliação.\nColeções · Avaliação editorial · Preprints"
+    "text": "English\nOs trabalhos são publicados em fluxo contínuo após a decisão editorial, a aprovação final dos autores, a liberação técnica e o registro do DOI. O catálogo é organizado pelo ano da primeira publicação e pela coleção. Cada contribuição tem identificador OpenSci permanente, DOI específico da versão e informações documentadas sobre a avaliação.\nColeções · Avaliação editorial · Preprints"
   },
   {
     "objectID": "pt-publicacoes.html#catálogo",
@@ -116,7 +116,7 @@
     "href": "pt-conselho.html#conselho-editorial",
     "title": "Conselho Editorial",
     "section": "Conselho Editorial",
-    "text": "Conselho Editorial\nO Conselho define políticas, indica revisores e toma decisões editoriais. Os conselheiros devem aceitar expressamente o convite. Seus nomes e afiliações são divulgados com autorização.\n\nMaicon Nardino — Universidade Federal de Viçosa (UFV), Brasil.\nRodrigo Barros Rocha — Embrapa, Brasil."
+    "text": "Conselho Editorial\nO Conselho define políticas, indica revisores e toma decisões editoriais.\n\nMaicon Nardino — Universidade Federal de Viçosa (UFV), Brasil.\nRodrigo Barros Rocha — Embrapa, Brasil."
   },
   {
     "objectID": "pt-conselho.html#revisores",
@@ -144,7 +144,7 @@
     "href": "pt-autores.html#escopo-e-condições-de-publicação",
     "title": "Instruções aos autores",
     "section": "Escopo e condições de publicação",
-    "text": "Escopo e condições de publicação\nO Open Science Papers (OpenSci) é uma iniciativa independente e multidisciplinar de publicação científica em fluxo contínuo. A leitura, a submissão e a publicação são gratuitas. Não há taxas nem limites fixos de páginas ou palavras. A extensão deve ser adequada ao conteúdo, com organização clara e apresentação legível. Em casos especiais de formatação, consulte o editor-chefe, quando designado pelo Conselho Editorial. Até essa designação, dirija suas dúvidas ao Conselho pelo contato institucional."
+    "text": "Escopo e condições de publicação\nO Open Science Papers (OpenSci) é uma iniciativa independente e multidisciplinar de publicação científica em fluxo contínuo. A leitura, a submissão e a publicação são gratuitas. Não há taxas nem limites fixos de páginas ou palavras. A extensão deve ser adequada ao conteúdo, com organização clara e apresentação legível. Em casos especiais de formatação, consulte o Conselho Editorial pelo contato institucional."
   },
   {
     "objectID": "pt-autores.html#modelos-e-preparação-dos-arquivos",
@@ -158,7 +158,7 @@
     "href": "pt-autores.html#coleções-e-organização-científica",
     "title": "Instruções aos autores",
     "section": "Coleções e organização científica",
-    "text": "Coleções e organização científica\nIndique uma coleção principal. Adapte a estrutura do manuscrito à contribuição. A tabela apresenta sugestões para cada coleção, inclusive para trabalhos aos quais não se aplica a estrutura IMRaD (introdução, métodos, resultados e discussão).\n\n\n\n\n\n\n\nColeção\nElementos recomendados\n\n\n\n\nOpenSci-RP — Artigos de pesquisa\nProblema, fundamentação, delineamento do estudo ou desenvolvimento teórico, resultados, interpretação e conclusão.\n\n\nOpenSci-MN — Notas matemáticas\nDefinições, hipóteses, proposições, demonstrações, exemplos ou contraexemplos.\n\n\nOpenSci-MM — Métodos e modelos\nMotivação, método, pressupostos, propriedades, avaliação ou aplicação pertinente, limitações.\n\n\nOpenSci-RV — Artigos de revisão\nObjetivo, escopo, fontes e critérios coerentes com o tipo de revisão, síntese e lacunas.\n\n\nOpenSci-RC — Resenhas críticas\nReferência completa da obra, contexto, síntese fiel, análise argumentada e conflitos pertinentes.\n\n\nOpenSci-BI — Biografias e entrevistas\nContexto, fontes, cronologia ou roteiro, análise e permissões específicas.\n\n\nOpenSci-DP — Artigos de dados\nProveniência, coleta, variáveis, unidades, curadoria, qualidade, acesso, licença e limitações.\n\n\nOpenSci-ER — Recursos educacionais\nPúblico, objetivos de aprendizagem, conteúdo, atividades e orientações de uso.\n\n\nOpenSci-BK — Livros e monografias\nEscopo, público, organização em capítulos, desenvolvimento, referências e materiais pertinentes.\n\n\n\nA recepção de trabalhos na coleção OpenSci-BI depende da adoção do formulário de autorização de entrevistas. Registre separadamente as permissões para identidade, afiliação, gravação, transcrição, citações, fotografias, áudio e vídeo; eventual transcrição ou tradução por IA exige autorização específica. Os documentos assinados permanecem em acesso restrito. Entrevistas empregadas como dados de pesquisa empírica integram OpenSci-RP. Consulte as políticas editoriais. Forneça dados, códigos e simulações quando pertinentes à contribuição. Trabalhos teóricos e revisões devem apresentar fundamentação adequada à sua natureza."
+    "text": "Coleções e organização científica\nIndique uma coleção principal. Adapte a estrutura do manuscrito à contribuição. A tabela apresenta sugestões para cada coleção, inclusive para trabalhos aos quais não se aplica a estrutura IMRaD (introdução, métodos, resultados e discussão).\n\n\n\n\n\n\n\nColeção\nElementos recomendados\n\n\n\n\nOpenSci-RP — Artigos de pesquisa\nProblema, fundamentação, delineamento do estudo ou desenvolvimento teórico, resultados, interpretação e conclusão.\n\n\nOpenSci-MN — Notas matemáticas\nDefinições, hipóteses, proposições, demonstrações, exemplos ou contraexemplos.\n\n\nOpenSci-MM — Métodos e modelos\nMotivação, método, pressupostos, propriedades, avaliação ou aplicação pertinente, limitações.\n\n\nOpenSci-RA — Artigos de revisão\nObjetivo, escopo, fontes e critérios coerentes com o tipo de revisão, síntese e lacunas.\n\n\nOpenSci-RC — Resenhas críticas\nReferência completa da obra, contexto, síntese fiel, análise argumentada e conflitos pertinentes.\n\n\nOpenSci-BI — Biografias e entrevistas\nContexto, fontes, cronologia ou roteiro, análise e permissões específicas.\n\n\nOpenSci-DP — Artigos de dados\nProveniência, coleta, variáveis, unidades, curadoria, qualidade, acesso, licença e limitações.\n\n\nOpenSci-ER — Recursos educacionais\nPúblico, objetivos de aprendizagem, conteúdo, atividades e orientações de uso.\n\n\nOpenSci-BM — Livros e monografias\nEscopo, público, organização em capítulos, desenvolvimento, referências e materiais pertinentes.\n\n\n\nA recepção de trabalhos na coleção OpenSci-BI depende da adoção do formulário de autorização de entrevistas. Registre separadamente as permissões para identidade, afiliação, gravação, transcrição, citações, fotografias, áudio e vídeo; eventual transcrição ou tradução por IA exige autorização específica. Os documentos assinados permanecem em acesso restrito. Entrevistas empregadas como dados de pesquisa empírica integram OpenSci-RP. Consulte as políticas editoriais. Forneça dados, códigos e simulações quando pertinentes à contribuição. Trabalhos teóricos e revisões devem apresentar fundamentação adequada à sua natureza."
   },
   {
     "objectID": "pt-autores.html#formatação-do-manuscrito",
@@ -305,7 +305,7 @@
     "href": "authors.html#scope-and-publishing-conditions",
     "title": "Instructions for authors",
     "section": "Scope and publishing conditions",
-    "text": "Scope and publishing conditions\nOpen Science Papers (OpenSci) is an independent, multidisciplinary publishing initiative organized for continuous publication. Reading, submission and publication are free of charge. There are no fees or fixed page or word limits. Length should suit the content, with clear organization and readable presentation. Special formatting cases may be discussed with the Editor-in-Chief when designated by the Editorial Board; until such designation, contact the Board through the institutional email."
+    "text": "Scope and publishing conditions\nOpen Science Papers (OpenSci) is an independent, multidisciplinary publishing initiative organized for continuous publication. Reading, submission and publication are free of charge. There are no fees or fixed page or word limits. Length should suit the content, with clear organization and readable presentation. For special formatting cases, contact the Editorial Board through the institutional email."
   },
   {
     "objectID": "authors.html#templates-and-file-preparation",
@@ -319,7 +319,7 @@
     "href": "authors.html#collections-and-scientific-organization",
     "title": "Instructions for authors",
     "section": "Collections and scientific organization",
-    "text": "Collections and scientific organization\nPropose one primary collection and adapt the manuscript structure to the contribution. The table gives suggestions for each collection, including work for which IMRaD (Introduction, Methods, Results and Discussion) is unsuitable.\n\n\n\n\n\n\n\nCollection\nRecommended elements\n\n\n\n\nOpenSci-RP — Research Papers\nProblem, background, study design or theoretical development, results, interpretation and conclusion.\n\n\nOpenSci-MN — Mathematical Notes\nDefinitions, assumptions, propositions, proofs, examples or counterexamples.\n\n\nOpenSci-MM — Methods & Models\nMotivation, method, assumptions, properties, relevant assessment or application, limitations.\n\n\nOpenSci-RV — Review Articles\nObjective, scope, sources and criteria suited to the review type, synthesis and gaps.\n\n\nOpenSci-RC — Critical Reviews\nFull reference of the work, context, accurate summary, reasoned critique and relevant conflicts.\n\n\nOpenSci-BI — Biographies & Interviews\nContext, sources, chronology or interview guide, analysis and specific permissions.\n\n\nOpenSci-DP — Data Papers\nProvenance, collection, variables, units, curation, quality, access, license and limitations.\n\n\nOpenSci-ER — Educational Resources\nAudience, learning objectives, content, activities and guidance for use.\n\n\nOpenSci-BK — Books & Monographs\nScope, audience, chapter organization, development, references and relevant materials.\n\n\n\nThe interview authorization form must be adopted before submissions to OpenSci-BI can open. Record permissions separately for identity, affiliation, recording, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires specific authorization. Signed records remain restricted. Interviews used as empirical research data belong in OpenSci-RP. See the editorial policies. Provide data, code and simulations when relevant to the contribution. Theoretical works and reviews should provide the evidence appropriate to their nature."
+    "text": "Collections and scientific organization\nPropose one primary collection and adapt the manuscript structure to the contribution. The table gives suggestions for each collection, including work for which IMRaD (Introduction, Methods, Results and Discussion) is unsuitable.\n\n\n\n\n\n\n\nCollection\nRecommended elements\n\n\n\n\nOpenSci-RP — Research Papers\nProblem, background, study design or theoretical development, results, interpretation and conclusion.\n\n\nOpenSci-MN — Mathematical Notes\nDefinitions, assumptions, propositions, proofs, examples or counterexamples.\n\n\nOpenSci-MM — Methods & Models\nMotivation, method, assumptions, properties, relevant assessment or application, limitations.\n\n\nOpenSci-RA — Review Articles\nObjective, scope, sources and criteria suited to the review type, synthesis and gaps.\n\n\nOpenSci-RC — Critical Reviews\nFull reference of the work, context, accurate summary, reasoned critique and relevant conflicts.\n\n\nOpenSci-BI — Biographies & Interviews\nContext, sources, chronology or interview guide, analysis and specific permissions.\n\n\nOpenSci-DP — Data Papers\nProvenance, collection, variables, units, curation, quality, access, license and limitations.\n\n\nOpenSci-ER — Educational Resources\nAudience, learning objectives, content, activities and guidance for use.\n\n\nOpenSci-BM — Books & Monographs\nScope, audience, chapter organization, development, references and relevant materials.\n\n\n\nThe interview authorization form must be adopted before submissions to OpenSci-BI can open. Record permissions separately for identity, affiliation, recording, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires specific authorization. Signed records remain restricted. Interviews used as empirical research data belong in OpenSci-RP. See the editorial policies. Provide data, code and simulations when relevant to the contribution. Theoretical works and reviews should provide the evidence appropriate to their nature."
   },
   {
     "objectID": "authors.html#manuscript-formatting",
@@ -389,7 +389,7 @@
     "href": "about.html#principles",
     "title": "About OpenSci",
     "section": "Principles",
-    "text": "Principles\nAcademic freedom, free access, methodological rigor, respect for authorship, independent editorial decisions and transparent assessment guide our work.\nOpenSci is an independent initiative. OpenSci has its own institutional identity, separate from the research institutions and funding agencies affiliated with its contributors."
+    "text": "Principles\nAcademic freedom, free access, methodological rigor, respect for authorship, independent editorial decisions and transparent assessment guide our work.\nOpenSci is an independent initiative with its own institutional identity, separate from the research institutions and funding agencies affiliated with its contributors."
   },
   {
     "objectID": "about.html#scope",
@@ -438,7 +438,7 @@
     "href": "board.html#editorial-board",
     "title": "Editorial Board",
     "section": "Editorial Board",
-    "text": "Editorial Board\nThe Board defines policies, appoints reviewers and makes editorial decisions. Members must expressly accept the invitation. Their names and affiliations are published with permission.\n\nMaicon Nardino — Universidade Federal de Viçosa (UFV), Brazil.\nRodrigo Barros Rocha — Embrapa, Brazil."
+    "text": "Editorial Board\nThe Board defines policies, appoints reviewers and makes editorial decisions.\n\nMaicon Nardino — Universidade Federal de Viçosa (UFV), Brazil.\nRodrigo Barros Rocha — Embrapa, Brazil."
   },
   {
     "objectID": "board.html#reviewers",
