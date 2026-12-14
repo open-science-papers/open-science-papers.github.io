@@ -34,7 +34,7 @@ Métodos, modelos, estimadores, procedimentos inferenciais, algoritmos e otimiza
 ::: {.osp-panel}
 ### Artigos de revisão
 
-`OpenSci-RV`
+`OpenSci-RA`
 
 Sínteses críticas da literatura científica.
 :::
@@ -69,7 +69,7 @@ Recursos científicos de ensino e aprendizagem.
 ::: {.osp-panel}
 ### Livros e monografias
 
-`OpenSci-BK`
+`OpenSci-BM`
 
 Livros científicos, monografias, tratados e obras de referência.
 :::
