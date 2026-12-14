@@ -7,11 +7,11 @@ toc: false
 
 [Português](pt-preprints.qmd){.osp-language}
 
-The catalogue lists manuscripts that authors have made public before formal peer-reviewed publication. OSP lists them separately from its editorial assessment process and reports review status only when public evidence is available.
+The catalogue lists manuscripts that authors have made public before formal peer-reviewed publication. OpenSci lists them separately from its editorial assessment process and reports review status only when public evidence is available.
 
 ## Freedom to submit to other journals
 
-Authors may submit a preprint listed in OSP to any other journal without OSP's permission, subject to that journal's preprint and submission policies and applicable rights and agreements. Listing alone neither transfers copyright nor constitutes an editorial submission or a commitment to publish in OSP. If the work is subsequently published, inform OSP of the publication DOI or URL so the bibliographic record can be updated.
+Authors may submit a preprint listed in OpenSci to any other journal without OpenSci's permission, subject to that journal's preprint and submission policies and applicable rights and agreements. Listing alone neither transfers copyright nor constitutes an editorial submission or a commitment to publish in OpenSci. If the work is subsequently published, inform OpenSci of the publication DOI or URL so the bibliographic record can be updated.
 
 ## Catalogue
 
@@ -19,6 +19,6 @@ Authors may submit a preprint listed in OSP to any other journal without OSP's p
 
 ## Listing a preprint
 
-Once listing requests open, contact [OSP](mailto:open.science.papers@gmail.com) with the public record URL or DOI, title, authors, version, date and license. Obtain all coauthors’ agreement and check rights, research ethics, confidentiality and the target journal’s preprint policy before deposit.
+Once listing requests open, contact [OpenSci](mailto:open.science.papers@gmail.com) with the public record URL or DOI, title, authors, version, date and license. Obtain all coauthors’ agreement and check rights, research ethics, confidentiality and the target journal’s preprint policy before deposit.
 
 Provide only public metadata and authorized links to existing records. Identify each version and link any later journal publication separately. The [editorial policies](policies.qmd) govern separate curation and assessment.

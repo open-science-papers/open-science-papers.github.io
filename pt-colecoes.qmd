@@ -13,63 +13,63 @@ Cada publicação tem uma coleção principal, definida pela natureza da contrib
 ::: {.osp-panel}
 ### Artigos de pesquisa
 
-`OSP-RP`
+`OpenSci-RP`
 
 Pesquisa original teórica, empírica, experimental ou aplicada.
 :::
 ::: {.osp-panel}
 ### Notas matemáticas
 
-`OSP-MN`
+`OpenSci-MN`
 
 Notas, demonstrações, propriedades, contraexemplos e resultados concisos.
 :::
 ::: {.osp-panel}
 ### Métodos e modelos
 
-`OSP-MM`
+`OpenSci-MM`
 
 Métodos, modelos, estimadores, procedimentos inferenciais, algoritmos e otimização.
 :::
 ::: {.osp-panel}
 ### Artigos de revisão
 
-`OSP-RV`
+`OpenSci-RV`
 
 Sínteses críticas da literatura científica.
 :::
 ::: {.osp-panel}
 ### Resenhas críticas
 
-`OSP-RC`
+`OpenSci-RC`
 
 Avaliações críticas de obras individuais ou conjuntos delimitados.
 :::
 ::: {.osp-panel}
 ### Biografias e entrevistas
 
-`OSP-BI`
+`OpenSci-BI`
 
 Biografias, trajetórias intelectuais, história oral e entrevistas acadêmicas.
 :::
 ::: {.osp-panel}
 ### Artigos de dados
 
-`OSP-DP`
+`OpenSci-DP`
 
 Descrição, curadoria e documentação de conjuntos de dados científicos.
 :::
 ::: {.osp-panel}
 ### Recursos educacionais
 
-`OSP-ER`
+`OpenSci-ER`
 
 Recursos científicos de ensino e aprendizagem.
 :::
 ::: {.osp-panel}
 ### Livros e monografias
 
-`OSP-BK`
+`OpenSci-BK`
 
 Livros científicos, monografias, tratados e obras de referência.
 :::
@@ -77,4 +77,4 @@ Livros científicos, monografias, tratados e obras de referência.
 
 ## Classificação
 
-Artigos de revisão sintetizam a literatura científica. Resenhas críticas examinam uma obra ou um conjunto delimitado de obras. Entrevistas biográficas pertencem a OSP-BI; entrevistas utilizadas como dados de pesquisa empírica pertencem a OSP-RP. Textos de trabalho (working papers) podem integrar o catálogo de [preprints](pt-preprints.qmd). Consulte as [políticas](pt.qmd) sobre permissões e ética em entrevistas.
+Artigos de revisão sintetizam a literatura científica. Resenhas críticas examinam uma obra ou um conjunto delimitado de obras. Entrevistas biográficas pertencem a OpenSci-BI; entrevistas utilizadas como dados de pesquisa empírica pertencem a OpenSci-RP. Textos de trabalho (working papers) podem integrar o catálogo de [preprints](pt-preprints.qmd). Consulte as [políticas](pt.qmd) sobre permissões e ética em entrevistas.

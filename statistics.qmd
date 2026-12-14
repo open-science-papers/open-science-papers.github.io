@@ -19,6 +19,6 @@ These indicators describe access and use. They do not measure scientific quality
 
 **Geography.** Country-level estimates use only portal traffic. Country counts will be displayed only when they reach ten views. Totals may differ when categories are suppressed or unavailable. The threshold alone does not ensure anonymity. Stable article paths allow page-level measurement; portal and repository events can involve the same person.
 
-**Privacy.** Portal analytics are currently inactive. The privacy notice and configuration must be completed before activation. OSP publishes aggregated data, never individual profiles, IP addresses or exact locations.
+**Privacy.** Portal analytics are currently inactive. The privacy notice and configuration must be completed before activation. OpenSci publishes aggregated data, never individual profiles, IP addresses or exact locations.
 
 Sources: [Zenodo usage statistics](https://zenodo.org/help/statistics), [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/about/), [Cloudflare dimensions](https://developers.cloudflare.com/web-analytics/data-metrics/dimensions/). [Editorial policies](policies.qmd).

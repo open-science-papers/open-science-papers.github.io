@@ -13,7 +13,7 @@ Editorial submissions are closed. For now, send inquiries only.
 
 ## Scope and publishing conditions
 
-Open Science Papers (OSP) is an independent, multidisciplinary publishing initiative organized for continuous publication. Reading, submission and publication are free of charge. **There are no fees or fixed page or word limits.** Length should suit the content, with clear organization and readable presentation. Special formatting cases may be discussed with the Editor-in-Chief when designated by the Editorial Board; until such designation, contact the Board through the [institutional email](mailto:open.science.papers@gmail.com).
+Open Science Papers (OpenSci) is an independent, multidisciplinary publishing initiative organized for continuous publication. Reading, submission and publication are free of charge. **There are no fees or fixed page or word limits.** Length should suit the content, with clear organization and readable presentation. Special formatting cases may be discussed with the Editor-in-Chief when designated by the Editorial Board; until such designation, contact the Board through the [institutional email](mailto:open.science.papers@gmail.com).
 
 ## Templates and file preparation
 
@@ -22,15 +22,15 @@ Authors may use Word or LaTeX. Both formats follow the same scientific assessmen
 ::: {.osp-grid}
 ::: {.osp-panel}
 ### Word
-[English template](downloads/OSP_Word_EN.docx){.btn .btn-primary}
+[English template](downloads/OpenSci_Word_EN.docx){.btn .btn-primary}
 
-[Portuguese template](downloads/OSP_Word_PT.docx) · [PDF example (EN)](downloads/OSP_Word_Example_EN.pdf) · [PDF example (PT)](downloads/OSP_Word_Example_PT.pdf) · [Complete package](downloads/OSP_Word_Submission.zip)
+[Portuguese template](downloads/OpenSci_Word_PT.docx) · [PDF example (EN)](downloads/OpenSci_Word_Example_EN.pdf) · [PDF example (PT)](downloads/OpenSci_Word_Example_PT.pdf) · [Complete package](downloads/OpenSci_Word_Submission.zip)
 :::
 ::: {.osp-panel}
 ### LaTeX
-[PT/EN source package](downloads/OSP_LaTeX_Submission.zip){.btn .btn-primary}
+[PT/EN source package](downloads/OpenSci_LaTeX_Submission.zip){.btn .btn-primary}
 
-[PDF example (EN)](downloads/OSP_LaTeX_Example_EN.pdf) · [PDF example (PT)](downloads/OSP_LaTeX_Example_PT.pdf)
+[PDF example (EN)](downloads/OpenSci_LaTeX_Example_EN.pdf) · [PDF example (PT)](downloads/OpenSci_LaTeX_Example_PT.pdf)
 :::
 :::
 
@@ -40,17 +40,17 @@ Propose one [primary collection](collections.qmd) and adapt the manuscript struc
 
 | Collection | Recommended elements |
 |---|---|
-| OSP-RP — Research Papers | Problem, background, study design or theoretical development, results, interpretation and conclusion. |
-| OSP-MN — Mathematical Notes | Definitions, assumptions, propositions, proofs, examples or counterexamples. |
-| OSP-MM — Methods & Models | Motivation, method, assumptions, properties, relevant assessment or application, limitations. |
-| OSP-RV — Review Articles | Objective, scope, sources and criteria suited to the review type, synthesis and gaps. |
-| OSP-RC — Critical Reviews | Full reference of the work, context, accurate summary, reasoned critique and relevant conflicts. |
-| OSP-BI — Biographies & Interviews | Context, sources, chronology or interview guide, analysis and specific permissions. |
-| OSP-DP — Data Papers | Provenance, collection, variables, units, curation, quality, access, license and limitations. |
-| OSP-ER — Educational Resources | Audience, learning objectives, content, activities and guidance for use. |
-| OSP-BK — Books & Monographs | Scope, audience, chapter organization, development, references and relevant materials. |
+| OpenSci-RP — Research Papers | Problem, background, study design or theoretical development, results, interpretation and conclusion. |
+| OpenSci-MN — Mathematical Notes | Definitions, assumptions, propositions, proofs, examples or counterexamples. |
+| OpenSci-MM — Methods & Models | Motivation, method, assumptions, properties, relevant assessment or application, limitations. |
+| OpenSci-RV — Review Articles | Objective, scope, sources and criteria suited to the review type, synthesis and gaps. |
+| OpenSci-RC — Critical Reviews | Full reference of the work, context, accurate summary, reasoned critique and relevant conflicts. |
+| OpenSci-BI — Biographies & Interviews | Context, sources, chronology or interview guide, analysis and specific permissions. |
+| OpenSci-DP — Data Papers | Provenance, collection, variables, units, curation, quality, access, license and limitations. |
+| OpenSci-ER — Educational Resources | Audience, learning objectives, content, activities and guidance for use. |
+| OpenSci-BK — Books & Monographs | Scope, audience, chapter organization, development, references and relevant materials. |
 
-The interview authorization form must be adopted before submissions to OSP-BI can open. Record permissions separately for identity, affiliation, recording, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires specific authorization. Signed records remain restricted. Interviews used as empirical research data belong in OSP-RP. See the [editorial policies](policies.qmd). Provide data, code and simulations when relevant to the contribution. Theoretical works and reviews should provide the evidence appropriate to their nature.
+The interview authorization form must be adopted before submissions to OpenSci-BI can open. Record permissions separately for identity, affiliation, recording, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires specific authorization. Signed records remain restricted. Interviews used as empirical research data belong in OpenSci-RP. See the [editorial policies](policies.qmd). Provide data, code and simulations when relevant to the contribution. Theoretical works and reviews should provide the evidence appropriate to their nature.
 
 ## Manuscript formatting
 
@@ -65,7 +65,7 @@ The interview authorization form must be adopted before submissions to OSP-BI ca
 | Notation and units | Define symbols at first use; SI units where appropriate; consistent numerical precision. |
 | References | Consistent scholarly style, preferably author–date; DOI or persistent URL when available. |
 
-Preserve the template identity without assigning an OSP publication code, publication DOI, acceptance or assessment mode to the submission. These elements are assigned or verified during editorial production. Use consistent language conventions, abbreviations, decimal separators and notation throughout.
+Preserve the template identity without assigning an OpenSci publication code, publication DOI, acceptance or assessment mode to the submission. These elements are assigned or verified during editorial production. Use consistent language conventions, abbreviations, decimal separators and notation throughout.
 
 ## Equations, tables and figures
 
@@ -76,7 +76,7 @@ Preserve the template identity without assigning an OSP publication code, public
 
 ## Citations and references
 
-OSP recommends an author–date system, with references alphabetized by first-author surname or responsible institution. Other consistent scholarly styles are accepted. Use the same style throughout the manuscript and check correspondence between citations and references. Preserve titles in their original language, author order, and the details of the edition or version actually consulted. Present the DOI as a link `https://doi.org/...` when available; otherwise use the appropriate persistent identifier or URL.
+OpenSci recommends an author–date system, with references alphabetized by first-author surname or responsible institution. Other consistent scholarly styles are accepted. Use the same style throughout the manuscript and check correspondence between citations and references. Preserve titles in their original language, author order, and the details of the edition or version actually consulted. Present the DOI as a link `https://doi.org/...` when available; otherwise use the appropriate persistent identifier or URL.
 
 ### In-text citations
 
@@ -130,7 +130,7 @@ Identify the version consulted; if subsequently published, cite the correspondin
 
 **Technical standard or normative document.** **Template:** Responsible body (Year). *Standard title* (number, edition or version). URL or DOI when available.
 
-**Publication in OSP.** **Template:** Author(s). (Year). *Title* (version). Open Science Papers, actually assigned editorial code. DOI of the published version. This template applies to editorial collections; listed-only preprints are cited through their original record.
+**Publication in OpenSci.** **Template:** Author(s). (Year). *Title* (version). Open Science Papers, actually assigned editorial code. DOI of the published version. This template applies to editorial collections; listed-only preprints are cited through their original record.
 
 ### Bibliographic integrity
 
@@ -148,9 +148,9 @@ Substantive AI use must identify the tool, purpose, scope and human verification
 
 ## Submission and editorial assessment
 
-After official opening, email [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com) with subject `OSP Submission — Short title`, proposed collection, contribution type and version. For Word, provide editable DOCX (an additional PDF if needed to check layout); for LaTeX, provide a compiled PDF and editable source ZIP, including the necessary bibliography and figures. Attach relevant supplements and declarations. A brief accompanying message may summarize the main contribution, related preprints or publications, and any special formatting or access needs. Disclose substantial overlap with previous work and explain the distinct contribution. Obtain necessary permissions for reused materials. The operational 20 MB limit per message concerns file transfer, not scholarly length; contact OSP to arrange a restricted file transfer for larger files.
+After official opening, email [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com) with subject `OpenSci Submission — Short title`, proposed collection, contribution type and version. For Word, provide editable DOCX (an additional PDF if needed to check layout); for LaTeX, provide a compiled PDF and editable source ZIP, including the necessary bibliography and figures. Attach relevant supplements and declarations. A brief accompanying message may summarize the main contribution, related preprints or publications, and any special formatting or access needs. Disclose substantial overlap with previous work and explain the distinct contribution. Obtain necessary permissions for reused materials. The operational 20 MB limit per message concerns file transfer, not scholarly length; contact OpenSci to arrange a restricted file transfer for larger files.
 
-Screening, technical verification and independent peer review are distinct procedures. The actual assessment mode will be identified according to the [editorial policies](policies.qmd). Release requires an editorial decision, final author approval, technical clearance and DOI registration. Preprint listing is a [separate workflow](preprints.qmd). Authors may submit a preprint listed in OSP to any other journal without OSP's permission, subject to the destination journal's preprint and submission policies and applicable rights and agreements. Listing entails no exclusivity or transfer of copyright and constitutes neither an editorial submission nor a commitment to publish in OSP. See the [preprint policy](preprints.qmd) for details.
+Screening, technical verification and independent peer review are distinct procedures. The actual assessment mode will be identified according to the [editorial policies](policies.qmd). Release requires an editorial decision, final author approval, technical clearance and DOI registration. Preprint listing is a [separate workflow](preprints.qmd). Authors may submit a preprint listed in OpenSci to any other journal without OpenSci's permission, subject to the destination journal's preprint and submission policies and applicable rights and agreements. Listing entails no exclusivity or transfer of copyright and constitutes neither an editorial submission nor a commitment to publish in OpenSci. See the [preprint policy](preprints.qmd) for details.
 
 ## Preparation checklist
 

@@ -19,6 +19,6 @@ Os indicadores descrevem o acesso e o uso dos recursos. Não medem a qualidade c
 
 **Geografia.** As estimativas por país utilizam somente acessos ao portal. As contagens por país serão exibidas a partir de dez visualizações. Categorias omitidas ou indisponíveis podem causar diferenças nos totais. Esse limite, por si só, não garante o anonimato. Endereços estáveis dos artigos permitem medir acessos por página; eventos no portal e no repositório podem referir-se à mesma pessoa.
 
-**Privacidade.** As estatísticas do portal estão desativadas. O aviso de privacidade e a configuração devem ser concluídos antes da ativação. O OSP publica dados agregados, nunca perfis individuais, endereços IP ou localizações exatas.
+**Privacidade.** As estatísticas do portal estão desativadas. O aviso de privacidade e a configuração devem ser concluídos antes da ativação. O OpenSci publica dados agregados, nunca perfis individuais, endereços IP ou localizações exatas.
 
 Fontes: [Estatísticas do Zenodo](https://zenodo.org/help/statistics), [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/about/), [Dimensões do Cloudflare](https://developers.cloudflare.com/web-analytics/data-metrics/dimensions/). [Políticas editoriais](pt.qmd).

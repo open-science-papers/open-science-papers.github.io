@@ -1,1 +1,1 @@
-Code and editorial prose: rights reserved pending approval of explicit distribution licenses. Individual scientific records carry their own licenses. OSP marks and logos are not licensed for third-party endorsement. No third-party rights are waived.
+Code and editorial prose: rights reserved pending approval of explicit distribution licenses. Individual scientific records carry their own licenses. OpenSci marks and logos are not licensed for third-party endorsement. No third-party rights are waived.

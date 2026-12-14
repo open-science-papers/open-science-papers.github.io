@@ -13,4 +13,4 @@ toc: false
 
 ## Software e conjuntos de dados
 
-Para cada recurso público, o OSP informará a fonte, a versão, a licença e a documentação, quando disponíveis.
+Para cada recurso público, o OpenSci informará a fonte, a versão, a licença e a documentação, quando disponíveis.

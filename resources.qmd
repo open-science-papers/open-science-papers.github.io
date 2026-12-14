@@ -13,4 +13,4 @@ toc: false
 
 ## Software and datasets
 
-For each public resource, OSP will list the source, version, license and documentation where available.
+For each public resource, OpenSci will list the source, version, license and documentation where available.

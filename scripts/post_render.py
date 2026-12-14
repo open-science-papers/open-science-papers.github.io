@@ -22,7 +22,7 @@ pairs = {
  'publications.html': ('pt-publicacoes.html','Publications','Publicações'),
  'authors.html': ('pt-autores.html','For Authors','Para autores'),
  'statistics.html': ('pt-estatisticas.html','Statistics','Estatísticas'),
- 'about.html': ('pt-sobre.html','About OSP','Sobre o OSP'),
+ 'about.html': ('pt-sobre.html','About OpenSci','Sobre o OpenSci'),
  'collections.html': ('pt-colecoes.html','Collections','Coleções'),
  'resources.html': ('pt-recursos.html','Resources','Recursos'),
  'policies.html': ('pt.html','Policies','Políticas editoriais'),

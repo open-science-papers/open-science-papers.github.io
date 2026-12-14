@@ -1,6 +1,6 @@
 # Open Science Papers — Portal v0.9-rc4-rt1
 
-Institutional portal, editorial language revision of 14/12/2026. Ten English pages, ten corresponding Portuguese pages and a 404 page. Nine editorial collections. Continuous publication: each authorized contribution is released individually with its first publication date, stable OSP identifier and a version DOI; annual grouping is not an issue or volume. Preprints are separate bibliographic listings. No external submissions are open.
+Institutional portal, editorial language revision of 14/12/2026. Ten English pages, ten corresponding Portuguese pages and a 404 page. Nine editorial collections. Continuous publication: each authorized contribution is released individually with its first publication date, stable OpenSci identifier and a version DOI; annual grouping is not an issue or volume. Preprints are separate bibliographic listings. No external submissions are open.
 
 ## Publication
 1. Review the public texts, mark/asset rights and the five unchanged template files. `website.site-url` is the intended GitHub Pages address `https://open-science-papers.github.io/`, the verified public site. Keep it synchronized with the verified public address.

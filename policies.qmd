@@ -19,27 +19,27 @@ Only mode C constitutes independent peer review. C requires two independent repo
 
 ## Integrity and publication
 
-The [collections](collections.qmd) classify contributions; the [author instructions](authors.qmd) specify submission requirements. Editorial decisions and technical clearance require two distinct people without conflicts of interest. Final author approval and DOI registration precede publication in continuous flow. The original publication date and OSP identifier remain stable. Any change to a published PDF, including typographical changes, requires a new identified version; metadata corrections are logged. Substantive changes require proportionate reassessment. Corrections and withdrawals are documented and linked to the affected record.
+The [collections](collections.qmd) classify contributions; the [author instructions](authors.qmd) specify submission requirements. Editorial decisions and technical clearance require two distinct people without conflicts of interest. Final author approval and DOI registration precede publication in continuous flow. The original publication date and OpenSci identifier remain stable. Any change to a published PDF, including typographical changes, requires a new identified version; metadata corrections are logged. Substantive changes require proportionate reassessment. Corrections and withdrawals are documented and linked to the affected record.
 
-[Preprints](preprints.qmd) are bibliographic listings outside OSP assessment modes; listing criteria apply equally to all authors. Separate curation follows the editorial workflow.
+[Preprints](preprints.qmd) are bibliographic listings outside OpenSci assessment modes; listing criteria apply equally to all authors. Separate curation follows the editorial workflow.
 
-Authors may submit a preprint listed in OSP to any other journal without OSP's permission, subject to the destination journal's policies and applicable rights and agreements. Listing entails no exclusivity or transfer of copyright and constitutes neither an editorial submission nor a commitment to publish in OSP. See the [preprint policy](preprints.qmd) for details.
+Authors may submit a preprint listed in OpenSci to any other journal without OpenSci's permission, subject to the destination journal's policies and applicable rights and agreements. Listing entails no exclusivity or transfer of copyright and constitutes neither an editorial submission nor a commitment to publish in OpenSci. See the [preprint policy](preprints.qmd) for details.
 
 ## Interviews
 
-OSP-BI requires adoption of the interview authorization form before submissions open. Record specific permissions for identity, affiliation, recordings, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires separate permission. Interviewees may check transcripts and factual quotations; authors retain responsibility for analysis and authorship. Store permissions and non-public material under restricted access. Editorial permission is separate from lawful data processing and applicable research ethics approval. Empirical research interviews belong in OSP-RP.
+OpenSci-BI requires adoption of the interview authorization form before submissions open. Record specific permissions for identity, affiliation, recordings, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires separate permission. Interviewees may check transcripts and factual quotations; authors retain responsibility for analysis and authorship. Store permissions and non-public material under restricted access. Editorial permission is separate from lawful data processing and applicable research ethics approval. Empirical research interviews belong in OpenSci-RP.
 
 ## Artificial intelligence
 
-All authors must give express, informed authorization for editorial AI assistance for each submitted version before processing. AI may assist language, translation, formatting and documented scientific checks; the editorial team verifies substantive outputs. People assess contributions and make editorial decisions in accordance with OSP governance. Authors approve substantive changes and the final version. Disclose substantive author and editorial AI use, including tool, purpose, scope and human verification.
+All authors must give express, informed authorization for editorial AI assistance for each submitted version before processing. AI may assist language, translation, formatting and documented scientific checks; the editorial team verifies substantive outputs. People assess contributions and make editorial decisions in accordance with OpenSci governance. Authors approve substantive changes and the final version. Disclose substantive author and editorial AI use, including tool, purpose, scope and human verification.
 
 Before processing confidential material, verify the tool’s retention, training, access, transfer and confidentiality conditions. Services that reuse confidential material for training or whose confidentiality cannot be verified are unsuitable. Use only the data needed, restrict access and avoid processing sensitive data by default. Authorization does not replace the applicable lawful basis.
 
 ## Privacy and licensing
 
-Before receiving submissions or activating portal analytics, OSP will identify the data controller and publish its privacy notice. Confidential files and signed authorizations remain restricted. Contact OSP for privacy requests. See [usage statistics](statistics.qmd) for aggregate measurement.
+Before receiving submissions or activating portal analytics, OpenSci will identify the data controller and publish its privacy notice. Confidential files and signed authorizations remain restricted. Contact OpenSci for privacy requests. See [usage statistics](statistics.qmd) for aggregate measurement.
 
-OSP charges no submission or publication fees and requires no copyright transfer. Each publication identifies its license; CC BY 4.0 is preferred for texts where rights permit, with suitable licenses for data and software. Respect third-party rights and any restrictions.
+OpenSci charges no submission or publication fees and requires no copyright transfer. Each publication identifies its license; CC BY 4.0 is preferred for texts where rights permit, with suitable licenses for data and software. Respect third-party rights and any restrictions.
 
 ## Complaints and appeals
 

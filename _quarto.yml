@@ -28,7 +28,7 @@ website:
     - text: About
       menu:
       - href: about.qmd
-        text: About OSP
+        text: About OpenSci
       - href: collections.qmd
         text: Collections
       - href: resources.qmd

@@ -1,5 +1,5 @@
 ---
-title: "Sobre o OSP"
+title: "Sobre o OpenSci"
 description: "Missão, princípios e escopo científico."
 lang: pt-BR
 toc: false
@@ -13,7 +13,7 @@ Criado em 2026, o Open Science Papers promove a divulgação, a preservação e 
 
 Liberdade acadêmica, acesso gratuito, rigor metodológico, respeito à autoria, independência das decisões editoriais e transparência da avaliação orientam nosso trabalho.
 
-O OSP é uma iniciativa independente. O OSP tem identidade institucional própria, distinta das instituições de pesquisa e agências de fomento às quais seus colaboradores estejam vinculados.
+O OpenSci é uma iniciativa independente. O OpenSci tem identidade institucional própria, distinta das instituições de pesquisa e agências de fomento às quais seus colaboradores estejam vinculados.
 
 ## Escopo
 
@@ -21,7 +21,7 @@ Matemática, estatística, ciências naturais e agrárias, humanidades e pesquis
 
 ## Infraestrutura
 
-O portal reúne publicações editoriais e um catálogo independente de preprints. Os registros científicos são depositados no [Zenodo](https://zenodo.org/communities/open-science-papers). O OSP ainda não é um periódico indexado.
+O portal reúne publicações editoriais e um catálogo independente de preprints. Os registros científicos são depositados no [Zenodo](https://zenodo.org/communities/open-science-papers). O OpenSci ainda não é um periódico indexado.
 
 ## Editora
 

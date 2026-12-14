@@ -1,5 +1,5 @@
 ---
-title: "About OSP"
+title: "About OpenSci"
 description: "Mission, principles and scientific scope."
 lang: en
 toc: false
@@ -13,7 +13,7 @@ Established in 2026, Open Science Papers promotes the dissemination, preservatio
 
 Academic freedom, free access, methodological rigor, respect for authorship, independent editorial decisions and transparent assessment guide our work.
 
-OSP is an independent initiative. OSP has its own institutional identity, separate from the research institutions and funding agencies affiliated with its contributors.
+OpenSci is an independent initiative. OpenSci has its own institutional identity, separate from the research institutions and funding agencies affiliated with its contributors.
 
 ## Scope
 
@@ -21,7 +21,7 @@ The scope includes mathematics, statistics, natural and agricultural sciences, h
 
 ## Infrastructure
 
-The website provides access to editorial publications and a separate preprint catalogue. Persistent scientific records are hosted in [Zenodo](https://zenodo.org/communities/open-science-papers). OSP is not currently an indexed journal.
+The website provides access to editorial publications and a separate preprint catalogue. Persistent scientific records are hosted in [Zenodo](https://zenodo.org/communities/open-science-papers). OpenSci is not currently an indexed journal.
 
 ## Publisher
 

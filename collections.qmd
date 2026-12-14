@@ -13,63 +13,63 @@ Each publication has one primary collection based on its main contribution. Keyw
 ::: {.osp-panel}
 ### Research Papers
 
-`OSP-RP`
+`OpenSci-RP`
 
 Original theoretical, empirical, experimental or applied research.
 :::
 ::: {.osp-panel}
 ### Mathematical Notes
 
-`OSP-MN`
+`OpenSci-MN`
 
 Notes, proofs, properties, counterexamples and concise results.
 :::
 ::: {.osp-panel}
 ### Methods & Models
 
-`OSP-MM`
+`OpenSci-MM`
 
 Methods, models, estimators, inferential procedures, algorithms and optimization.
 :::
 ::: {.osp-panel}
 ### Review Articles
 
-`OSP-RV`
+`OpenSci-RV`
 
 Critical syntheses of the scientific literature.
 :::
 ::: {.osp-panel}
 ### Critical Reviews
 
-`OSP-RC`
+`OpenSci-RC`
 
 Critical assessments of individual works or defined sets of works.
 :::
 ::: {.osp-panel}
 ### Biographies & Interviews
 
-`OSP-BI`
+`OpenSci-BI`
 
 Biographies, intellectual histories, oral history and scholarly interviews.
 :::
 ::: {.osp-panel}
 ### Data Papers
 
-`OSP-DP`
+`OpenSci-DP`
 
 Description, curation and documentation of research datasets.
 :::
 ::: {.osp-panel}
 ### Educational Resources
 
-`OSP-ER`
+`OpenSci-ER`
 
 Scholarly teaching and learning resources.
 :::
 ::: {.osp-panel}
 ### Books & Monographs
 
-`OSP-BK`
+`OpenSci-BK`
 
 Scholarly books, monographs, treatises and reference works.
 :::
@@ -77,4 +77,4 @@ Scholarly books, monographs, treatises and reference works.
 
 ## Classification
 
-Review Articles synthesize literature. Critical Reviews examine a particular work or a defined set of works. Biographical interviews belong in OSP-BI; interviews used as empirical research data belong in OSP-RP. Working papers may be listed as [preprints](preprints.qmd). See [policies](policies.qmd) for interview permissions and ethics.
+Review Articles synthesize literature. Critical Reviews examine a particular work or a defined set of works. Biographical interviews belong in OpenSci-BI; interviews used as empirical research data belong in OpenSci-RP. Working papers may be listed as [preprints](preprints.qmd). See [policies](policies.qmd) for interview permissions and ethics.
