@@ -1,0 +1,54 @@
+---
+title: "Instructions for Authors / Instruções para autores"
+description: "Free submission, Word and LaTeX templates, editorial requirements and continuous publication at OSP."
+lang: en
+---
+
+::: {.callout-important}
+**Submissions are currently closed / Submissões ainda fechadas.** Do not send unpublished manuscripts before the official opening. The downloadable templates are provided for review pending final adoption.
+:::
+
+## Download templates / Baixar modelos
+
+::: {.osp-grid}
+::: {.osp-panel}
+### LaTeX
+[Download source ZIP](downloads/OSP_LaTeX_Submission_v0.9-rc2.zip){.btn .btn-primary}
+
+[Demonstration PDF](downloads/OSP_LaTeX_Example_v0.9-rc2.pdf)
+:::
+::: {.osp-panel}
+### Word
+[Download editable DOCX](downloads/OSP_Submission_Template_v0.9-rc2.docx){.btn .btn-primary}
+
+[ZIP with instructions](downloads/OSP_Word_Submission_v0.9-rc2.zip) · [Demonstration PDF](downloads/OSP_Word_Example_v0.9-rc2.pdf)
+:::
+:::
+
+Both formats have equal editorial standing. Examples are not publications. Replace placeholders; do not assign your own OSP code, DOI or assessment status. Third-party materials retain their licenses; the OSP mark does not imply acceptance.
+
+## English
+
+### 1. Prepare your contribution
+Choose one proposed [editorial collection](collections.qmd). Include title, authors, verified affiliations, ORCID when available, corresponding author, abstract, keywords, appropriate argument/methods, findings and references. Provide applicable authorship, funding, conflict, ethics, data/code, rights and AI-use declarations. Data or code are required only when relevant. All authors must agree to submission.
+
+### 2. Submit after opening
+Email [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com), subject `OSP Submission — Short title`. Include the proposed collection, contribution type and version. Attach PDF and source ZIP (LaTeX) or editable DOCX (Word), plus applicable supplementary files and declarations. Maximum attachment budget: 20 MB; request a restricted named transfer for larger files. Do not send sensitive data by email or public links to unpublished manuscripts. The receipt acknowledgment and internal ID are not acceptance.
+
+### 3. Assessment and release
+All authors expressly authorize AI-assisted editorial work before processing, after receiving the privacy notice and tool conditions. Editors and reviewers retain human responsibility; substantive changes and the final version require author approval. Assessment is declared separately from collection. Biographical interviews require documented specific permissions; empirical research interviews follow applicable ethics requirements. See [policies](policies.qmd).
+
+No submission or publication fees. Accepted contributions are released individually in continuous publication after all author and editorial authorizations, technical checks and DOI registration are complete. There is no wait for an issue to close. The [preprints catalogue](preprints.qmd) is independent of the editorial workflow.
+
+## Português
+
+### 1. Preparação
+Escolha uma das [nove coleções](collections.qmd). Inclua título, autoria, afiliações verificadas, ORCID quando disponível, autor correspondente, resumo, palavras-chave, argumentação ou métodos, resultados e referências. Apresente as declarações pertinentes de contribuições, financiamento, conflitos, ética, disponibilidade de dados/código, direitos e uso de IA. Não se exigem dados ou código quando não aplicáveis. Todos os autores devem concordar com a submissão. Os dois modelos têm igual valor editorial; os exemplos não são publicações.
+
+### 2. Envio após abertura
+Enviar para [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com), assunto `OSP Submission — Título curto`. Informar coleção proposta, tipo e versão. Anexar PDF e ZIP das fontes (LaTeX) ou DOCX editável (Word), além de suplementos e declarações aplicáveis. Limite operacional de 20 MB; para arquivos maiores, solicitar transferência restrita nominal. Não enviar dados sensíveis por e-mail nem links públicos de inéditos. Confirmação de recebimento e ID interno não representam aceite.
+
+### 3. Avaliação e publicação
+A assistência por IA requer autorização individual dos autores após ciência das condições da ferramenta e privacidade; a responsabilidade é humana. Alterações substantivas e versão final exigem aprovação autoral. A modalidade de avaliação é distinta da coleção. Entrevistas biográficas exigem permissões específicas documentadas; entrevistas empíricas seguem os requisitos éticos aplicáveis. Consulte as [políticas em português](pt.qmd).
+
+Não há taxas de submissão ou publicação. O regime é de **publicação em fluxo contínuo**: cada contribuição aprovada é disponibilizada individualmente após as autorizações editorial e autoral, conferência técnica e registro do DOI, sem aguardar fascículos. O catálogo de [preprints](preprints.qmd) é independente.

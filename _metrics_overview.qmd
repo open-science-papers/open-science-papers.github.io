@@ -1,0 +1,30 @@
+**Cloudflare reporting period:** Not yet available.
+
+| Portal indicator | Count |
+| --- | --- |
+| Page views | Unavailable |
+| Visits | Unavailable |
+| Countries shown (threshold ≥10) | Unavailable |
+
+### Page views by path
+
+No measured page-level data have been imported.
+
+### Geographic reach
+
+No country breakdown available for publication.
+
+### Monthly history — complete calendar months
+
+No completed calendar months have been imported. Missing observations are not zero.
+
+### Zenodo record metrics
+
+Registered public records: 0. Version-specific unique-event counts, not distinct readers.
+
+#### Preprints
+
+No records registered.
+#### Publications
+
+No records registered.

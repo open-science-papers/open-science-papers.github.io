@@ -1,0 +1,24 @@
+---
+title: "About"
+description: Mission, principles and scope of independent open scientific communication.
+---
+
+**Mission.** Promote the dissemination, preservation and discussion of scientific knowledge with free access and academic freedom across disciplines.
+
+**Vision.** Contribute to a transparent, verifiable and intellectually independent research culture.
+
+**Principles.** Open science; no fees for authors or readers; methodological rigor; respect for authorship and intellectual diversity; independent decisions; human responsibility; transparency about versions and assessment. OSP does not formally represent a university or funder without authorization. The community is a curated repository, not an indexed journal or certification of peer review.
+
+**Scope.** OSP welcomes scholarly contributions in mathematics, statistics, natural and agricultural sciences, humanities and interdisciplinary fields, organized into nine editorial collections: Research Papers, Mathematical Notes, Methods & Models, Review Articles, Critical Reviews, Biographies & Interviews, Data Papers, Educational Resources, and Books & Monographs. See [Collections](collections.qmd).
+
+## Continuous publication
+
+Each authorized editorial contribution is published individually, with a publication date, persistent identifier and version. The annual catalogue does not impose a schedule of issues.
+
+## Contact
+
+[open.science.papers@gmail.com](mailto:open.science.papers@gmail.com)
+
+## Infrastructure
+
+The OSP portal provides discovery and editorial information; persistent public records are hosted in open repositories such as Zenodo.

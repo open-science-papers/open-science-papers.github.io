@@ -1,0 +1,27 @@
+/* OSP visual identity — accessible contrast, responsive layouts */
+:root { --osp-ink:#183e49; --osp-accent:#176e66; --osp-line:#d4e2e0; --osp-pale:#f2f7f6; }
+.navbar { background:var(--osp-ink)!important; }
+.navbar .navbar-brand,.navbar .nav-link { color:#fff!important; }
+.navbar-logo { max-height:42px; border-radius:5px; }
+.navbar .dropdown-menu .dropdown-item { color:var(--osp-ink); }
+.navbar .dropdown-menu .dropdown-item:focus-visible, a:focus-visible, button:focus-visible { outline:3px solid #b76830; outline-offset:3px; }
+.osp-hero { padding:clamp(1.25rem,4vw,3rem); background:var(--osp-pale); border:1px solid var(--osp-line); border-radius:.75rem; text-align:center; margin-bottom:1.5rem; }
+.osp-brand { width:min(100%,680px); height:auto; margin:0 auto 1.25rem; display:block; }
+.osp-hero .btn,.osp-panel .btn { margin:.35rem .15rem; white-space:normal; }
+.osp-grid,.osp-pillars { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:1rem; margin:1rem 0 1.6rem; }
+.osp-panel { border:1px solid var(--osp-line); border-radius:.6rem; padding:1.15rem; background:#fff; min-width:0; overflow-wrap:anywhere; }
+.osp-panel h3, .osp-record h4 { font-size:1.15rem; margin-top:0; }
+.osp-panel p:last-child { margin-bottom:0; }
+h1,h2,h3 { color:var(--osp-ink); } a { color:#11675d; }
+.btn-primary { background:var(--osp-accent); border-color:var(--osp-accent); color:#fff; }
+.btn-outline-primary { color:var(--osp-accent); border-color:var(--osp-accent); }
+.btn-outline-primary:hover { color:#fff;background:var(--osp-accent); }
+.osp-metric { font-size:1.65rem; font-weight:700; color:var(--osp-ink); font-variant-numeric:tabular-nums; }
+.osp-record { border-bottom:1px solid var(--osp-line); padding:.65rem 0 1.1rem; }
+.osp-record h3 { margin:.25rem 0 .5rem; }
+.osp-bar-row { display:grid; grid-template-columns: minmax(6rem,auto) minmax(3rem,1fr) 5rem; gap:.5rem; align-items:center; margin:.35rem 0; font-variant-numeric:tabular-nums; }
+.osp-bar-track { background:#e5eeec; height:.8rem; border-radius:.2rem; overflow:hidden; }
+.osp-bar { height:100%; background:#176e66; }
+.osp-number { text-align:right; }
+.table { overflow-wrap:anywhere; }
+@media(max-width:600px){ .osp-hero {padding:1rem;} .osp-bar-row {grid-template-columns:5rem 1fr 4rem;font-size:.85rem;} .osp-panel {padding:.9rem;} }

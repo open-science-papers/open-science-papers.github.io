@@ -1,0 +1,16 @@
+---
+title: "Research resources"
+description: Scientific resources, data, software and submission templates.
+---
+
+## Research software
+
+Links to approved public repositories will be added with version and license information.
+
+## Datasets
+
+Only datasets cleared for public distribution will be listed. Documentation should identify provenance, licensing and restrictions.
+
+## Templates and teaching
+
+Candidate LaTeX and Word submission templates v0.9-rc2 are available for review on [Instructions for Authors](authors.qmd). Final production LaTeX v0.8-rc2 is a separate candidate. Public distribution requires approval.

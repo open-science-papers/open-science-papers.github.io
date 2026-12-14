@@ -1,0 +1,10 @@
+---
+title: "Page not found / Página não encontrada"
+description: "Find your way back to Open Science Papers."
+search: false
+toc: false
+---
+
+The requested page could not be found. / A página solicitada não foi encontrada.
+
+[Home / Início](index.qmd){.btn .btn-primary} · [Publications / Publicações](publications.qmd) · [Preprints](preprints.qmd)

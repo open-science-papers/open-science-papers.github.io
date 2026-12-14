@@ -1,0 +1,15 @@
+---
+title: "Publications"
+subtitle: "Continuous publication · Annual catalogue"
+description: "Browse authorized Open Science Papers editorial publications by year and collection, with bibliographic metadata and usage statistics."
+---
+
+OSP publishes editorial contributions on a **continuous publication** basis. Each approved contribution is released as soon as its editorial and technical authorization and final author approval are complete, without waiting for a scheduled issue. The catalogue is organized by first publication year, newest first; each contribution has a stable OSP identifier and a persistent version-specific DOI. Corrections and new versions are identified separately. No volume or issue numbers are assumed.
+
+The [nine editorial collections](collections.qmd) identify contribution types, not review levels. Assessment status is stated individually. [Preprints](preprints.qmd) are separate bibliographic listings.
+
+## Browse publications
+
+{{< include _metrics_publication.qmd >}}
+
+[For authors](authors.qmd) · [Statistics & Reach](statistics.qmd)

@@ -1,0 +1,22 @@
+---
+title: "Governance / Governança"
+description: OSP governance, founder, editorial board and independent reviewers.
+---
+
+## Founder / Fundador
+
+Willian Silva Barros — administration, infrastructure and institutional identity / administração, infraestrutura e identidade institucional. The Founder does not decide on their own work.
+
+## Editorial Board / Conselho Editorial
+
+Membership is formed progressively after express acceptance. Only members who have accepted and authorized disclosure of their name and affiliation are listed. The Board sets policies and makes editorial decisions through unconflicted members. / A composição ocorre progressivamente, após aceite expresso. São apresentados somente integrantes que aceitaram e autorizaram a divulgação do nome e da afiliação. O Conselho define políticas e toma decisões editoriais por integrantes não impedidos.
+
+## Reviewers / Revisores
+
+Invited for specific contributions according to expertise and voluntary acceptance. Reviewers provide reports; the Board retains editorial authority. Editorial team members do not count as external independent reviewers. A Board member who reviews a case cannot decide that same case. / Convidados para contribuições específicas, conforme competência e aceite voluntário. Revisores emitem pareceres; a autoridade editorial permanece com o Conselho. Integrantes da equipe editorial não são contabilizados como revisores externos independentes. O conselheiro que atuar como revisor não decide o mesmo caso.
+
+No author decides on or authorizes release of their own work. Editorial decision and technical release are performed by two distinct, unconflicted people. / Nenhum autor decide ou autoriza a liberação do próprio trabalho. A decisão editorial e a liberação técnica são realizadas por duas pessoas distintas e não impedidas.
+
+Author-deposited public preprints may be listed separately as bibliographic links, without OSP acceptance, assessment or endorsement. / Preprints públicos depositados pelos autores podem ser listados separadamente como referências bibliográficas, sem aceitação, avaliação ou endosso do OSP.
+
+[Governance and policies](policies.qmd) · [Políticas em português](pt.qmd)

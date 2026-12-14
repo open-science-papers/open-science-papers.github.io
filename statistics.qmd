@@ -1,0 +1,31 @@
+---
+title: "Statistics & Reach"
+subtitle: "Transparent usage indicators for open scientific communication"
+lang: en
+toc: true
+description: Aggregate OSP page views, visits, country reach and version-level Zenodo usage.
+---
+
+## Portal and record metrics
+
+::: {.callout-note}
+These indicators are descriptive, not measures of scientific quality, citation impact or individual readers. No traffic counts are assumed before measurement starts. An unavailable value is not zero.
+:::
+
+{{< include _metrics_overview.qmd >}}
+
+## Methodology
+
+Monthly history contains only completed calendar months with explicitly supplied aggregate counts. It is not reconstructed from cumulative Zenodo totals or missing observations.
+
+- **Zenodo:** public record API; unique views and downloads of the specified version (`version_unique_views`, `version_unique_downloads`). They are deduplicated events under Zenodo’s counting methodology, not unique people. Counts for distinct versions and concepts must not be added without checking overlap. Preprints deposited elsewhere remain outside the Zenodo counters.
+- **Cloudflare Web Analytics:** aggregate page views and visits from the OSP website, with a stated reporting period. Traffic on Zenodo is not part of this count. Estimates can be affected by sampling, browser blocking, network conditions and the provider's counting rules.
+- **Geography:** country-level approximation from portal traffic, never the reader's exact location. Only aggregated country cells with at least ten page views are displayed; suppressed or missing categories may prevent totals from matching. The threshold alone does not guarantee anonymity.
+- Editorial pages use stable OSP-code paths across versions; preprints use version-record paths. Individual pages use distinct paths so that their own OSP traffic can be measured. A portal visit and a repository view may concern the same person; no deduplicated cross-platform audience is claimed.
+- The dashboard does not collect reader identities or publish raw personal data. Cloudflare’s collection and processing conditions must be disclosed before activation. The Cloudflare beacon remains disabled until the responsible party completes the privacy notice and activates it. No raw visitor logs or API credentials are published.
+
+Sources: [Zenodo usage statistics](https://zenodo.org/help/statistics), [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/about/), [Cloudflare dimensions](https://developers.cloudflare.com/web-analytics/data-metrics/dimensions/). See [editorial policies](policies.qmd) and [contact](mailto:open.science.papers@gmail.com).
+
+## Português
+
+Esta página reúne métricas agregadas de visualizações e downloads dos registros Zenodo, separadas dos acessos às páginas do OSP. A localização é aproximada, limitada ao país. Não são divulgados IP, identidade individual nem localização exata. Os dados do portal têm período de referência; valores indisponíveis não são zeros. Os indicadores não medem qualidade científica ou número de leitores distintos.

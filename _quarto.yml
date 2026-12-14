@@ -1,0 +1,60 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+  - "*.qmd"
+  - "!_*.qmd"
+  resources:
+  - downloads/**
+  - assets/**
+  - .nojekyll
+website:
+  title: Open Science Papers
+  description: Independent scientific communication and open research
+  navbar:
+    logo: assets/osp-mark.png
+    logo-alt: Open Science Papers
+    left:
+    - href: index.qmd
+      text: Home
+    - href: preprints.qmd
+      text: Preprints
+    - href: publications.qmd
+      text: Publications
+    - href: authors.qmd
+      text: For Authors
+    - href: statistics.qmd
+      text: Statistics & Reach
+    - text: About
+      menu:
+      - href: about.qmd
+        text: About OSP
+      - href: collections.qmd
+        text: Collections
+      - href: resources.qmd
+        text: Resources
+      - href: policies.qmd
+        text: Policies
+      - href: board.qmd
+        text: Editorial Board
+    right:
+    - href: pt.qmd
+      text: Português
+  page-footer:
+    left: Open Science Papers · Free access · Continuous publication
+    right: '[Contact](mailto:open.science.papers@gmail.com)'
+  search: true
+  site-url: https://open-science-papers.github.io/
+  favicon: assets/favicon.png
+  open-graph:
+    image: assets/osp-logo.png
+    image-alt: Open Science Papers — Free, Independent, For All
+    site-name: Open Science Papers
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    lang: en
+    html-math-method: mathjax
+    include-after-body: analytics/cloudflare.html
