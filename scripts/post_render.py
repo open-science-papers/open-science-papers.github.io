@@ -61,3 +61,21 @@ p=docs/'404.html'
 s=p.read_text(encoding='utf8')
 s=re.sub(r'(<a class="nav-link" href="/pt-inicio.html">)[ \t]+$',r'\1',s,flags=re.M)
 p.write_text(s,encoding='utf8',newline='\n')
+
+# Search-engine language alternates and a keyboard shortcut to main content.
+for p in sorted(docs.glob('*.html')):
+ if p.name not in pairs and p.name not in reverse: continue
+ s=p.read_text(encoding='utf8')
+ pt=p.name in reverse
+ en=reverse[p.name][0] if pt else p.name
+ other=p.name if pt else pairs[p.name][0]
+ if 'rel="alternate" hreflang="pt-BR"' not in s:
+  tags='\n'.join('<link rel="alternate" hreflang="'+lang+'" href="'+base+name+'">' for lang,name in [('en','' if en=='index.html' else en),('pt-BR',other),('x-default','' if en=='index.html' else en)])
+  s=s.replace('</head>',tags+'\n</head>',1)
+ if 'class="osp-skip-link"' not in s:
+  m=re.search(r'<main\b[^>]*id="([^"]+)"',s)
+  assert m,p
+  label='Ir para o conteúdo' if pt else 'Skip to content'
+  s=re.sub(r'(<body\b[^>]*>)',lambda m:m.group(1)+'\n<a class="osp-skip-link" href="#'+re.search(r'<main\b[^>]*id="([^"]+)"',s).group(1)+'">'+label+'</a>',s,count=1)
+ s=s.replace('aria-controls="navbarCollapse" role="menu"','aria-controls="navbarCollapse"')
+ p.write_text(s,encoding='utf8',newline='\n')

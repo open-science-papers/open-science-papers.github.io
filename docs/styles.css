@@ -102,3 +102,9 @@ main.content a, main.content code, main.content pre, main.content .math,
 main.content a {overflow-wrap:anywhere;word-break:normal;}
 main.content table {word-break:normal;overflow-wrap:anywhere;}
 /* Preserve grammatical hyphens; automatic break opportunities depend on the browser. */
+
+/* Final accessibility adjustments */
+.navbar #quarto-search .aa-SubmitIcon, .navbar #quarto-search .aa-DetachedSearchButtonIcon, .navbar #quarto-search svg {color:#fff!important;fill:currentColor!important;}
+.navbar a:focus-visible,.navbar button:focus-visible {outline:3px solid #fff;outline-offset:3px;}
+.osp-skip-link {position:absolute;top:0;left:1rem;transform:translateY(-200%);z-index:10000;background:#fff;color:#183e49;padding:.6rem 1rem;}
+.osp-skip-link:focus {transform:translateY(0);}

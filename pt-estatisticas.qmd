@@ -17,7 +17,7 @@ Os indicadores descrevem o acesso e o uso dos recursos. Não medem a qualidade c
 
 **Portal.** O Cloudflare Web Analytics mede visualizações e visitas agregadas no período de referência, separadamente do Zenodo. O histórico mensal cobre meses completos com contagens informadas. Amostragem, bloqueio no navegador e condições de rede podem afetar as estimativas.
 
-**Geografia.** As estimativas por país utilizam somente acessos ao portal. As contagens por país são exibidas a partir de dez visualizações. Categorias omitidas ou indisponíveis podem causar diferenças nos totais. Esse limite, por si só, não garante o anonimato. Endereços estáveis dos artigos permitem medir acessos por página; eventos no portal e no repositório podem referir-se à mesma pessoa.
+**Geografia.** As estimativas por país utilizam somente acessos ao portal. As contagens por país serão exibidas a partir de dez visualizações. Categorias omitidas ou indisponíveis podem causar diferenças nos totais. Esse limite, por si só, não garante o anonimato. Endereços estáveis dos artigos permitem medir acessos por página; eventos no portal e no repositório podem referir-se à mesma pessoa.
 
 **Privacidade.** As estatísticas do portal estão desativadas. O aviso de privacidade e a configuração devem ser concluídos antes da ativação. O OSP publica dados agregados, nunca perfis individuais, endereços IP ou localizações exatas.
 

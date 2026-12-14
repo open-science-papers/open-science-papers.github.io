@@ -7,7 +7,7 @@ toc: false
 
 [Português](pt-publicacoes.qmd){.osp-language}
 
-OSP publishes contributions on a continuous basis once the editorial decision, final author approval, technical clearance and DOI registration are complete. The catalogue is organized by year of first publication and collection. Each contribution has a stable OSP identifier, a version-specific DOI and documented assessment information.
+Contributions will be published continuously once the editorial decision, final author approval, technical clearance and DOI registration are complete. The catalogue is organized by year of first publication and collection. Each contribution has a stable OSP identifier, a version-specific DOI and documented assessment information.
 
 [Collections](collections.qmd) · [Editorial assessment](policies.qmd) · [Preprints](preprints.qmd)
 

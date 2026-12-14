@@ -21,7 +21,7 @@ toc: false
 <div class="osp-home-copy">
 <img src="assets/osp-logo.png" class="osp-brand" alt="Open Science Papers — Free, Independent, For All">
 <p>Open Science Papers (OSP) is an independent, multidisciplinary scientific publishing initiative dedicated to open knowledge, academic freedom and scientific integrity.</p>
-<p>Publications are released continuously. OSP charges no submission or publication fees.</p>
+<p>The publication model is continuous, with no submission or publication fees.</p>
 <div class="osp-home-actions"><a href="authors.html">Guide for authors</a><a href="statistics.html">Statistics</a></div>
 <div class="osp-publisher"><img src="assets/lla-publishing.svg" class="osp-publisher-mark" alt="LLA Publishing"></div>
 </div>

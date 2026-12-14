@@ -13,7 +13,7 @@ As submissões editoriais estão fechadas. Por enquanto, envie somente consultas
 
 ## Escopo e condições de publicação
 
-O Open Science Papers (OSP) publica contribuições científicas independentes e multidisciplinares, em fluxo contínuo. A leitura, a submissão e a publicação são gratuitas. **Não há taxas nem limites fixos de páginas ou palavras.** A extensão deve ser adequada ao conteúdo, com organização clara e apresentação legível. Casos especiais de formatação podem ser consultados com o editor-chefe, quando designado pelo Conselho Editorial; até essa designação, consulte o Conselho pelo [contato institucional](mailto:open.science.papers@gmail.com).
+O Open Science Papers (OSP) é uma iniciativa independente e multidisciplinar de publicação científica em fluxo contínuo. A leitura, a submissão e a publicação são gratuitas. **Não há taxas nem limites fixos de páginas ou palavras.** A extensão deve ser adequada ao conteúdo, com organização clara e apresentação legível. Em casos especiais de formatação, consulte o editor-chefe, quando designado pelo Conselho Editorial. Até essa designação, dirija suas dúvidas ao Conselho pelo [contato institucional](mailto:open.science.papers@gmail.com).
 
 ## Modelos e preparação dos arquivos
 
@@ -40,7 +40,7 @@ Indique uma [coleção principal](pt-colecoes.qmd). Adapte a estrutura do manusc
 
 | Coleção | Elementos recomendados |
 |---|---|
-| OSP-RP — Artigos de pesquisa | Problema, fundamentação, desenho ou desenvolvimento teórico, resultados, interpretação e conclusão. |
+| OSP-RP — Artigos de pesquisa | Problema, fundamentação, delineamento do estudo ou desenvolvimento teórico, resultados, interpretação e conclusão. |
 | OSP-MN — Notas matemáticas | Definições, hipóteses, proposições, demonstrações, exemplos ou contraexemplos. |
 | OSP-MM — Métodos e modelos | Motivação, método, pressupostos, propriedades, avaliação ou aplicação pertinente, limitações. |
 | OSP-RV — Artigos de revisão | Objetivo, escopo, fontes e critérios coerentes com o tipo de revisão, síntese e lacunas. |
@@ -138,7 +138,7 @@ Confira os registros originais e os identificadores antes da submissão; não in
 
 ## Materiais suplementares
 
-Identifique cada suplemento no texto e organize os arquivos por conteúdo e versão. Demonstrações extensas, resultados adicionais, dados e códigos podem permanecer no suplemento quando isso preservar a compreensão do texto principal. Inclua instruções de reprodução, proveniência, licença e restrições de acesso quando aplicáveis. Não envie credenciais, dados identificáveis ou materiais privados por canais públicos.
+Identifique cada suplemento no texto e organize os arquivos por conteúdo e versão. Demonstrações extensas, resultados adicionais, dados e códigos podem permanecer no suplemento quando isso preservar a compreensão do texto principal. Inclua instruções de reprodução, proveniência, licença e restrições de acesso quando aplicáveis. Não envie dados sensíveis ou materiais confidenciais por e-mail. Mantenha credenciais e dados identificáveis fora de canais públicos; combine uma transferência restrita quando necessário.
 
 ## Declarações dos autores
 
@@ -148,9 +148,9 @@ O uso substantivo de IA deve identificar ferramenta, finalidade, alcance e verif
 
 ## Submissão e avaliação editorial
 
-Após a abertura oficial, envie a mensagem para [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com), com assunto `OSP Submission — Título curto`, coleção proposta, tipo de contribuição e versão. Para Word, envie DOCX editável (PDF adicional se necessário para conferir a apresentação); para LaTeX, PDF compilado e ZIP das fontes editáveis, incluindo bibliografia e figuras necessárias. Anexe suplementos e declarações pertinentes. Uma breve mensagem de apresentação pode sintetizar a contribuição principal, preprints ou publicações relacionados e eventuais necessidades especiais de formatação ou acesso. Informe sobreposição substantiva com trabalhos anteriores e esclareça a contribuição distinta. Obtenha as permissões necessárias para reutilização de materiais. O limite operacional de 20 MB por mensagem refere-se ao transporte de arquivos, não à extensão científica; para arquivos maiores, solicite transferência nominal restrita.
+Após a abertura oficial, envie a mensagem para [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com), com assunto `OSP Submission — Título curto`, coleção proposta, tipo de contribuição e versão. Para Word, envie DOCX editável (PDF adicional se necessário para conferir a apresentação); para LaTeX, PDF compilado e ZIP das fontes editáveis, incluindo bibliografia e figuras necessárias. Anexe suplementos e declarações pertinentes. Uma breve mensagem de apresentação pode sintetizar a contribuição principal, preprints ou publicações relacionados e eventuais necessidades especiais de formatação ou acesso. Informe sobreposição substantiva com trabalhos anteriores e esclareça a contribuição distinta. Obtenha as permissões necessárias para reutilização de materiais. O limite operacional de 20 MB por mensagem refere-se ao transporte de arquivos, não à extensão científica; para arquivos maiores, entre em contato com o OSP para combinar uma transferência com acesso restrito.
 
-A triagem, a verificação técnica e a revisão independente são procedimentos distintos. A modalidade efetivamente realizada será identificada conforme as [políticas editoriais](pt.qmd). A liberação requer decisão editorial, aprovação final autoral, conferência técnica e registro do DOI. A listagem de preprints é um [fluxo separado](pt-preprints.qmd). Os autores podem submeter um preprint listado no OSP a qualquer outro periódico, sem autorização do OSP, respeitadas as políticas do periódico de destino e os direitos e acordos aplicáveis. A inclusão no catálogo não implica exclusividade ou transferência de direitos autorais nem constitui submissão editorial ou compromisso de publicação no OSP. Consulte a [política de preprints](pt-preprints.qmd).
+A triagem, a verificação técnica e a revisão independente são procedimentos distintos. A modalidade efetivamente realizada será identificada conforme as [políticas editoriais](pt.qmd). A liberação requer decisão editorial, aprovação final autoral, conferência técnica e registro do DOI. A listagem de preprints é um [fluxo separado](pt-preprints.qmd). Os autores podem submeter um preprint listado no OSP a qualquer outro periódico, sem autorização do OSP, respeitadas as políticas de preprints e submissão do periódico de destino e os direitos e acordos aplicáveis. A inclusão no catálogo não implica exclusividade ou transferência de direitos autorais nem constitui submissão editorial ou compromisso de publicação no OSP. Consulte a [política de preprints](pt-preprints.qmd).
 
 ## Checklist de preparação
 

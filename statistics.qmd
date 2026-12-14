@@ -17,7 +17,7 @@ These indicators describe access and use. They do not measure scientific quality
 
 **Portal.** Cloudflare Web Analytics measures aggregate page views and visits over the reporting period, separately from Zenodo. Monthly history covers completed calendar months with reported counts. Estimates may be affected by sampling, browser blocking and network conditions.
 
-**Geography.** Country-level estimates use only portal traffic. Country counts are displayed only when they reach ten views. Totals may differ when categories are suppressed or unavailable. The threshold alone does not ensure anonymity. Stable article paths allow page-level measurement; portal and repository events can involve the same person.
+**Geography.** Country-level estimates use only portal traffic. Country counts will be displayed only when they reach ten views. Totals may differ when categories are suppressed or unavailable. The threshold alone does not ensure anonymity. Stable article paths allow page-level measurement; portal and repository events can involve the same person.
 
 **Privacy.** Portal analytics are currently inactive. The privacy notice and configuration must be completed before activation. OSP publishes aggregated data, never individual profiles, IP addresses or exact locations.
 
