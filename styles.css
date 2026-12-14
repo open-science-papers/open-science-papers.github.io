@@ -62,3 +62,7 @@ h1,h2,h3 { color:var(--osp-ink); } a { color:#11675d; }
  .osp-publisher-mark{width:60px;}
  .osp-home-copy .osp-brand{margin-bottom:.65rem;}
 }
+
+/* Full original OSP symbol, high-resolution monochrome navigation */
+.navbar-logo {max-height:46px;width:auto;}
+@media(max-width:650px){.navbar-logo{max-height:36px;}}

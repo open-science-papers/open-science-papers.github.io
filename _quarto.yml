@@ -12,7 +12,7 @@ website:
   title: Open Science Papers
   description: Independent scientific communication and open research
   navbar:
-    logo: assets/osp-mark-mono.png
+    logo: assets/osp-symbol-full-mono.png
     logo-alt: Open Science Papers
     left:
     - href: index.qmd
