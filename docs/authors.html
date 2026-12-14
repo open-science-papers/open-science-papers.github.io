@@ -188,7 +188,11 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#bibliographic-integrity" id="toc-bibliographic-integrity" class="nav-link" data-scroll-target="#bibliographic-integrity">Bibliographic integrity</a></li>
   </ul></li>
   <li><a href="#supplementary-materials" id="toc-supplementary-materials" class="nav-link" data-scroll-target="#supplementary-materials">Supplementary materials</a></li>
-  <li><a href="#author-declarations" id="toc-author-declarations" class="nav-link" data-scroll-target="#author-declarations">Author declarations</a></li>
+  <li><a href="#author-declarations" id="toc-author-declarations" class="nav-link" data-scroll-target="#author-declarations">Author declarations</a>
+  <ul class="collapse">
+  <li><a href="#author-contributions-credit" id="toc-author-contributions-credit" class="nav-link" data-scroll-target="#author-contributions-credit">Author contributions (CRediT)</a></li>
+  <li><a href="#originality-screening" id="toc-originality-screening" class="nav-link" data-scroll-target="#originality-screening">Originality screening</a></li>
+  </ul></li>
   <li><a href="#submission-and-editorial-assessment" id="toc-submission-and-editorial-assessment" class="nav-link" data-scroll-target="#submission-and-editorial-assessment">Submission and editorial assessment</a></li>
   <li><a href="#preparation-checklist" id="toc-preparation-checklist" class="nav-link" data-scroll-target="#preparation-checklist">Preparation checklist</a></li>
   <li><a href="#contact" id="toc-contact" class="nav-link" data-scroll-target="#contact">Contact</a></li>
@@ -420,8 +424,68 @@ Important
 </section>
 <section id="author-declarations" class="level2">
 <h2 class="anchored" data-anchor-id="author-declarations">Author declarations</h2>
-<p>Identify all authors and their contributions (CRediT is an option). Report funding, competing interests, ethics and consent, data and code availability, third-party rights, proposed license (CC BY 4.0 is preferred for texts where rights permit), substantive AI use and acknowledgments, as applicable. Where an item does not apply, state this explicitly when needed; report no funding or no competing interests only if true. All authors must agree to submission and approve the final version.</p>
+<p>Identify all authors and provide the individual CRediT contribution statement. Report funding, competing interests, ethics and consent, data and code availability, third-party rights, proposed license (CC BY 4.0 is preferred for texts where rights permit), substantive AI use and acknowledgments, as applicable. Where an item does not apply, state this explicitly when needed; report no funding or no competing interests only if true. All authors must agree to submission and approve the final version.</p>
 <p>Substantive AI use must identify the tool, purpose, scope and human verification. Editorial AI assistance requires express and informed authorization from all authors for each version before processing, subject to the tool and privacy conditions. Humans remain responsible for authorship, assessment and editorial decisions. See the <a href="./policies.html">editorial policies</a> for the full rules.</p>
+<section id="author-contributions-credit" class="level3">
+<h3 class="anchored" data-anchor-id="author-contributions-credit">Author contributions (CRediT)</h3>
+<p>Include an individual contribution statement using the <a href="https://credit.niso.org/">CRediT taxonomy</a>, assigning each author only the roles actually performed. The statement is required for editorial publications, including single-author works, and must be approved by all authors. An author may have several roles, and a role may be shared.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>CRediT role</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Conceptualization</td>
+</tr>
+<tr class="even">
+<td>Data curation</td>
+</tr>
+<tr class="odd">
+<td>Formal analysis</td>
+</tr>
+<tr class="even">
+<td>Funding acquisition</td>
+</tr>
+<tr class="odd">
+<td>Investigation</td>
+</tr>
+<tr class="even">
+<td>Methodology</td>
+</tr>
+<tr class="odd">
+<td>Project administration</td>
+</tr>
+<tr class="even">
+<td>Resources</td>
+</tr>
+<tr class="odd">
+<td>Software</td>
+</tr>
+<tr class="even">
+<td>Supervision</td>
+</tr>
+<tr class="odd">
+<td>Validation</td>
+</tr>
+<tr class="even">
+<td>Visualization</td>
+</tr>
+<tr class="odd">
+<td>Writing – original draft</td>
+</tr>
+<tr class="even">
+<td>Writing – review &amp; editing</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fictional example:</strong> Author A: Conceptualization, Methodology, Formal analysis, Writing – original draft. Author B: Investigation, Data curation, Visualization, Writing – review &amp; editing. Both: Validation.</p>
+</section>
+<section id="originality-screening" class="level3">
+<h3 class="anchored" data-anchor-id="originality-screening">Originality screening</h3>
+<p>After opening, manuscripts will undergo similarity screening with software and authorized AI, in accordance with the <a href="./policies.html">editorial policies</a>. Disclose related works, your own preprints and reused material, with their sources. Similarity alone does not establish plagiarism; people will examine any indications.</p>
+</section>
 </section>
 <section id="submission-and-editorial-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="submission-and-editorial-assessment">Submission and editorial assessment</h2>
@@ -433,6 +497,7 @@ Important
 <ul class="task-list">
 <li><label><input type="checkbox">Proposed collection, contribution type, manuscript version, title, authors, authorized affiliations, ORCID when available, corresponding author, abstract and keywords.</label></li>
 <li><label><input type="checkbox">Structure, notation, equations, figures, tables, captions, alternative descriptions and citations checked; every reference matches its source.</label></li>
+<li><label><input type="checkbox">Individual CRediT contribution statement approved by all authors; related works and sources disclosed.</label></li>
 <li><label><input type="checkbox">Truthful funding, conflicts, ethics, AI use, data/code availability and license declarations; permissions and author agreement recorded.</label></li>
 <li><label><input type="checkbox">Editable sources, required PDF for LaTeX and relevant supplements organized; access and licenses identified. Related work and preprints disclosed where pertinent.</label></li>
 <li><label><input type="checkbox">Files checked, with no residual examples or invented editorial identifiers.</label></li>

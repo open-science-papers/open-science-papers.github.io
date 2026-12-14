@@ -25,6 +25,18 @@ Os [preprints](pt-preprints.qmd) são listagens bibliográficas fora das modalid
 
 Os autores podem submeter um preprint listado no OpenSci a qualquer outro periódico, sem autorização do OpenSci, respeitadas as políticas do periódico de destino e os direitos e acordos aplicáveis. A inclusão no catálogo não implica exclusividade ou transferência de direitos autorais nem constitui submissão editorial ou compromisso de publicação no OpenSci. Consulte a [política de preprints](pt-preprints.qmd).
 
+## Originalidade e verificação de possível plágio
+
+Todos os manuscritos submetidos à avaliação editorial serão examinados por software de comparação textual e ferramentas de IA autorizadas para identificar indícios de plágio, reutilização não atribuída de conteúdo próprio ou de terceiros e sobreposição com trabalhos anteriores. A triagem ocorrerá antes da avaliação científica, com nova verificação quando alterações substanciais ou indícios a justificarem, e conferência documentada antes da liberação.
+
+A equipe editorial verificará os trechos sinalizados nas fontes originais, considerando citações, referências, descrições metodológicas padronizadas e preprints dos próprios autores. Não haverá percentual universal de similaridade para aceitação ou rejeição. Relatórios automatizados são instrumentos de triagem, não provas de plágio. Em caso de dúvida fundamentada, os autores terão oportunidade de esclarecimento; a decisão será humana, registrada e proporcional, conforme as regras de integridade e recursos. A verificação não constitui revisão por pares.
+
+O uso de IA depende da autorização informada de todos os autores para a versão examinada. Somente ferramentas com condições de confidencialidade, retenção e uso de dados verificadas poderão receber material inédito. Relatórios permanecerão em acesso restrito. A abertura das submissões depende da disponibilidade e validação desses recursos.
+
+## Autoria e contribuições individuais
+
+Cada publicação editorial apresentará declaração das contribuições de todos os autores segundo a [taxonomia CRediT](https://credit.niso.org/) (ANSI/NISO Z39.104-2022). Os autores devem concordar com a atribuição das funções, que serão verificadas na submissão e confirmadas na versão final. CRediT descreve contribuições, mas não determina por si só a elegibilidade ou a ordem de autoria. Colaboradores que não atendam aos critérios de autoria poderão ser reconhecidos nos agradecimentos, com autorização quando necessária. Ferramentas de IA não são autores.
+
 ## Entrevistas
 
 OpenSci-BI requer a adoção do formulário de autorização antes da abertura das submissões. Registre permissões específicas para identidade, afiliação, gravação, transcrição, citações, fotografias, áudio e vídeo; transcrição ou tradução por IA exige autorização específica. Entrevistados podem conferir transcrições e citações factuais; os autores mantêm a responsabilidade pela análise e autoria. Mantenha permissões e materiais não públicos em acesso restrito. A autorização editorial é distinta da base legal de tratamento de dados e da aprovação ética aplicável. Entrevistas de pesquisa empírica pertencem a OpenSci-RP.

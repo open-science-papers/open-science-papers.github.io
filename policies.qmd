@@ -25,6 +25,18 @@ The [collections](collections.qmd) classify contributions; the [author instructi
 
 Authors may submit a preprint listed in OpenSci to any other journal without OpenSci's permission, subject to the destination journal's policies and applicable rights and agreements. Listing entails no exclusivity or transfer of copyright and constitutes neither an editorial submission nor a commitment to publish in OpenSci. See the [preprint policy](preprints.qmd) for details.
 
+## Originality and screening for possible plagiarism
+
+All manuscripts submitted for editorial assessment will be screened using text-comparison software and authorized AI tools to identify indications of plagiarism, unattributed reuse of one's own or others' material, and overlap with previous work. Screening will take place before scientific assessment, with further checks when substantial revisions or indications warrant them, and documented verification before release.
+
+The editorial team will examine flagged passages against original sources, accounting for quotations, references, standard methodological descriptions and authors' own preprints. No universal similarity threshold will determine acceptance or rejection. Automated reports are screening aids, not proof of plagiarism. Where justified concerns arise, authors will have an opportunity to respond; a human editorial decision will be reasoned, documented and proportionate, under the integrity and appeals rules. Screening does not constitute peer review.
+
+AI use requires informed authorization from all authors for the version examined. Only tools with verified confidentiality, retention and data-use conditions may receive unpublished material. Reports will remain under restricted access. Opening submissions depends on the availability and validation of these resources.
+
+## Authorship and individual contributions
+
+Each editorial publication will include a contribution statement for every author using the [CRediT taxonomy](https://credit.niso.org/) (ANSI/NISO Z39.104-2022). Authors must agree on the roles assigned, which will be checked at submission and confirmed in the final version. CRediT describes contributions but does not itself determine authorship eligibility or order. Contributors who do not qualify for authorship may be acknowledged, with permission where necessary. AI tools cannot be authors.
+
 ## Interviews
 
 OpenSci-BI requires adoption of the interview authorization form before submissions open. Record specific permissions for identity, affiliation, recordings, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires separate permission. Interviewees may check transcripts and factual quotations; authors retain responsibility for analysis and authorship. Store permissions and non-public material under restricted access. Editorial permission is separate from lawful data processing and applicable research ethics approval. Empirical research interviews belong in OpenSci-RP.

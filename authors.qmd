@@ -142,9 +142,36 @@ Identify each supplement in the text and organize files by content and version. 
 
 ## Author declarations
 
-Identify all authors and their contributions (CRediT is an option). Report funding, competing interests, ethics and consent, data and code availability, third-party rights, proposed license (CC BY 4.0 is preferred for texts where rights permit), substantive AI use and acknowledgments, as applicable. Where an item does not apply, state this explicitly when needed; report no funding or no competing interests only if true. All authors must agree to submission and approve the final version.
+Identify all authors and provide the individual CRediT contribution statement. Report funding, competing interests, ethics and consent, data and code availability, third-party rights, proposed license (CC BY 4.0 is preferred for texts where rights permit), substantive AI use and acknowledgments, as applicable. Where an item does not apply, state this explicitly when needed; report no funding or no competing interests only if true. All authors must agree to submission and approve the final version.
 
 Substantive AI use must identify the tool, purpose, scope and human verification. Editorial AI assistance requires express and informed authorization from all authors for each version before processing, subject to the tool and privacy conditions. Humans remain responsible for authorship, assessment and editorial decisions. See the [editorial policies](policies.qmd) for the full rules.
+
+### Author contributions (CRediT)
+
+Include an individual contribution statement using the [CRediT taxonomy](https://credit.niso.org/), assigning each author only the roles actually performed. The statement is required for editorial publications, including single-author works, and must be approved by all authors. An author may have several roles, and a role may be shared.
+
+| CRediT role |
+|---|
+| Conceptualization |
+| Data curation |
+| Formal analysis |
+| Funding acquisition |
+| Investigation |
+| Methodology |
+| Project administration |
+| Resources |
+| Software |
+| Supervision |
+| Validation |
+| Visualization |
+| Writing – original draft |
+| Writing – review & editing |
+
+**Fictional example:** Author A: Conceptualization, Methodology, Formal analysis, Writing – original draft. Author B: Investigation, Data curation, Visualization, Writing – review & editing. Both: Validation.
+
+### Originality screening
+
+After opening, manuscripts will undergo similarity screening with software and authorized AI, in accordance with the [editorial policies](policies.qmd). Disclose related works, your own preprints and reused material, with their sources. Similarity alone does not establish plagiarism; people will examine any indications.
 
 ## Submission and editorial assessment
 
@@ -156,6 +183,7 @@ Screening, technical verification and independent peer review are distinct proce
 
 - [ ] Proposed collection, contribution type, manuscript version, title, authors, authorized affiliations, ORCID when available, corresponding author, abstract and keywords.
 - [ ] Structure, notation, equations, figures, tables, captions, alternative descriptions and citations checked; every reference matches its source.
+- [ ] Individual CRediT contribution statement approved by all authors; related works and sources disclosed.
 - [ ] Truthful funding, conflicts, ethics, AI use, data/code availability and license declarations; permissions and author agreement recorded.
 - [ ] Editable sources, required PDF for LaTeX and relevant supplements organized; access and licenses identified. Related work and preprints disclosed where pertinent.
 - [ ] Files checked, with no residual examples or invented editorial identifiers.

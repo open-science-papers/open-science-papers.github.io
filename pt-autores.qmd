@@ -142,9 +142,36 @@ Identifique cada suplemento no texto e organize os arquivos por conteúdo e vers
 
 ## Declarações dos autores
 
-Identifique todos os autores e suas contribuições (CRediT é uma opção). Informe financiamento, conflitos de interesse, ética e consentimento, disponibilidade de dados e código, direitos de terceiros, licença proposta (CC BY 4.0 é preferencial para textos quando os direitos permitirem), uso substantivo de IA e agradecimentos, conforme aplicável. Quando um item não se aplicar, indique isso expressamente quando necessário; declare ausência de financiamento ou de conflitos somente quando verdadeira. Todos os autores devem concordar com a submissão e aprovar a versão final.
+Identifique todos os autores e apresente a declaração individual de contribuições CRediT. Informe financiamento, conflitos de interesse, ética e consentimento, disponibilidade de dados e código, direitos de terceiros, licença proposta (CC BY 4.0 é preferencial para textos quando os direitos permitirem), uso substantivo de IA e agradecimentos, conforme aplicável. Quando um item não se aplicar, indique isso expressamente quando necessário; declare ausência de financiamento ou de conflitos somente quando verdadeira. Todos os autores devem concordar com a submissão e aprovar a versão final.
 
 O uso substantivo de IA deve identificar ferramenta, finalidade, alcance e verificação humana. A assistência editorial por IA depende de autorização expressa e informada de todos os autores para cada versão, antes do processamento, conforme as condições de privacidade e da ferramenta. Pessoas permanecem responsáveis pela autoria, avaliação e decisão editorial. Consulte as [políticas editoriais](pt.qmd) para as regras completas.
+
+### Contribuições dos autores (CRediT)
+
+Inclua uma declaração individual segundo a [taxonomia CRediT](https://credit.niso.org/), atribuindo a cada autor somente as funções efetivamente desempenhadas. A declaração é obrigatória nas publicações editoriais, inclusive de autoria individual, e deve ser aprovada por todos os autores. Um autor pode desempenhar várias funções, e uma função pode ser compartilhada.
+
+| Função em português | Termo CRediT |
+|---|---|
+| Conceituação | Conceptualization |
+| Curadoria de dados | Data curation |
+| Análise formal | Formal analysis |
+| Obtenção de financiamento | Funding acquisition |
+| Investigação | Investigation |
+| Metodologia | Methodology |
+| Administração do projeto | Project administration |
+| Recursos | Resources |
+| Software | Software |
+| Supervisão | Supervision |
+| Validação | Validation |
+| Visualização | Visualization |
+| Redação — versão original | Writing – original draft |
+| Redação — revisão e edição | Writing – review & editing |
+
+**Exemplo fictício:** Autor A: Conceituação, Metodologia, Análise formal, Redação — versão original. Autor B: Investigação, Curadoria de dados, Visualização, Redação — revisão e edição. Ambos: Validação.
+
+### Verificação de originalidade
+
+Após a abertura, os manuscritos passarão por triagem de similaridade com software e IA autorizada, conforme as [políticas editoriais](pt.qmd). Informe trabalhos relacionados, preprints próprios e reutilizações de conteúdo, com as respectivas fontes. A similaridade, isoladamente, não caracteriza plágio; eventuais indícios serão examinados por pessoas.
 
 ## Submissão e avaliação editorial
 
@@ -156,6 +183,7 @@ A triagem, a verificação técnica e a revisão independente são procedimentos
 
 - [ ] Coleção proposta, tipo de contribuição, versão do manuscrito, título, autoria, afiliações autorizadas, ORCID quando disponível, correspondente, resumo e palavras-chave.
 - [ ] Estrutura, notação, equações, figuras, tabelas, legendas, descrições alternativas e citações conferidas; cada referência corresponde à fonte.
+- [ ] Declaração individual CRediT aprovada por todos os autores; trabalhos relacionados e fontes informados.
 - [ ] Declarações verdadeiras de financiamento, conflitos, ética, uso de IA, disponibilidade de dados/código e licença; permissões e concordância dos autores registradas.
 - [ ] Fontes editáveis, PDF exigido para LaTeX e suplementos pertinentes organizados; acesso e licenças identificados. Trabalhos relacionados e preprints informados quando pertinentes.
 - [ ] Arquivos conferidos, sem exemplos residuais ou identificadores editoriais inventados.
