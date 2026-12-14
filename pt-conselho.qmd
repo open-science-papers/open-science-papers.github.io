@@ -1,0 +1,26 @@
+---
+title: "Conselho Editorial"
+description: "Governança e avaliação independente."
+lang: pt-BR
+toc: false
+---
+
+[English](board.qmd){.osp-language} · [Início](pt-inicio.qmd)
+
+## Fundador
+
+**Willian Silva Barros** — administração, infraestrutura e identidade institucional.
+
+## Conselho Editorial
+
+O Conselho define políticas, indica revisores e toma decisões editoriais. O ingresso requer aceite expresso; nomes e afiliações são divulgados com autorização.
+
+## Revisores
+
+Pesquisadores são convidados conforme competência e disponibilidade. Emitem pareceres fundamentados. As decisões editoriais cabem ao Conselho. O conselheiro que avaliar uma contribuição fica impedido de decidir o mesmo caso; seu parecer é identificado como interno.
+
+## Independência editorial
+
+Um conselheiro sem conflito de interesse registra a decisão editorial. Uma segunda pessoa autorizada e sem conflito realiza a liberação técnica. Os autores se abstêm das decisões editoriais e da liberação do próprio trabalho, cabendo-lhes aprovar a versão final.
+
+[Políticas editoriais](pt.qmd)

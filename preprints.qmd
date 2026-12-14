@@ -1,26 +1,20 @@
 ---
 title: "Preprints"
-subtitle: "Open dissemination of author-deposited manuscripts"
+description: "Bibliographic catalogue of public preprints."
 lang: en
-toc: true
-description: Public preprint bibliography, separate from editorial assessment.
+toc: false
 ---
 
-A preprint is a research manuscript made publicly available before formal peer-reviewed publication. Its inclusion in this catalogue is a bibliographic listing, not acceptance, validation, or endorsement by Open Science Papers (OSP). Independent review is not confirmed unless supported by public evidence. OSP does not assess listed-only manuscripts.
+[Português](pt-preprints.qmd){.osp-language}
 
-## Browse preprints
+The catalogue provides bibliographic access to manuscripts made public by their authors before formal peer-reviewed publication. Listing is separate from OSP editorial assessment; review status is reported only when supported by public evidence.
+
+## Catalogue
 
 {{< include _metrics_preprint.qmd >}}
 
-## How to share a preprint
+## Listing a preprint
 
-Authors may publish their manuscripts directly in Zenodo or another suitable repository, then, once listing requests open, request a bibliographic listing through [our contact email](mailto:open.science.papers@gmail.com). Provide the public record URL, title, authors, version, date and license. All coauthors must agree to public release; check third-party rights, research ethics, confidential data and the target journal's preprint policy before deposit. Do not send confidential files for catalogue listing. Existing records should be linked, not duplicated. Updates should point to the relevant version, and a later journal publication may be linked separately.
+Once listing requests open, contact [OSP](mailto:open.science.papers@gmail.com) with the public record URL or DOI, title, authors, version, date and license. Obtain all coauthors’ agreement and check rights, research ethics, confidentiality and the target journal’s preprint policy before deposit.
 
-Listing criteria apply equally to all authors, including the founder. A listing does not imply OSP curation, formatting or AI-assisted assessment. Any separate editorial service or OSP community inclusion follows the applicable [editorial policies](policies.qmd), including human oversight, author authorization for AI assistance and recusal.
-
-## Português
-
-Preprints são manuscritos científicos disponibilizados publicamente antes da publicação formal com revisão por pares. Este catálogo divulga registros públicos depositados pelos próprios autores. A listagem não implica aceitação editorial, validação ou endosso pelo OSP. Os critérios são iguais para todos os pesquisadores, inclusive o fundador. Quando a listagem externa estiver aberta, encaminhe apenas o link público e os metadados; confira previamente os direitos autorais, a concordância dos coautores e as regras do periódico de destino. Consulte as [políticas em português](pt.qmd).
-
-
-[Statistics & Reach](statistics.qmd) explains the counting methods.
+Only public metadata and authorized links are needed. Link existing records and identify each version; link any subsequent journal publication separately. The [editorial policies](policies.qmd) govern separate curation and assessment.

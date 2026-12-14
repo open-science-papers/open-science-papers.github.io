@@ -4,356 +4,503 @@
     "href": "statistics.html",
     "title": "Statistics & Reach",
     "section": "",
-    "text": "Note\n\n\n\nThese indicators are descriptive, not measures of scientific quality, citation impact or individual readers. No traffic counts are assumed before measurement starts. An unavailable value is not zero.\n\n\nCloudflare reporting period: Not yet available.\n\n\n\nPortal indicator\nCount\n\n\n\n\nPage views\nUnavailable\n\n\nVisits\nUnavailable\n\n\nCountries shown (threshold ≥10)\nUnavailable\n\n\n\n\n\nNo measured page-level data have been imported.\n\n\n\nNo country breakdown available for publication.\n\n\n\nNo completed calendar months have been imported. Missing observations are not zero.\n\n\n\nRegistered public records: 0. Version-specific unique-event counts, not distinct readers.\n\n\nNo records registered. #### Publications\nNo records registered."
+    "text": "Português\nReporting period: Not available."
   },
   {
-    "objectID": "statistics.html#portal-and-record-metrics",
-    "href": "statistics.html#portal-and-record-metrics",
+    "objectID": "statistics.html#methods-and-interpretation",
+    "href": "statistics.html#methods-and-interpretation",
     "title": "Statistics & Reach",
-    "section": "",
-    "text": "Note\n\n\n\nThese indicators are descriptive, not measures of scientific quality, citation impact or individual readers. No traffic counts are assumed before measurement starts. An unavailable value is not zero.\n\n\nCloudflare reporting period: Not yet available.\n\n\n\nPortal indicator\nCount\n\n\n\n\nPage views\nUnavailable\n\n\nVisits\nUnavailable\n\n\nCountries shown (threshold ≥10)\nUnavailable\n\n\n\n\n\nNo measured page-level data have been imported.\n\n\n\nNo country breakdown available for publication.\n\n\n\nNo completed calendar months have been imported. Missing observations are not zero.\n\n\n\nRegistered public records: 0. Version-specific unique-event counts, not distinct readers.\n\n\nNo records registered. #### Publications\nNo records registered."
-  },
-  {
-    "objectID": "statistics.html#methodology",
-    "href": "statistics.html#methodology",
-    "title": "Statistics & Reach",
-    "section": "Methodology",
-    "text": "Methodology\nMonthly history contains only completed calendar months with explicitly supplied aggregate counts. It is not reconstructed from cumulative Zenodo totals or missing observations.\n\nZenodo: public record API; unique views and downloads of the specified version (version_unique_views, version_unique_downloads). They are deduplicated events under Zenodo’s counting methodology, not unique people. Counts for distinct versions and concepts must not be added without checking overlap. Preprints deposited elsewhere remain outside the Zenodo counters.\nCloudflare Web Analytics: aggregate page views and visits from the OSP website, with a stated reporting period. Traffic on Zenodo is not part of this count. Estimates can be affected by sampling, browser blocking, network conditions and the provider’s counting rules.\nGeography: country-level approximation from portal traffic, never the reader’s exact location. Only aggregated country cells with at least ten page views are displayed; suppressed or missing categories may prevent totals from matching. The threshold alone does not guarantee anonymity.\nEditorial pages use stable OSP-code paths across versions; preprints use version-record paths. Individual pages use distinct paths so that their own OSP traffic can be measured. A portal visit and a repository view may concern the same person; no deduplicated cross-platform audience is claimed.\nThe dashboard does not collect reader identities or publish raw personal data. Cloudflare’s collection and processing conditions must be disclosed before activation. The Cloudflare beacon remains disabled until the responsible party completes the privacy notice and activates it. No raw visitor logs or API credentials are published.\n\nSources: Zenodo usage statistics, Cloudflare Web Analytics, Cloudflare dimensions. See editorial policies and contact."
-  },
-  {
-    "objectID": "statistics.html#português",
-    "href": "statistics.html#português",
-    "title": "Statistics & Reach",
-    "section": "Português",
-    "text": "Português\nEsta página reúne métricas agregadas de visualizações e downloads dos registros Zenodo, separadas dos acessos às páginas do OSP. A localização é aproximada, limitada ao país. Não são divulgados IP, identidade individual nem localização exata. Os dados do portal têm período de referência; valores indisponíveis não são zeros. Os indicadores não medem qualidade científica ou número de leitores distintos."
+    "section": "Methods and interpretation",
+    "text": "Methods and interpretation\nThese descriptive indicators measure usage, not scientific quality, citations or distinct readers. A dash indicates unavailable data, not zero.\nZenodo. Unique views and downloads of the specified version (version_unique_views, version_unique_downloads) are deduplicated events under Zenodo’s methodology. Avoid summing versions or concepts without checking overlap. Preprints deposited elsewhere are outside these counts.\nPortal. Cloudflare Web Analytics measures aggregate page views and visits over the reporting period, separately from Zenodo. Monthly history covers completed calendar months with reported counts. Estimates may be affected by sampling, browser blocking and network conditions.\nGeography. Country-level estimates use only portal traffic. Published country cells require at least ten views; suppressed or missing categories can cause totals to differ. The threshold alone does not ensure anonymity. Stable article paths allow page-level measurement; portal and repository events can involve the same person.\nPrivacy. Portal analytics are currently inactive. The privacy notice and configuration must be completed before activation. OSP publishes aggregated data, never individual profiles, IP addresses or exact locations.\nSources: Zenodo usage statistics, Cloudflare Web Analytics, Cloudflare dimensions. Editorial policies."
   },
   {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
     "section": "",
-    "text": "OSP publishes editorial contributions on a continuous publication basis. Each approved contribution is released as soon as its editorial and technical authorization and final author approval are complete, without waiting for a scheduled issue. The catalogue is organized by first publication year, newest first; each contribution has a stable OSP identifier and a persistent version-specific DOI. Corrections and new versions are identified separately. No volume or issue numbers are assumed.\nThe nine editorial collections identify contribution types, not review levels. Assessment status is stated individually. Preprints are separate bibliographic listings."
+    "text": "Português\nPublications are released continuously after editorial approval, final author approval, technical clearance and DOI registration. The catalogue is organized by year of first publication and collection. Each contribution has a stable OSP identifier, a version-specific DOI and documented assessment information.\nCollections · Editorial assessment · Preprints"
   },
   {
-    "objectID": "publications.html#browse-publications",
-    "href": "publications.html#browse-publications",
+    "objectID": "publications.html#catalogue",
+    "href": "publications.html#catalogue",
     "title": "Publications",
-    "section": "Browse publications",
-    "text": "Browse publications\n\n\n\n\n\n\nNote\n\n\n\nNo editorial publications have been released yet. Approved contributions will appear here individually in continuous publication, organized by year.\n\n\nFor authors · Statistics & Reach"
+    "section": "Catalogue",
+    "text": "Catalogue\n\n\n\n\n\n\nNote\n\n\n\nNo publications yet."
   },
   {
-    "objectID": "preprints.html",
-    "href": "preprints.html",
-    "title": "Preprints",
+    "objectID": "pt-sobre.html",
+    "href": "pt-sobre.html",
+    "title": "Sobre o OSP",
     "section": "",
-    "text": "A preprint is a research manuscript made publicly available before formal peer-reviewed publication. Its inclusion in this catalogue is a bibliographic listing, not acceptance, validation, or endorsement by Open Science Papers (OSP). Independent review is not confirmed unless supported by public evidence. OSP does not assess listed-only manuscripts."
+    "text": "English · Início\nCriado em 2026, o Open Science Papers promove a divulgação, a preservação e a discussão do conhecimento científico em diferentes áreas."
   },
   {
-    "objectID": "preprints.html#browse-preprints",
-    "href": "preprints.html#browse-preprints",
-    "title": "Preprints",
-    "section": "Browse preprints",
-    "text": "Browse preprints\n\n\n\n\n\n\nNote\n\n\n\nNo public preprints are currently listed. Authorized public records will appear here as bibliographic links, without OSP assessment."
+    "objectID": "pt-sobre.html#princípios",
+    "href": "pt-sobre.html#princípios",
+    "title": "Sobre o OSP",
+    "section": "Princípios",
+    "text": "Princípios\nLiberdade acadêmica, acesso gratuito, rigor metodológico, respeito à autoria, independência das decisões editoriais e transparência da avaliação orientam nosso trabalho.\nO OSP é uma iniciativa independente. Sua identidade institucional distingue-se das universidades e agências de fomento às quais os colaboradores possam estar vinculados."
   },
   {
-    "objectID": "preprints.html#how-to-share-a-preprint",
-    "href": "preprints.html#how-to-share-a-preprint",
-    "title": "Preprints",
-    "section": "How to share a preprint",
-    "text": "How to share a preprint\nAuthors may publish their manuscripts directly in Zenodo or another suitable repository, then, once listing requests open, request a bibliographic listing through our contact email. Provide the public record URL, title, authors, version, date and license. All coauthors must agree to public release; check third-party rights, research ethics, confidential data and the target journal’s preprint policy before deposit. Do not send confidential files for catalogue listing. Existing records should be linked, not duplicated. Updates should point to the relevant version, and a later journal publication may be linked separately.\nListing criteria apply equally to all authors, including the founder. A listing does not imply OSP curation, formatting or AI-assisted assessment. Any separate editorial service or OSP community inclusion follows the applicable editorial policies, including human oversight, author authorization for AI assistance and recusal."
+    "objectID": "pt-sobre.html#escopo",
+    "href": "pt-sobre.html#escopo",
+    "title": "Sobre o OSP",
+    "section": "Escopo",
+    "text": "Escopo\nMatemática, estatística, ciências naturais e agrárias, humanidades e pesquisas interdisciplinares integram o escopo das nove coleções editoriais."
   },
   {
-    "objectID": "preprints.html#português",
-    "href": "preprints.html#português",
-    "title": "Preprints",
-    "section": "Português",
-    "text": "Português\nPreprints são manuscritos científicos disponibilizados publicamente antes da publicação formal com revisão por pares. Este catálogo divulga registros públicos depositados pelos próprios autores. A listagem não implica aceitação editorial, validação ou endosso pelo OSP. Os critérios são iguais para todos os pesquisadores, inclusive o fundador. Quando a listagem externa estiver aberta, encaminhe apenas o link público e os metadados; confira previamente os direitos autorais, a concordância dos coautores e as regras do periódico de destino. Consulte as políticas em português.\nStatistics & Reach explains the counting methods."
+    "objectID": "pt-sobre.html#infraestrutura",
+    "href": "pt-sobre.html#infraestrutura",
+    "title": "Sobre o OSP",
+    "section": "Infraestrutura",
+    "text": "Infraestrutura\nO portal reúne publicações editoriais e um catálogo independente de preprints. Os registros científicos persistentes são hospedados no Zenodo. O OSP ainda não é um periódico indexado."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
+    "objectID": "pt-sobre.html#contato",
+    "href": "pt-sobre.html#contato",
+    "title": "Sobre o OSP",
+    "section": "Contato",
+    "text": "Contato\nopen.science.papers@gmail.com"
+  },
+  {
+    "objectID": "pt-publicacoes.html",
+    "href": "pt-publicacoes.html",
+    "title": "Publicações",
+    "section": "",
+    "text": "English · Início\nAs publicações são disponibilizadas em fluxo contínuo após decisão editorial, aprovação final dos autores, liberação técnica e registro do DOI. O catálogo é organizado pelo ano da primeira publicação e pela coleção. Cada contribuição tem identificador OSP permanente, DOI específico da versão e informações documentadas sobre a avaliação.\nColeções · Avaliação editorial · Preprints"
+  },
+  {
+    "objectID": "pt-publicacoes.html#catálogo",
+    "href": "pt-publicacoes.html#catálogo",
+    "title": "Publicações",
+    "section": "Catálogo",
+    "text": "Catálogo\n\n\n\n\n\n\nNota\n\n\n\nAinda não há publicações."
+  },
+  {
+    "objectID": "pt-inicio.html",
+    "href": "pt-inicio.html",
     "title": "Open Science Papers",
     "section": "",
-    "text": "Open Science Papers — Free, Independent, For All\n\n\nOpen knowledge. Free access. Independent research.\nAn independent, multidisciplinary initiative for the dissemination, preservation and discussion of scientific knowledge. No submission or publication fees. Editorial contributions are published continuously after approval, individually and without waiting for an issue to close.\nExplore publications Explore preprints For authors"
+    "text": "English · Início"
   },
   {
-    "objectID": "index.html#explore-osp",
-    "href": "index.html#explore-osp",
+    "objectID": "pt-inicio.html#explore-o-osp",
+    "href": "pt-inicio.html#explore-o-osp",
     "title": "Open Science Papers",
-    "section": "Explore OSP",
-    "text": "Explore OSP\n\n\nPublications\nEditorial contributions, organized by year and collection.\n\n\nPreprints\nPublic author-deposited manuscripts; bibliographic listings, separate from editorial publications.\n\n\nEditorial collections\nNine collections covering original research, mathematics, methods, reviews, biographies, data, education and books.\n\n\nStatistics & Reach\nTransparent, aggregate usage metrics and geographic reach.\n\n\n\n\n\n\n\n\nNote\n\n\n\nSubmissions are currently closed. The portal provides institutional information and author guidance. See For Authors for current status.\n\n\nContact · Português · Editorial policies"
+    "section": "Explore o OSP",
+    "text": "Explore o OSP\n\n\nPublicações\nContribuições editoriais por ano e coleção.\n\n\nPreprints\nManuscritos públicos depositados pelos autores.\n\n\nColeções\nNove tipos de contribuição científica.\n\n\nPara autores\nOrientações de submissão e modelos de manuscrito.\n\n\nAs submissões editoriais estão fechadas. A abertura será anunciada neste portal."
   },
   {
-    "objectID": "board.html",
-    "href": "board.html",
-    "title": "Governance / Governança",
+    "objectID": "pt-conselho.html",
+    "href": "pt-conselho.html",
+    "title": "Conselho Editorial",
     "section": "",
-    "text": "Willian Silva Barros — administration, infrastructure and institutional identity / administração, infraestrutura e identidade institucional. The Founder does not decide on their own work."
+    "text": "English · Início"
   },
   {
-    "objectID": "board.html#founder-fundador",
-    "href": "board.html#founder-fundador",
-    "title": "Governance / Governança",
+    "objectID": "pt-conselho.html#fundador",
+    "href": "pt-conselho.html#fundador",
+    "title": "Conselho Editorial",
+    "section": "Fundador",
+    "text": "Fundador\nWillian Silva Barros — administração, infraestrutura e identidade institucional."
+  },
+  {
+    "objectID": "pt-conselho.html#conselho-editorial",
+    "href": "pt-conselho.html#conselho-editorial",
+    "title": "Conselho Editorial",
+    "section": "Conselho Editorial",
+    "text": "Conselho Editorial\nO Conselho define políticas, indica revisores e toma decisões editoriais. O ingresso requer aceite expresso; nomes e afiliações são divulgados com autorização."
+  },
+  {
+    "objectID": "pt-conselho.html#revisores",
+    "href": "pt-conselho.html#revisores",
+    "title": "Conselho Editorial",
+    "section": "Revisores",
+    "text": "Revisores\nPesquisadores são convidados conforme competência e disponibilidade. Emitem pareceres fundamentados. As decisões editoriais cabem ao Conselho. O conselheiro que avaliar uma contribuição fica impedido de decidir o mesmo caso; seu parecer é identificado como interno."
+  },
+  {
+    "objectID": "pt-conselho.html#independência-editorial",
+    "href": "pt-conselho.html#independência-editorial",
+    "title": "Conselho Editorial",
+    "section": "Independência editorial",
+    "text": "Independência editorial\nUm conselheiro sem conflito de interesse registra a decisão editorial. Uma segunda pessoa autorizada e sem conflito realiza a liberação técnica. Os autores se abstêm das decisões editoriais e da liberação do próprio trabalho, cabendo-lhes aprovar a versão final.\nPolíticas editoriais"
+  },
+  {
+    "objectID": "pt-autores.html",
+    "href": "pt-autores.html",
+    "title": "Instruções aos autores",
     "section": "",
-    "text": "Willian Silva Barros — administration, infrastructure and institutional identity / administração, infraestrutura e identidade institucional. The Founder does not decide on their own work."
+    "text": "English · Início"
   },
   {
-    "objectID": "board.html#editorial-board-conselho-editorial",
-    "href": "board.html#editorial-board-conselho-editorial",
-    "title": "Governance / Governança",
-    "section": "Editorial Board / Conselho Editorial",
-    "text": "Editorial Board / Conselho Editorial\nMembership is formed progressively after express acceptance. Only members who have accepted and authorized disclosure of their name and affiliation are listed. The Board sets policies and makes editorial decisions through unconflicted members. / A composição ocorre progressivamente, após aceite expresso. São apresentados somente integrantes que aceitaram e autorizaram a divulgação do nome e da afiliação. O Conselho define políticas e toma decisões editoriais por integrantes não impedidos."
+    "objectID": "pt-autores.html#modelos-de-manuscrito",
+    "href": "pt-autores.html#modelos-de-manuscrito",
+    "title": "Instruções aos autores",
+    "section": "Modelos de manuscrito",
+    "text": "Modelos de manuscrito\nWord e LaTeX são formatos igualmente aceitos. Os modelos e exemplos estão disponíveis para consulta; a adoção definitiva está pendente. Os exemplos ilustram a formatação.\n\n\nLaTeX\nZIP com fontes\nExemplo em PDF\n\n\nWord\nDOCX editável\nZIP com instruções · Exemplo em PDF"
   },
   {
-    "objectID": "board.html#reviewers-revisores",
-    "href": "board.html#reviewers-revisores",
-    "title": "Governance / Governança",
-    "section": "Reviewers / Revisores",
-    "text": "Reviewers / Revisores\nInvited for specific contributions according to expertise and voluntary acceptance. Reviewers provide reports; the Board retains editorial authority. Editorial team members do not count as external independent reviewers. A Board member who reviews a case cannot decide that same case. / Convidados para contribuições específicas, conforme competência e aceite voluntário. Revisores emitem pareceres; a autoridade editorial permanece com o Conselho. Integrantes da equipe editorial não são contabilizados como revisores externos independentes. O conselheiro que atuar como revisor não decide o mesmo caso.\nNo author decides on or authorizes release of their own work. Editorial decision and technical release are performed by two distinct, unconflicted people. / Nenhum autor decide ou autoriza a liberação do próprio trabalho. A decisão editorial e a liberação técnica são realizadas por duas pessoas distintas e não impedidas.\nAuthor-deposited public preprints may be listed separately as bibliographic links, without OSP acceptance, assessment or endorsement. / Preprints públicos depositados pelos autores podem ser listados separadamente como referências bibliográficas, sem aceitação, avaliação ou endosso do OSP.\nGovernance and policies · Políticas em português"
+    "objectID": "pt-autores.html#preparação-do-manuscrito",
+    "href": "pt-autores.html#preparação-do-manuscrito",
+    "title": "Instruções aos autores",
+    "section": "Preparação do manuscrito",
+    "text": "Preparação do manuscrito\nIndique uma coleção. Inclua título, nomes dos autores, afiliações autorizadas, ORCID quando disponível, autor correspondente, resumo, palavras-chave, manuscrito, referências e versão. Apresente hipóteses e demonstrações, delineamento e incerteza, ou escopo e critérios de seleção da revisão, conforme o trabalho. Dados, código e simulações são exigidos somente quando pertinentes.\nConfirme a concordância dos autores, contribuições, financiamento, conflitos, ética, direitos, licença proposta, disponibilidade de dados e código e uso substantivo de IA (ferramenta e finalidade). Substitua os campos de exemplo; o OSP atribui os identificadores editoriais, a modalidade de avaliação e o DOI durante a publicação."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "Mission. Promote the dissemination, preservation and discussion of scientific knowledge with free access and academic freedom across disciplines.\nVision. Contribute to a transparent, verifiable and intellectually independent research culture.\nPrinciples. Open science; no fees for authors or readers; methodological rigor; respect for authorship and intellectual diversity; independent decisions; human responsibility; transparency about versions and assessment. OSP does not formally represent a university or funder without authorization. The community is a curated repository, not an indexed journal or certification of peer review.\nScope. OSP welcomes scholarly contributions in mathematics, statistics, natural and agricultural sciences, humanities and interdisciplinary fields, organized into nine editorial collections: Research Papers, Mathematical Notes, Methods & Models, Review Articles, Critical Reviews, Biographies & Interviews, Data Papers, Educational Resources, and Books & Monographs. See Collections."
+    "objectID": "pt-autores.html#procedimento-de-submissão",
+    "href": "pt-autores.html#procedimento-de-submissão",
+    "title": "Instruções aos autores",
+    "section": "Procedimento de submissão",
+    "text": "Procedimento de submissão\nApós a abertura, envie para open.science.papers@gmail.com, com assunto OSP Submission — Título curto, coleção proposta, tipo e versão. Envie PDF e ZIP das fontes editáveis para LaTeX, ou DOCX editável para Word, com material suplementar e declarações pertinentes. Limite: 20 MB por mensagem. Solicite transferência com acesso restrito para arquivos maiores. Mantenha materiais sensíveis ou confidenciais fora do e-mail e de links públicos."
   },
   {
-    "objectID": "about.html#continuous-publication",
-    "href": "about.html#continuous-publication",
-    "title": "About",
-    "section": "Continuous publication",
-    "text": "Continuous publication\nEach authorized editorial contribution is published individually, with a publication date, persistent identifier and version. The annual catalogue does not impose a schedule of issues."
-  },
-  {
-    "objectID": "about.html#contact",
-    "href": "about.html#contact",
-    "title": "About",
-    "section": "Contact",
-    "text": "Contact\nopen.science.papers@gmail.com"
-  },
-  {
-    "objectID": "about.html#infrastructure",
-    "href": "about.html#infrastructure",
-    "title": "About",
-    "section": "Infrastructure",
-    "text": "Infrastructure\nThe OSP portal provides discovery and editorial information; persistent public records are hosted in open repositories such as Zenodo."
-  },
-  {
-    "objectID": "authors.html",
-    "href": "authors.html",
-    "title": "Instructions for Authors / Instruções para autores",
-    "section": "",
-    "text": "Important\n\n\n\nSubmissions are currently closed / Submissões ainda fechadas. Do not send unpublished manuscripts before the official opening. The downloadable templates are provided for review pending final adoption."
-  },
-  {
-    "objectID": "authors.html#download-templates-baixar-modelos",
-    "href": "authors.html#download-templates-baixar-modelos",
-    "title": "Instructions for Authors / Instruções para autores",
-    "section": "Download templates / Baixar modelos",
-    "text": "Download templates / Baixar modelos\n\n\nLaTeX\nDownload source ZIP\nDemonstration PDF\n\n\nWord\nDownload editable DOCX\nZIP with instructions · Demonstration PDF\n\n\nBoth formats have equal editorial standing. Examples are not publications. Replace placeholders; do not assign your own OSP code, DOI or assessment status. Third-party materials retain their licenses; the OSP mark does not imply acceptance."
-  },
-  {
-    "objectID": "authors.html#english",
-    "href": "authors.html#english",
-    "title": "Instructions for Authors / Instruções para autores",
-    "section": "English",
-    "text": "English\n\n1. Prepare your contribution\nChoose one proposed editorial collection. Include title, authors, verified affiliations, ORCID when available, corresponding author, abstract, keywords, appropriate argument/methods, findings and references. Provide applicable authorship, funding, conflict, ethics, data/code, rights and AI-use declarations. Data or code are required only when relevant. All authors must agree to submission.\n\n\n2. Submit after opening\nEmail open.science.papers@gmail.com, subject OSP Submission — Short title. Include the proposed collection, contribution type and version. Attach PDF and source ZIP (LaTeX) or editable DOCX (Word), plus applicable supplementary files and declarations. Maximum attachment budget: 20 MB; request a restricted named transfer for larger files. Do not send sensitive data by email or public links to unpublished manuscripts. The receipt acknowledgment and internal ID are not acceptance.\n\n\n3. Assessment and release\nAll authors expressly authorize AI-assisted editorial work before processing, after receiving the privacy notice and tool conditions. Editors and reviewers retain human responsibility; substantive changes and the final version require author approval. Assessment is declared separately from collection. Biographical interviews require documented specific permissions; empirical research interviews follow applicable ethics requirements. See policies.\nNo submission or publication fees. Accepted contributions are released individually in continuous publication after all author and editorial authorizations, technical checks and DOI registration are complete. There is no wait for an issue to close. The preprints catalogue is independent of the editorial workflow."
-  },
-  {
-    "objectID": "authors.html#português",
-    "href": "authors.html#português",
-    "title": "Instructions for Authors / Instruções para autores",
-    "section": "Português",
-    "text": "Português\n\n1. Preparação\nEscolha uma das nove coleções. Inclua título, autoria, afiliações verificadas, ORCID quando disponível, autor correspondente, resumo, palavras-chave, argumentação ou métodos, resultados e referências. Apresente as declarações pertinentes de contribuições, financiamento, conflitos, ética, disponibilidade de dados/código, direitos e uso de IA. Não se exigem dados ou código quando não aplicáveis. Todos os autores devem concordar com a submissão. Os dois modelos têm igual valor editorial; os exemplos não são publicações.\n\n\n2. Envio após abertura\nEnviar para open.science.papers@gmail.com, assunto OSP Submission — Título curto. Informar coleção proposta, tipo e versão. Anexar PDF e ZIP das fontes (LaTeX) ou DOCX editável (Word), além de suplementos e declarações aplicáveis. Limite operacional de 20 MB; para arquivos maiores, solicitar transferência restrita nominal. Não enviar dados sensíveis por e-mail nem links públicos de inéditos. Confirmação de recebimento e ID interno não representam aceite.\n\n\n3. Avaliação e publicação\nA assistência por IA requer autorização individual dos autores após ciência das condições da ferramenta e privacidade; a responsabilidade é humana. Alterações substantivas e versão final exigem aprovação autoral. A modalidade de avaliação é distinta da coleção. Entrevistas biográficas exigem permissões específicas documentadas; entrevistas empíricas seguem os requisitos éticos aplicáveis. Consulte as políticas em português.\nNão há taxas de submissão ou publicação. O regime é de publicação em fluxo contínuo: cada contribuição aprovada é disponibilizada individualmente após as autorizações editorial e autoral, conferência técnica e registro do DOI, sem aguardar fascículos. O catálogo de preprints é independente."
-  },
-  {
-    "objectID": "collections.html",
-    "href": "collections.html",
-    "title": "Editorial Collections / Coleções editoriais",
-    "section": "",
-    "text": "OSP organizes editorial publications into nine collections. A collection identifies the principal nature of a contribution, not its subject area or quality level. Each editorial publication receives one primary collection; additional topics and methods are recorded as keywords."
-  },
-  {
-    "objectID": "collections.html#important-distinctions",
-    "href": "collections.html#important-distinctions",
-    "title": "Editorial Collections / Coleções editoriais",
-    "section": "Important distinctions",
-    "text": "Important distinctions\n\nReview Articles (OSP-RV) synthesize a body of literature; Critical Reviews (OSP-RC) assess an individual work or a defined set of works.\nBiographies & Interviews (OSP-BI) covers biographical, historical and intellectual interviews. Interviews used as empirical research instruments belong in OSP-RP and must meet applicable ethics requirements.\nPhilosophy of science is a subject area, not a separate collection. Computational research is an approach, not a separate collection. Technical reports are classified by their substantive contribution. Working papers belong in the separate Preprints catalogue.\nFor OSP-BI, permissions for names, affiliations, recordings, transcripts, quotations, photographs, audio and video are distinct and must be documented. Interviewees do not automatically become co-authors. Interviews require the applicable authorization form and documented permissions before release. The form does not replace any applicable legal basis for data processing or research ethics approval."
-  },
-  {
-    "objectID": "collections.html#português",
-    "href": "collections.html#português",
-    "title": "Editorial Collections / Coleções editoriais",
-    "section": "Português",
-    "text": "Português\nO OSP organiza as publicações editoriais em nove coleções. A coleção identifica a natureza predominante da contribuição, não sua área temática nem seu nível de qualidade. Cada publicação recebe uma coleção principal; assuntos e métodos adicionais são registrados como palavras-chave.\n\n\n\n\n\n\n\n\nCódigo\nColeção\nEscopo\n\n\n\n\nOSP-RP\nResearch Papers — Artigos de pesquisa\nPesquisa original teórica, empírica, experimental ou aplicada.\n\n\nOSP-MN\nMathematical Notes — Notas matemáticas\nNotas, demonstrações, propriedades e resultados concisos.\n\n\nOSP-MM\nMethods & Models — Métodos e modelos\nMétodos, modelos, estimadores, algoritmos e otimização.\n\n\nOSP-RV\nReview Articles — Artigos de revisão\nSíntese crítica de conjuntos de literatura científica.\n\n\nOSP-RC\nCritical Reviews — Resenhas críticas\nResenhas críticas de livros, monografias ou artigos individuais.\n\n\nOSP-BI\nBiographies & Interviews — Biografias e entrevistas\nBiografias científicas, trajetórias intelectuais, história oral e entrevistas.\n\n\nOSP-DP\nData Papers — Artigos de dados\nDescrição e documentação de conjuntos de dados científicos.\n\n\nOSP-ER\nEducational Resources — Recursos educacionais\nMateriais científicos de ensino e aprendizagem.\n\n\nOSP-BK\nBooks & Monographs — Livros e monografias\nLivros científicos, monografias, tratados e obras de referência.\n\n\n\nFilosofia da ciência é área temática; pesquisa computacional é abordagem; relatórios técnicos são classificados pela contribuição; working papers pertencem ao catálogo separado de preprints. Entrevistas usadas como dados empíricos de pesquisa são classificadas como OSP-RP e seguem os requisitos éticos aplicáveis. Em OSP-BI, cada uso de nome, afiliação, gravação, transcrição, citação, fotografia, áudio ou vídeo exige autorização específica. O entrevistado não se torna coautor automaticamente. Entrevistas exigem formulário de autorização aplicável e registro das permissões necessárias antes da publicação. O formulário não substitui base legal aplicável ao tratamento de dados nem eventual aprovação ética."
+    "objectID": "pt-autores.html#avaliação-e-publicação",
+    "href": "pt-autores.html#avaliação-e-publicação",
+    "title": "Instruções aos autores",
+    "section": "Avaliação e publicação",
+    "text": "Avaliação e publicação\nTodos os autores devem autorizar expressamente a assistência editorial por IA a cada versão submetida, antes do processamento, após conhecer as condições da ferramenta e de privacidade. Os autores aprovam mudanças substantivas e a versão final; a responsabilidade permanece com editores e revisores humanos. Entrevistas exigem as permissões e salvaguardas éticas aplicáveis.\nConsulte as políticas editoriais sobre avaliação, publicação, licenciamento e privacidade."
   },
   {
     "objectID": "policies.html",
     "href": "policies.html",
     "title": "Editorial policies",
     "section": "",
-    "text": "OSP is an independent scholarly initiative without submission or publication fees. It is not an indexed journal or a certification of peer review. Editorial submissions are not yet open; the portal provides institutional information and instructions only."
+    "text": "Português"
   },
   {
-    "objectID": "policies.html#editorial-collections",
-    "href": "policies.html#editorial-collections",
+    "objectID": "policies.html#editorial-assessment",
+    "href": "policies.html#editorial-assessment",
     "title": "Editorial policies",
-    "section": "Editorial collections",
-    "text": "Editorial collections\nOSP uses nine collections: OSP-RP, OSP-MN, OSP-MM, OSP-RV, OSP-RC, OSP-BI, OSP-DP, OSP-ER and OSP-BK. See collection definitions. OSP-RV synthesizes bodies of literature; OSP-RC critically assesses individual works. OSP-BI covers scholarly biographies and biographical, historical or intellectual interviews. Interviews used as empirical research data belong in OSP-RP and follow applicable ethics requirements.\nFor OSP-BI, permissions for identification, recording, transcription, quotations, photographs, audio and video are separate. The interview authorization form must be adopted before OSP-BI submissions open and required permissions must be recorded before release. The form does not replace any applicable legal basis for data processing or research ethics approval."
+    "section": "Editorial assessment",
+    "text": "Editorial assessment\n\n\n\n\n\n\n\nMode\nProcedure\n\n\n\n\nA — Editorially Curated\nScope, rights, metadata and editorial suitability\n\n\nB — Technically Verified\nDocumented technical checks\n\n\nC — Independently Peer Reviewed\nQualified independent human review, documented author response and editorial decision\n\n\n\nA and B do not constitute peer review. C requires two independent reports for research articles; one may suffice for short notes or limited-scope resources, with the scope and number disclosed. Reports from Board members are identified as internal; reviewers may not decide the same case. Assessment describes the procedure performed, not a quality ranking. See governance."
   },
   {
-    "objectID": "policies.html#governance-and-integrity",
-    "href": "policies.html#governance-and-integrity",
+    "objectID": "policies.html#integrity-and-publication",
+    "href": "policies.html#integrity-and-publication",
     "title": "Editorial policies",
-    "section": "Governance and integrity",
-    "text": "Governance and integrity\nThe OSP has three bodies: Founder, Editorial Board and Reviewers. Board membership begins only after express acceptance; public names and affiliations require separate permission. No author decides on or authorizes release of their own work. Editorial decision and technical release are performed by two distinct, unconflicted people."
+    "section": "Integrity and publication",
+    "text": "Integrity and publication\nThe collections classify contributions; the author instructions specify submission requirements. Editorial decisions and technical clearance require two distinct people without conflicts of interest. Final author approval and DOI registration precede publication in continuous flow. The original publication date and OSP identifier remain stable. Any change to a published PDF, including typographical changes, requires a new identified version; metadata corrections are logged. Substantive changes require proportionate reassessment. Corrections and withdrawals are documented and linked to the affected record.\nPreprints are bibliographic listings outside OSP assessment modes; listing criteria apply equally to all authors. Separate curation follows the editorial workflow."
   },
   {
-    "objectID": "policies.html#preprints",
-    "href": "policies.html#preprints",
+    "objectID": "policies.html#interviews",
+    "href": "policies.html#interviews",
     "title": "Editorial policies",
-    "section": "Preprints",
-    "text": "Preprints\nThe Preprints catalogue is a separate discovery service for public author-deposited manuscripts, including those of the Founder. Listing a verified bibliographic link is not editorial acceptance, technical verification, peer review or OSP endorsement. The same conflict rules apply to any separate OSP curation or editorial assessment. No confidential manuscripts are solicited through this catalogue."
+    "section": "Interviews",
+    "text": "Interviews\nOSP-BI requires adoption of the interview authorization form before submissions open. Record specific permissions for identity, affiliation, recordings, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires separate permission. Interviewees may check transcripts and factual quotations; authors retain responsibility for analysis and authorship. Store permissions and non-public material under restricted access. Editorial permission is separate from lawful data processing and applicable research ethics approval. Empirical research interviews belong in OSP-RP."
   },
   {
-    "objectID": "policies.html#author-guidelines",
-    "href": "policies.html#author-guidelines",
+    "objectID": "policies.html#artificial-intelligence",
+    "href": "policies.html#artificial-intelligence",
     "title": "Editorial policies",
-    "section": "Author guidelines",
-    "text": "Author guidelines\nFor editorial submissions, provide verified authorship and ORCID when available, rights, license, data and code where applicable, ethics, funding and conflict declarations. All authors must expressly authorize AI-assisted editorial work before processing and approve the final version. Once intake opens, submit by official email using the LaTeX or Word template; see Instructions for Authors."
+    "section": "Artificial intelligence",
+    "text": "Artificial intelligence\nAll authors must give express, informed authorization for editorial AI assistance for each submitted version before processing. AI may assist language, translation, formatting and documented scientific checks; humans verify material outputs, assess contributions and make decisions. Authors approve substantive changes and the final version. Disclose substantive author and editorial AI use, including tool, purpose, scope and human verification.\nBefore processing confidential material, verify the tool’s retention, training, access, transfer and confidentiality conditions. Services that reuse confidential material for training or whose confidentiality cannot be verified are unsuitable. Minimize data, restrict access and avoid sensitive data by default. Authorization does not replace the applicable lawful basis."
   },
   {
-    "objectID": "policies.html#assessment-and-publication",
-    "href": "policies.html#assessment-and-publication",
+    "objectID": "policies.html#privacy-and-licensing",
+    "href": "policies.html#privacy-and-licensing",
     "title": "Editorial policies",
+    "section": "Privacy and licensing",
+    "text": "Privacy and licensing\nBefore receiving submissions or activating portal analytics, OSP will identify the data controller and publish its privacy notice. Confidential files and signed authorizations remain restricted. Contact OSP for privacy requests. See usage statistics for aggregate measurement.\nOSP charges no submission or publication fees and requires no copyright transfer. Each publication identifies its license; CC BY 4.0 is preferred for texts where rights permit, with suitable licenses for data and software. Respect third-party rights and any restrictions."
+  },
+  {
+    "objectID": "policies.html#complaints-and-appeals",
+    "href": "policies.html#complaints-and-appeals",
+    "title": "Editorial policies",
+    "section": "Complaints and appeals",
+    "text": "Complaints and appeals\nContact open.science.papers@gmail.com. A person uninvolved in the original decision will assess the case."
+  },
+  {
+    "objectID": "collections.html",
+    "href": "collections.html",
+    "title": "Editorial collections",
+    "section": "",
+    "text": "Português\nEach publication has one primary collection based on its main contribution. Subjects and methods are recorded as keywords; assessment is reported separately."
+  },
+  {
+    "objectID": "collections.html#classification",
+    "href": "collections.html#classification",
+    "title": "Editorial collections",
+    "section": "Classification",
+    "text": "Classification\nReview Articles synthesize literature; Critical Reviews assess a specific work or defined set. Biographical interviews belong in OSP-BI; interviews used as empirical research data belong in OSP-RP. Philosophy of science is a subject area; computational research is an approach; technical reports are classified by contribution. Working papers may be listed as preprints. See policies for interview permissions and ethics."
+  },
+  {
+    "objectID": "authors.html",
+    "href": "authors.html",
+    "title": "Instructions for authors",
+    "section": "",
+    "text": "Português"
+  },
+  {
+    "objectID": "authors.html#manuscript-templates",
+    "href": "authors.html#manuscript-templates",
+    "title": "Instructions for authors",
+    "section": "Manuscript templates",
+    "text": "Manuscript templates\nWord and LaTeX are equally accepted formats. The templates and examples are available for consultation; final adoption is pending. Examples illustrate formatting.\n\n\nLaTeX\nSource ZIP\nExample PDF\n\n\nWord\nEditable DOCX\nZIP with instructions · Example PDF"
+  },
+  {
+    "objectID": "authors.html#prepare-the-manuscript",
+    "href": "authors.html#prepare-the-manuscript",
+    "title": "Instructions for authors",
+    "section": "Prepare the manuscript",
+    "text": "Prepare the manuscript\nPropose one collection. Include title, author names, authorized affiliations, ORCID where available, corresponding author, abstract, keywords, manuscript, references and version. Present assumptions and proofs, study design and uncertainty, or review scope and selection criteria as appropriate. Data, code and simulations are required only when relevant.\nConfirm all authors’ agreement, contributions, funding, conflicts, ethics, rights, proposed license, data and code availability, and substantive AI use (tool and purpose). Replace template placeholders; OSP assigns editorial identifiers, assessment status and DOI during publication."
+  },
+  {
+    "objectID": "authors.html#submission-procedure",
+    "href": "authors.html#submission-procedure",
+    "title": "Instructions for authors",
+    "section": "Submission procedure",
+    "text": "Submission procedure\nAfter opening, email open.science.papers@gmail.com with subject OSP Submission — Short title, proposed collection, contribution type and version. Send PDF and editable source ZIP for LaTeX, or editable DOCX for Word, with relevant supplementary materials and declarations. Limit: 20 MB per message. Request a restricted transfer for larger files. Keep sensitive or confidential material out of email and public links."
+  },
+  {
+    "objectID": "authors.html#assessment-and-publication",
+    "href": "authors.html#assessment-and-publication",
+    "title": "Instructions for authors",
     "section": "Assessment and publication",
-    "text": "Assessment and publication\nA: editorial curation; B: technical verification; C: independent human peer review. Research articles claiming C require two independent reports; a short note may have one with scope and count disclosed. A/B are not peer review. The assessment mode must reflect documented work. A non-conflicted Board member records the editorial decision; a second non-conflicted person performs the technical release. DOI is not review certification. Content changes to a published record are handled through a new version; metadata corrections are logged."
+    "text": "Assessment and publication\nAll authors must expressly authorize editorial AI assistance for each submitted version before processing, after reviewing the tool and privacy conditions. Authors approve substantive changes and the final version; human editors and reviewers retain responsibility. Interviews require the applicable permissions and research-ethics safeguards.\nSee editorial policies for assessment, publication, licensing and privacy."
   },
   {
-    "objectID": "policies.html#continuous-publication",
-    "href": "policies.html#continuous-publication",
-    "title": "Editorial policies",
-    "section": "Continuous publication",
-    "text": "Continuous publication\nEach approved editorial contribution is released individually after author approval, editorial decision, technical clearance and DOI registration. The annual catalogue uses the year of first publication; later versions are identified and linked to the original contribution. No issue-closing schedule applies."
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About OSP",
+    "section": "",
+    "text": "Português\nEstablished in 2026, Open Science Papers promotes the dissemination, preservation and discussion of scientific knowledge across disciplines."
   },
   {
-    "objectID": "policies.html#artificial-intelligence-and-privacy",
-    "href": "policies.html#artificial-intelligence-and-privacy",
-    "title": "Editorial policies",
-    "section": "Artificial intelligence and privacy",
-    "text": "Artificial intelligence and privacy\nAI may assist formatting, language, translation and documented scientific checks, never autonomous decisions. Authors authorize editorial AI assistance before processing; human editors verify material outputs and authors approve substantive changes. Confidential manuscripts, reviewer reports, interview recordings and personal data are not sent to AI services unless the tool’s confidentiality, retention and training conditions have been checked and the required permissions are recorded. Before intake or analytics activation, the responsible party will identify the applicable data controller and publish the privacy notice. See author instructions."
+    "objectID": "about.html#principles",
+    "href": "about.html#principles",
+    "title": "About OSP",
+    "section": "Principles",
+    "text": "Principles\nAcademic freedom, free access, methodological rigor, respect for authorship, independent editorial decisions and transparent assessment guide our work.\nOSP is an independent initiative. Its institutional identity is distinct from the universities and funding agencies with which contributors may be affiliated."
   },
   {
-    "objectID": "policies.html#licensing-and-contact",
-    "href": "policies.html#licensing-and-contact",
-    "title": "Editorial policies",
-    "section": "Licensing and contact",
-    "text": "Licensing and contact\nEach publication states its own license. CC BY 4.0 is preferred for texts where authors hold the necessary rights; data and software require suitable licenses and third-party rights must be respected. Complaints and appeals: open.science.papers@gmail.com; assessed by a person uninvolved in the original decision."
+    "objectID": "about.html#scope",
+    "href": "about.html#scope",
+    "title": "About OSP",
+    "section": "Scope",
+    "text": "Scope\nMathematics, statistics, natural and agricultural sciences, humanities and interdisciplinary research are welcome within the nine editorial collections."
   },
   {
-    "objectID": "policies.html#website-usage-statistics",
-    "href": "policies.html#website-usage-statistics",
-    "title": "Editorial policies",
-    "section": "Website usage statistics",
-    "text": "Website usage statistics\nThe OSP may use Cloudflare Web Analytics for aggregate page views, visits and approximate country-level reach after privacy conditions are confirmed. The measurement beacon remains disabled until the applicable privacy notice and configuration are confirmed. Raw visitor logs, individual profiles and precise locations will not be published. Zenodo record counters are independent of portal traffic. See Statistics & Reach."
+    "objectID": "about.html#infrastructure",
+    "href": "about.html#infrastructure",
+    "title": "About OSP",
+    "section": "Infrastructure",
+    "text": "Infrastructure\nThe website provides access to editorial publications and a separate preprint catalogue. Persistent scientific records are hosted in Zenodo. OSP is not currently an indexed journal."
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About OSP",
+    "section": "Contact",
+    "text": "Contact\nopen.science.papers@gmail.com"
+  },
+  {
+    "objectID": "board.html",
+    "href": "board.html",
+    "title": "Editorial Board",
+    "section": "",
+    "text": "Português"
+  },
+  {
+    "objectID": "board.html#founder",
+    "href": "board.html#founder",
+    "title": "Editorial Board",
+    "section": "Founder",
+    "text": "Founder\nWillian Silva Barros — administration, infrastructure and institutional identity."
+  },
+  {
+    "objectID": "board.html#editorial-board",
+    "href": "board.html#editorial-board",
+    "title": "Editorial Board",
+    "section": "Editorial Board",
+    "text": "Editorial Board\nThe Board defines policies, appoints reviewers and makes editorial decisions. Membership requires express acceptance; names and affiliations are published with permission."
+  },
+  {
+    "objectID": "board.html#reviewers",
+    "href": "board.html#reviewers",
+    "title": "Editorial Board",
+    "section": "Reviewers",
+    "text": "Reviewers\nResearchers are invited according to their expertise and availability. They provide reasoned reports. Editorial decisions remain with the Board. A Board member who reviews a contribution may not decide the same case; their report is identified as internal."
+  },
+  {
+    "objectID": "board.html#editorial-independence",
+    "href": "board.html#editorial-independence",
+    "title": "Editorial Board",
+    "section": "Editorial independence",
+    "text": "Editorial independence\nA Board member without conflicts of interest records the editorial decision. A second authorized person without conflicts performs technical clearance. Authors recuse themselves from editorial decisions and release of their own work, while approving its final version.\nEditorial policies"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Open Science Papers",
+    "section": "",
+    "text": "Português"
+  },
+  {
+    "objectID": "index.html#explore-osp",
+    "href": "index.html#explore-osp",
+    "title": "Open Science Papers",
+    "section": "Explore OSP",
+    "text": "Explore OSP\n\n\nPublications\nEditorial contributions by year and collection.\n\n\nPreprints\nPublic manuscripts deposited by their authors.\n\n\nCollections\nNine types of scholarly contribution.\n\n\nFor authors\nSubmission guidance and manuscript templates.\n\n\nEditorial submissions are closed. Opening will be announced on this website."
+  },
+  {
+    "objectID": "preprints.html",
+    "href": "preprints.html",
+    "title": "Preprints",
+    "section": "",
+    "text": "Português\nThe catalogue provides bibliographic access to manuscripts made public by their authors before formal peer-reviewed publication. Listing is separate from OSP editorial assessment; review status is reported only when supported by public evidence."
+  },
+  {
+    "objectID": "preprints.html#catalogue",
+    "href": "preprints.html#catalogue",
+    "title": "Preprints",
+    "section": "Catalogue",
+    "text": "Catalogue\n\n\n\n\n\n\nNote\n\n\n\nNo preprints listed yet."
+  },
+  {
+    "objectID": "preprints.html#listing-a-preprint",
+    "href": "preprints.html#listing-a-preprint",
+    "title": "Preprints",
+    "section": "Listing a preprint",
+    "text": "Listing a preprint\nOnce listing requests open, contact OSP with the public record URL or DOI, title, authors, version, date and license. Obtain all coauthors’ agreement and check rights, research ethics, confidentiality and the target journal’s preprint policy before deposit.\nOnly public metadata and authorized links are needed. Link existing records and identify each version; link any subsequent journal publication separately. The editorial policies govern separate curation and assessment."
+  },
+  {
+    "objectID": "pt-colecoes.html",
+    "href": "pt-colecoes.html",
+    "title": "Coleções editoriais",
+    "section": "",
+    "text": "English · Início\nCada publicação tem uma coleção principal, definida pela natureza da contribuição. Áreas e métodos são registrados como palavras-chave; a avaliação é informada separadamente."
+  },
+  {
+    "objectID": "pt-colecoes.html#classificação",
+    "href": "pt-colecoes.html#classificação",
+    "title": "Coleções editoriais",
+    "section": "Classificação",
+    "text": "Classificação\nArtigos de revisão sintetizam literatura; resenhas críticas avaliam uma obra ou conjunto delimitado. Entrevistas biográficas pertencem a OSP-BI; entrevistas utilizadas como dados de pesquisa empírica pertencem a OSP-RP. Filosofia da ciência é área temática; pesquisa computacional é abordagem; relatórios técnicos são classificados pela contribuição. Working papers podem integrar o catálogo de preprints. Consulte as políticas sobre permissões e ética em entrevistas."
+  },
+  {
+    "objectID": "pt-estatisticas.html",
+    "href": "pt-estatisticas.html",
+    "title": "Estatísticas e alcance",
+    "section": "",
+    "text": "English · Início\nPeríodo de referência: Indisponível."
+  },
+  {
+    "objectID": "pt-estatisticas.html#métodos-e-interpretação",
+    "href": "pt-estatisticas.html#métodos-e-interpretação",
+    "title": "Estatísticas e alcance",
+    "section": "Métodos e interpretação",
+    "text": "Métodos e interpretação\nOs indicadores descritivos medem utilização, não qualidade científica, citações ou leitores distintos. O travessão indica dado indisponível, não zero.\nZenodo. Visualizações e downloads únicos da versão indicada (version_unique_views, version_unique_downloads) são eventos deduplicados conforme a metodologia do Zenodo. Evite somar versões ou conceitos sem conferir sobreposição. Preprints de outros repositórios ficam fora dessas contagens.\nPortal. O Cloudflare Web Analytics mede visualizações e visitas agregadas no período de referência, separadamente do Zenodo. O histórico mensal cobre meses completos com contagens informadas. Amostragem, bloqueio no navegador e condições de rede podem afetar as estimativas.\nGeografia. As estimativas por país utilizam somente acessos ao portal. Exibem-se células com pelo menos dez visualizações; categorias suprimidas ou ausentes podem causar diferenças nos totais. O limiar isoladamente não garante anonimato. Endereços estáveis dos artigos permitem medir acessos por página; eventos no portal e no repositório podem referir-se à mesma pessoa.\nPrivacidade. As estatísticas do portal estão desativadas. O aviso de privacidade e a configuração devem ser concluídos antes da ativação. O OSP publica dados agregados, nunca perfis individuais, endereços IP ou localizações exatas.\nFontes: Estatísticas do Zenodo, Cloudflare Web Analytics, Dimensões do Cloudflare. Políticas editoriais."
+  },
+  {
+    "objectID": "pt-preprints.html",
+    "href": "pt-preprints.html",
+    "title": "Preprints",
+    "section": "",
+    "text": "English · Início\nO catálogo oferece acesso bibliográfico a manuscritos disponibilizados pelos autores antes da publicação formal com revisão por pares. A listagem é independente da avaliação editorial do OSP; o estado da revisão é informado apenas quando há evidência pública."
+  },
+  {
+    "objectID": "pt-preprints.html#catálogo",
+    "href": "pt-preprints.html#catálogo",
+    "title": "Preprints",
+    "section": "Catálogo",
+    "text": "Catálogo\n\n\n\n\n\n\nNota\n\n\n\nAinda não há preprints listados."
+  },
+  {
+    "objectID": "pt-preprints.html#inclusão-de-um-preprint",
+    "href": "pt-preprints.html#inclusão-de-um-preprint",
+    "title": "Preprints",
+    "section": "Inclusão de um preprint",
+    "text": "Inclusão de um preprint\nQuando a listagem externa estiver aberta, encaminhe ao OSP a URL pública ou DOI, título, autores, versão, data e licença. Obtenha a concordância dos coautores e confira direitos autorais, ética, confidencialidade e a política de preprints do periódico de destino antes do depósito.\nSão necessários apenas metadados públicos e links autorizados. Utilize registros existentes, identifique cada versão e vincule separadamente eventual publicação posterior em periódico. A curadoria e a avaliação seguem as políticas editoriais."
+  },
+  {
+    "objectID": "pt-recursos.html",
+    "href": "pt-recursos.html",
+    "title": "Recursos científicos",
+    "section": "",
+    "text": "English · Início"
+  },
+  {
+    "objectID": "pt-recursos.html#modelos-de-manuscrito",
+    "href": "pt-recursos.html#modelos-de-manuscrito",
+    "title": "Recursos científicos",
+    "section": "Modelos de manuscrito",
+    "text": "Modelos de manuscrito\nModelos e exemplos em Word e LaTeX."
+  },
+  {
+    "objectID": "pt-recursos.html#software-e-conjuntos-de-dados",
+    "href": "pt-recursos.html#software-e-conjuntos-de-dados",
+    "title": "Recursos científicos",
+    "section": "Software e conjuntos de dados",
+    "text": "Software e conjuntos de dados\nOs recursos públicos serão listados com fonte, versão, licença e documentação, quando disponíveis."
   },
   {
     "objectID": "pt.html",
     "href": "pt.html",
     "title": "Políticas editoriais",
     "section": "",
-    "text": "O OSP é uma iniciativa científica independente, sem taxas. Não é periódico indexado nem certificação de revisão por pares. As submissões editoriais ainda não estão abertas. O portal apresenta informações institucionais e instruções; a abertura será comunicada oficialmente."
+    "text": "English · Início"
   },
   {
-    "objectID": "pt.html#coleções-editoriais",
-    "href": "pt.html#coleções-editoriais",
+    "objectID": "pt.html#avaliação-editorial",
+    "href": "pt.html#avaliação-editorial",
     "title": "Políticas editoriais",
-    "section": "Coleções editoriais",
-    "text": "Coleções editoriais\nO OSP adota nove coleções: OSP-RP, OSP-MN, OSP-MM, OSP-RV, OSP-RC, OSP-BI, OSP-DP, OSP-ER e OSP-BK. Consulte as definições das coleções. OSP-RV sintetiza literatura; OSP-RC é resenha crítica de obra individual. OSP-BI reúne biografias científicas e entrevistas. As permissões do entrevistado para identificação, gravação, transcrição, citações e mídias devem ser específicas e documentadas. A OSP-BI receberá contribuições após a adoção do formulário de autorização; as permissões necessárias devem ser registradas antes da publicação. O formulário não substitui base legal aplicável ao tratamento de dados nem eventual aprovação ética. Entrevistas utilizadas como dados empíricos pertencem à OSP-RP e seguem as exigências éticas aplicáveis."
+    "section": "Avaliação editorial",
+    "text": "Avaliação editorial\n\n\n\n\n\n\n\nModalidade\nProcedimento\n\n\n\n\nA — Curadoria editorial\nEscopo, direitos, metadados e adequação editorial\n\n\nB — Verificação técnica\nVerificações técnicas documentadas\n\n\nC — Revisão independente por pares\nParecer humano independente qualificado, resposta dos autores e decisão editorial documentadas\n\n\n\nA e B não correspondem à revisão por pares. A modalidade C exige dois pareceres independentes para artigos de pesquisa; um pode ser suficiente para notas curtas ou recursos de escopo limitado, com escopo e número informados. Pareceres de conselheiros são identificados como internos; revisores não decidem o mesmo caso. A avaliação descreve o procedimento realizado, não um nível de qualidade. Consulte a governança."
   },
   {
-    "objectID": "pt.html#governança-e-integridade",
-    "href": "pt.html#governança-e-integridade",
+    "objectID": "pt.html#integridade-e-publicação",
+    "href": "pt.html#integridade-e-publicação",
     "title": "Políticas editoriais",
-    "section": "Governança e integridade",
-    "text": "Governança e integridade\nO OSP possui três instâncias: Fundador, Conselho Editorial e Revisores. O ingresso no Conselho depende de aceite expresso; a divulgação pública de nomes e afiliações exige autorização separada. Nenhum autor decide ou autoriza a liberação do próprio trabalho. A decisão editorial e a liberação técnica são realizadas por duas pessoas distintas e não impedidas."
+    "section": "Integridade e publicação",
+    "text": "Integridade e publicação\nAs coleções classificam contribuições; as instruções aos autores definem requisitos de submissão. A decisão editorial e a liberação técnica exigem duas pessoas distintas, sem conflito de interesse. A aprovação final dos autores e o registro do DOI precedem a publicação em fluxo contínuo. A data original e o identificador OSP permanecem estáveis. Qualquer alteração do PDF publicado, inclusive tipográfica, exige nova versão identificada; correções de metadados são registradas. Mudanças substantivas exigem reavaliação proporcional. Correções e retiradas são documentadas e vinculadas ao registro afetado.\nOs preprints são listagens bibliográficas fora das modalidades de avaliação OSP; os critérios de listagem aplicam-se igualmente a todos os autores. A curadoria segue o fluxo editorial."
   },
   {
-    "objectID": "pt.html#preprints",
-    "href": "pt.html#preprints",
+    "objectID": "pt.html#entrevistas",
+    "href": "pt.html#entrevistas",
     "title": "Políticas editoriais",
-    "section": "Preprints",
-    "text": "Preprints\nO catálogo de preprints é um serviço separado de divulgação de manuscritos públicos depositados pelos autores, inclusive pelo fundador. A listagem de um link bibliográfico verificado não representa aceitação editorial, verificação técnica ou revisão independente. A inclusão curada ou avaliação editorial pelo OSP permanece sujeita às regras gerais de impedimento. O catálogo não recebe manuscritos confidenciais."
+    "section": "Entrevistas",
+    "text": "Entrevistas\nOSP-BI requer a adoção do formulário de autorização antes da abertura das submissões. Registre permissões específicas para identidade, afiliação, gravação, transcrição, citações, fotografias, áudio e vídeo; transcrição ou tradução por IA exige autorização específica. Entrevistados podem conferir transcrições e citações factuais; os autores mantêm a responsabilidade pela análise e autoria. Mantenha permissões e materiais não públicos em acesso restrito. A autorização editorial é distinta da base legal de tratamento de dados e da aprovação ética aplicável. Entrevistas de pesquisa empírica pertencem a OSP-RP."
   },
   {
-    "objectID": "pt.html#diretrizes-aos-autores",
-    "href": "pt.html#diretrizes-aos-autores",
+    "objectID": "pt.html#inteligência-artificial",
+    "href": "pt.html#inteligência-artificial",
     "title": "Políticas editoriais",
-    "section": "Diretrizes aos autores",
-    "text": "Diretrizes aos autores\nPara submissões editoriais, forneça autoria e ORCID verificados quando disponíveis, direitos, licença, dados e código quando aplicáveis, declarações éticas, financiamento e conflitos. Todos os autores de submissões editoriais devem autorizar expressamente a assistência editorial por IA e aprovar a versão final. Após abertura, enviar o manuscrito por e-mail no template LaTeX ou Word; consulte instruções para autores. Antes da abertura, apenas consultas."
+    "section": "Inteligência artificial",
+    "text": "Inteligência artificial\nTodos os autores devem autorizar expressa e informadamente a assistência editorial por IA a cada versão submetida, antes do processamento. A IA pode auxiliar na redação, tradução, formatação e conferências científicas documentadas; pessoas verificam os resultados materiais, avaliam as contribuições e tomam decisões. Os autores aprovam mudanças substantivas e a versão final. Declare o uso substantivo de IA pelos autores e pela equipe editorial, incluindo ferramenta, finalidade, alcance e verificação humana.\nAntes de processar material confidencial, verifique as condições de retenção, treinamento, acesso, transferência e confidencialidade da ferramenta. Serviços que reutilizem material confidencial para treinamento ou cuja confidencialidade não possa ser verificada são inadequados. Minimize dados, restrinja o acesso e evite dados sensíveis por padrão. A autorização não substitui a base legal aplicável."
   },
   {
-    "objectID": "pt.html#avaliação-e-publicação",
-    "href": "pt.html#avaliação-e-publicação",
+    "objectID": "pt.html#privacidade-e-licenciamento",
+    "href": "pt.html#privacidade-e-licenciamento",
     "title": "Políticas editoriais",
-    "section": "Avaliação e publicação",
-    "text": "Avaliação e publicação\nA: curadoria editorial; B: verificação técnica; C: revisão independente por humanos. Artigos de pesquisa com C exigem dois pareceres independentes; notas curtas podem ter um, com escopo e número declarados. Uma coleção principal e metadados verificáveis são obrigatórios. Um conselheiro não impedido registra a decisão editorial; uma segunda pessoa não impedida realiza a liberação técnica. DOI não certifica revisão. Qualquer alteração do PDF publicado gera nova versão; correções de metadados são registradas."
+    "section": "Privacidade e licenciamento",
+    "text": "Privacidade e licenciamento\nAntes de receber submissões ou ativar as estatísticas do portal, o OSP identificará o responsável pelo tratamento e publicará o aviso de privacidade. Arquivos confidenciais e autorizações assinadas permanecem restritos. Entre em contato para solicitações de privacidade. Consulte as estatísticas sobre medição agregada.\nO OSP não cobra taxas de submissão ou publicação nem exige transferência de direitos autorais. Cada publicação indica sua licença; CC BY 4.0 é preferencial para textos quando os direitos permitirem, com licenças adequadas para dados e software. Respeite direitos de terceiros e eventuais restrições."
   },
   {
-    "objectID": "pt.html#fluxo-contínuo",
-    "href": "pt.html#fluxo-contínuo",
+    "objectID": "pt.html#reclamações-e-recursos",
+    "href": "pt.html#reclamações-e-recursos",
     "title": "Políticas editoriais",
-    "section": "Fluxo contínuo",
-    "text": "Fluxo contínuo\nCada contribuição editorial aprovada é publicada individualmente após autorização autoral, decisão editorial, liberação técnica e registro do DOI. O catálogo anual usa o ano da primeira publicação; novas versões são identificadas e vinculadas à contribuição original. Não há espera pelo fechamento de fascículos."
-  },
-  {
-    "objectID": "pt.html#inteligência-artificial-e-privacidade",
-    "href": "pt.html#inteligência-artificial-e-privacidade",
-    "title": "Políticas editoriais",
-    "section": "Inteligência artificial e privacidade",
-    "text": "Inteligência artificial e privacidade\nUso auxiliar para formatação, revisão, tradução e conferência científica, sem decisão autônoma. Declaração do uso efetivo, validação humana e autorização dos autores para mudanças substantivas. Material confidencial somente em ferramenta validada, sem treinamento; dados sensíveis bloqueados por padrão. Antes de receber trabalhos, o OSP disponibilizará aviso de privacidade e identificará o responsável pelo tratamento. Manuscritos inéditos e pareceres não serão enviados a ferramentas de IA sem verificação das condições de confidencialidade e das autorizações necessárias."
-  },
-  {
-    "objectID": "pt.html#licenciamento-e-contato",
-    "href": "pt.html#licenciamento-e-contato",
-    "title": "Políticas editoriais",
-    "section": "Licenciamento e contato",
-    "text": "Licenciamento e contato\nCC BY 4.0 preferencial para textos, licença adequada para dados e software, respeitando direitos de terceiros. Reclamações e recursos por open.science.papers@gmail.com, avaliados por pessoa não envolvida na decisão."
-  },
-  {
-    "objectID": "pt.html#estatísticas-de-acesso",
-    "href": "pt.html#estatísticas-de-acesso",
-    "title": "Políticas editoriais",
-    "section": "Estatísticas de acesso",
-    "text": "Estatísticas de acesso\nO OSP poderá utilizar Cloudflare Web Analytics para métricas agregadas de visualizações por página, visitas e alcance aproximado por país, após a confirmação das condições de privacidade. O código de medição permanece desativado até a confirmação do aviso de privacidade e da configuração. Não serão publicados perfis individuais, IP ou localização exata. As métricas de registros do Zenodo são independentes dos acessos ao portal. Consulte Statistics & Reach."
+    "section": "Reclamações e recursos",
+    "text": "Reclamações e recursos\nEntre em contato por open.science.papers@gmail.com. Uma pessoa que não tenha participado da decisão original avaliará o caso."
   },
   {
     "objectID": "resources.html",
     "href": "resources.html",
     "title": "Research resources",
     "section": "",
-    "text": "Links to approved public repositories will be added with version and license information."
+    "text": "Português"
   },
   {
-    "objectID": "resources.html#research-software",
-    "href": "resources.html#research-software",
+    "objectID": "resources.html#manuscript-templates",
+    "href": "resources.html#manuscript-templates",
     "title": "Research resources",
-    "section": "",
-    "text": "Links to approved public repositories will be added with version and license information."
+    "section": "Manuscript templates",
+    "text": "Manuscript templates\nWord and LaTeX templates and examples."
   },
   {
-    "objectID": "resources.html#datasets",
-    "href": "resources.html#datasets",
+    "objectID": "resources.html#software-and-datasets",
+    "href": "resources.html#software-and-datasets",
     "title": "Research resources",
-    "section": "Datasets",
-    "text": "Datasets\nOnly datasets cleared for public distribution will be listed. Documentation should identify provenance, licensing and restrictions."
-  },
-  {
-    "objectID": "resources.html#templates-and-teaching",
-    "href": "resources.html#templates-and-teaching",
-    "title": "Research resources",
-    "section": "Templates and teaching",
-    "text": "Templates and teaching\nCandidate LaTeX and Word submission templates v0.9-rc2 are available for review on Instructions for Authors. Final production LaTeX v0.8-rc2 is a separate candidate. Public distribution requires approval."
+    "section": "Software and datasets",
+    "text": "Software and datasets\nPublic resources will be listed with source, version, license and documentation when available."
   }
 ]

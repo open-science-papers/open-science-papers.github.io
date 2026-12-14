@@ -1,10 +1,8 @@
 ---
 title: "Page not found / Página não encontrada"
-description: "Find your way back to Open Science Papers."
+description: "Open Science Papers"
 search: false
 toc: false
 ---
 
-The requested page could not be found. / A página solicitada não foi encontrada.
-
-[Home / Início](index.qmd){.btn .btn-primary} · [Publications / Publicações](publications.qmd) · [Preprints](preprints.qmd)
+[Home](index.qmd){.btn .btn-primary} · [Início](pt-inicio.qmd){.btn .btn-outline-primary}

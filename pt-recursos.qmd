@@ -1,0 +1,16 @@
+---
+title: "Recursos científicos"
+description: "Dados científicos, software e modelos de manuscrito."
+lang: pt-BR
+toc: false
+---
+
+[English](resources.qmd){.osp-language} · [Início](pt-inicio.qmd)
+
+## Modelos de manuscrito
+
+[Modelos e exemplos em Word e LaTeX](pt-autores.qmd).
+
+## Software e conjuntos de dados
+
+Os recursos públicos serão listados com fonte, versão, licença e documentação, quando disponíveis.

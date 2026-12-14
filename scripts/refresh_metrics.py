@@ -43,7 +43,7 @@ def date(x):
 def esc(x): return html.escape(str(x),quote=True)
 def cell(x):
     return esc(x).replace('|','&#124;').replace('\n',' ').replace('\r',' ').replace('`','&#96;').replace('[','&#91;').replace(']','&#93;').replace('*','&#42;').replace('_','&#95;').replace('\\','&#92;').replace('{','&#123;').replace('}','&#125;').replace('$','&#36;')
-def fmt(x): return 'Unavailable' if x is None else f'{x:,}'
+def fmt(x): return '—' if x is None else f'{x:,}'
 def doi_url(x): return 'https://doi.org/'+urllib.parse.quote(x,safe='/.:;-_()')
 def table(headers,rows):
     return '\n'.join(['| '+' | '.join(headers)+' |','| '+' | '.join(['---']*len(headers))+' |']+['| '+' | '.join(row)+' |' for row in rows])+'\n'
@@ -88,7 +88,7 @@ def validate_snapshot(s,rows):
     start,end=s['period_start'],s['period_end']; totals=[count(s[k]) for k in ('page_views','visits')]
     if (start is None)!=(end is None) or (start is not None and date(start)>date(end)): raise ValueError('Invalid period')
     if start is None and (any(v is not None for v in totals) or any(s[k] for k in ('pages','countries','article_countries'))): raise ValueError('Metrics require a period')
-    pages={'/','/index.html','/preprints.html','/publications.html','/collections.html','/authors.html','/resources.html','/statistics.html','/policies.html','/board.html','/about.html','/pt.html','/404.html'}|{record_path(r) for r in rows}
+    pages={'/','/index.html','/preprints.html','/publications.html','/collections.html','/authors.html','/resources.html','/statistics.html','/policies.html','/board.html','/about.html','/pt.html','/404.html'}|{record_path(r) for r in rows}|{'/pt-'+n+'.html' for n in ('inicio','preprints','publicacoes','colecoes','autores','estatisticas','sobre','recursos','conselho')}
     paths=set()
     for p in seq(s['pages']):
         keys(p,('path','page_views')); path=p['path']
@@ -131,7 +131,7 @@ def fetch(r):
 
 def bars(rows,label,value,description):
     available=[r for r in rows if r[value] is not None]
-    if not available: return 'No measured data available for this chart.\n'
+    if not available: return 'Statistics are not yet available.\n'
     maximum=max(r[value] for r in available) or 1
     out=[f'<div role="group" aria-label="{esc(description)}">']
     for r in available:
@@ -139,10 +139,10 @@ def bars(rows,label,value,description):
     return '\n'.join(out+['</div>'])+'\n'
 
 def country_table(rows):
-    if not rows:return 'No country breakdown available for publication.\n'
+    if not rows:return 'Geographic statistics are not yet available.\n'
     rows=sorted(rows,key=lambda r:-r['page_views']);return bars(rows,'country','page_views','Country-level page views, cells of at least ten')+'\n'+table(['Country (ISO code)','Page views'],[[r['country'],fmt(r['page_views'])] for r in rows])
 
-def write(name,content): (ROOT/name).write_text(content,encoding='utf-8')
+def write(name,content): (ROOT/name).write_text(content,encoding='utf-8',newline='\n')
 def record_page(r,views,downloads,page_views,period,countries,status,fetched_at):
     rid=r['record_id']; pub=r['kind']=='publication'; title=r['title']; authors='; '.join(a['name'] for a in r['authors']); url=doi_url(r['doi']);
     # JSON-quoted YAML strings; text fields rendered escaped, not executed as markup.
@@ -153,7 +153,7 @@ def record_page(r,views,downloads,page_views,period,countries,status,fetched_at)
     if pub:tags += [('citation_journal_title','Open Science Papers'),('citation_publication_date',r['publication_date'].replace('-','/'))];tags=list(dict.fromkeys(tags))
     header='\n'.join(f'<meta name="{esc(k)}" content="{esc(v)}">' for k,v in tags)
     front=front.replace('toc: false\n---','toc: false\ninclude-in-header:\n  - text: |\n'+''.join('      '+line+'\n' for line in header.splitlines())+'---',1)
-    out=front+('**'+cell(r['osp_code'])+' · '+cell(r['collection'])+'**\n\n' if pub else '**Bibliographic preprint — no OSP assessment.**\n\n')
+    out=front+('**'+cell(r['osp_code'])+' · '+cell(r['collection'])+'**\n\n' if pub else '**Preprint · Bibliographic listing**\n\n')
     for a in r['authors']:
         out+=cell(a['name'])+(' — '+cell(a['affiliation']) if 'affiliation' in a else '')+(f" · [ORCID](https://orcid.org/{a['orcid']})" if 'orcid' in a else '')+'  \n'
     out+='\n[Open record and files in Zenodo](https://zenodo.org/records/'+str(rid)+'){.btn .btn-primary} · [DOI]('+url+')\n\n## Abstract\n\n'+cell(r['abstract'])+'\n\n**Keywords:** '+('; '.join(cell(k) for k in r['keywords']) or 'Not provided')+'\n\n## Bibliographic information\n\n'
@@ -163,26 +163,57 @@ def record_page(r,views,downloads,page_views,period,countries,status,fetched_at)
     if pub and r.get('short_note'): meta.append(['Assessment scope','Documented short note'])
     out+=table(['Field','Value'],meta)+'\n**Suggested citation:** '+cell(authors)+f' ({r["publication_date"][:4]}). '+cell(title)+'. '+('Open Science Papers. '+r['osp_code']+'. ' if pub else 'Preprint. ')+'Version '+cell(r['version'])+f'. [https://doi.org/{cell(r["doi"])}]({url}).\n\n'
     if r.get('related_versions'):out+='## Earlier versions\n\n'+table(['Version','Date','DOI'],[[cell(v['version']),v['publication_date'],f'[{cell(v["doi"])}]({doi_url(v["doi"])})'] for v in r['related_versions']])+'\n'
-    out+='## Supplementary materials\n\n'+cell(r.get('supplementary_note','See the verified public record for available files and supplements.'))+'\n\n## Usage\n\n'+table(['Indicator','Count'],[['Zenodo unique views — this version',fmt(views)],['Zenodo unique downloads — this version',fmt(downloads)],['OSP page views — selected period',fmt(page_views)]])+'\nZenodo retrieval (UTC): '+fetched_at+'. '+status+'.\n\nOSP page period: '+period+'.\n\n### Countries — OSP page only\n\n'+country_table(countries)+'\nThese are different event counts, not distinct readers. [Methods and limitations](statistics.qmd).\n'
+    out+='## Supplementary materials\n\n'+cell(r.get('supplementary_note','See the original record for files and supplements.'))+'\n\n## Usage\n\n'+table(['Indicator','Count'],[['Zenodo unique views — this version',fmt(views)],['Zenodo unique downloads — this version',fmt(downloads)],['OSP page views — selected period',fmt(page_views)]])+'\nZenodo retrieval (UTC): '+fetched_at+'. '+status+'.\n\nOSP page period: '+period+'.\n\n### Countries — OSP page only\n\n'+country_table(countries)+'\n[Counting methods](statistics.qmd).\n'
     return out
+
+
+def portuguese_metrics(s,history,rows,by_kind,period):
+    period_pt=period if s['period_start'] else 'Indisponível'
+    def pt_fmt(v): return '—' if v is None else f'{v:,}'.replace(',','.')
+    modes={'A':'Curadoria editorial','B':'Verificação técnica','C':'Revisão independente por pares'}
+    def geo(rs):
+        if not rs:return 'Estatísticas geográficas ainda indisponíveis.\n'
+        rs=sorted(rs,key=lambda r:-r['page_views'])
+        return bars(rs,'country','page_views','Visualizações por país, células com pelo menos dez')+'\n'+table(['País (código ISO)','Visualizações'],[[r['country'],pt_fmt(r['page_views'])] for r in rs])
+    for kind,items in by_kind.items():
+        if not items: out='::: {.callout-note}\n'+('Ainda não há publicações.' if kind=='publication' else 'Ainda não há preprints listados.')+'\n:::\n'
+        else:
+            out='';year=None
+            for r,name,v,d,p in items:
+                yr=r.get('first_publication_date',r['publication_date'])[:4]
+                if yr!=year:out+=f'\n### {yr}\n\n';year=yr
+                ident=cell(r['osp_code'])+' · '+modes[r['assessment']] if kind=='publication' else 'Preprint · Listagem bibliográfica'
+                out+='::: {.osp-record}\n#### ['+cell(r['title'])+']('+name+')\n\n'+cell('; '.join(a['name'] for a in r['authors']))+'\n\n'+ident+' · '+r['publication_date']+' · Versão '+cell(r['version'])+f' · [DOI]({doi_url(r["doi"])})\n\nVisualizações únicas no Zenodo: **{pt_fmt(v)}** · Downloads únicos: **{pt_fmt(d)}** · Visualizações no OSP ({period_pt}): **{pt_fmt(p)}**\n:::\n'
+        write(f'_metrics_{kind}_pt.qmd',out)
+    out=f'**Período de referência:** {period_pt}.\n\n'+table(['Indicador do portal','Contagem'],[['Visualizações',pt_fmt(s['page_views'])],['Visitas',pt_fmt(s['visits'])],['Países exibidos (≥10 visualizações)',str(len(s['countries'])) if s['countries'] else '—']])+'\n### Visualizações por página\n\n'
+    out+=table(['Página','Visualizações'],[[cell(p['path']),pt_fmt(p['page_views'])] for p in sorted(s['pages'],key=lambda p:-(p['page_views'] or 0))]) if s['pages'] else 'Estatísticas por página ainda indisponíveis.\n'
+    out+='\n### Alcance geográfico\n\n'+geo(s['countries'])+'\n### Evolução mensal\n\n'
+    if history:
+        out+='**Visualizações**\n\n'+bars(history,'month','page_views','Visualizações mensais')+'\n**Visitas**\n\n'+bars(history,'month','visits','Visitas mensais')+'\n'+table(['Mês (UTC)','Visualizações','Visitas'],[[h['month'],pt_fmt(h['page_views']),pt_fmt(h['visits'])] for h in history])
+    else:out+='Estatísticas mensais ainda indisponíveis.\n'
+    out+='\n### Métricas dos registros Zenodo\n\nRegistros públicos: '+str(len(rows))+'.\n\n'
+    for kind,items in by_kind.items():
+        out+='#### '+('Preprints' if kind=='preprint' else 'Publicações')+'\n\n'
+        out+=table(['Registro','Visualizações únicas','Downloads únicos','Visualizações no OSP'],[[f'[{cell(r["title"])}]({name})',pt_fmt(v),pt_fmt(d),pt_fmt(p)] for r,name,v,d,p in sorted(items,key=lambda a:-(a[2] if a[2] is not None else -1))]) if items else 'Ainda não há registros.\n'
+    write('_metrics_overview_pt.qmd',out)
 
 def main():
     rows=validate_registry(load('records.json'));s=validate_snapshot(load('portal-summary.json'),rows);history=validate_history(load('monthly-history.json'))
-    page_counts={p['path']:p['page_views'] for p in s['pages']};period=f"{s['period_start']} – {s['period_end']}" if s['period_start'] else 'Not yet available';by_kind={'preprint':[],'publication':[]};failed=0; generated={}
+    page_counts={p['path']:p['page_views'] for p in s['pages']};period=f"{s['period_start']} – {s['period_end']}" if s['period_start'] else 'Not available';by_kind={'preprint':[],'publication':[]};failed=0; generated={}
     for r in sorted(rows,key=lambda r:(r.get('first_publication_date',r['publication_date']),r['publication_date']),reverse=True):
         rid=r['record_id'];path=record_path(r);name=record_name(r);views=downloads=None;status='Retrieved from Zenodo';fetched_at=STAMP
         try:views,downloads=fetch(r)
         except Exception as e:failed+=1;status='Unavailable; source could not be verified';fetched_at='Unavailable';print(f'Record {rid}: {type(e).__name__}',file=sys.stderr)
         generated[name]=record_page(r,views,downloads,page_counts.get(path),period,s['article_countries'].get(path,[]),status,fetched_at)
         by_kind[r['kind']].append((r,name,views,downloads,page_counts.get(path)))
+    for f in list(ROOT.glob('record-*.qmd'))+list(ROOT.glob('osp-*.qmd')):
+        if f.name not in generated and (MARK in f.read_text(encoding='utf-8') or '<!-- Generated by refresh_metrics.py -->' in f.read_text(encoding='utf-8')):raise ValueError('Existing record page requires explicit preservation or withdrawal review: '+f.name)
     for name,body in generated.items():
         f=ROOT/name
         if f.exists() and MARK not in f.read_text(encoding='utf-8') and '<!-- Generated by refresh_metrics.py -->' not in f.read_text(encoding='utf-8'):raise ValueError('Will not overwrite a manual record page')
         write(name,body)
-    for f in list(ROOT.glob('record-*.qmd'))+list(ROOT.glob('osp-*.qmd')):
-        if f.name not in generated and (MARK in f.read_text(encoding='utf-8') or '<!-- Generated by refresh_metrics.py -->' in f.read_text(encoding='utf-8')):f.unlink()
     for kind,items in by_kind.items():
-        if not items:out='::: {.callout-note}\n'+('No editorial publications have been released yet. Approved contributions will appear here individually in continuous publication, organized by year.' if kind=='publication' else 'No public preprints are currently listed. Authorized public records will appear here as bibliographic links, without OSP assessment.')+'\n:::\n'
+        if not items:out='::: {.callout-note}\n'+('No publications yet.' if kind=='publication' else 'No preprints listed yet.')+'\n:::\n'
         else:
             out='';year=None
             for r,name,v,d,p in items:
@@ -190,15 +221,15 @@ def main():
                 if yr!=year:out+=f'\n### {yr}\n\n';year=yr
                 out+='::: {.osp-record}\n#### ['+cell(r['title'])+']('+name+')\n\n'+cell('; '.join(a['name'] for a in r['authors']))+'\n\n'+(cell(r['osp_code'])+' · '+ASSESSMENTS[r['assessment']]+' · ' if kind=='publication' else 'Bibliographic preprint · ')+r['publication_date']+' · Version '+cell(r['version'])+f' · [DOI]({doi_url(r["doi"])})\n\nZenodo unique views: **{fmt(v)}** · Unique downloads: **{fmt(d)}** · OSP page views ({period}): **{fmt(p)}**\n:::\n'
         write(f'_metrics_{kind}.qmd',out)
-    out=f'**Cloudflare reporting period:** {period}.\n\n'+table(['Portal indicator','Count'],[['Page views',fmt(s['page_views'])],['Visits',fmt(s['visits'])],['Countries shown (threshold ≥10)',str(len(s['countries'])) if s['countries'] else 'Unavailable']])+'\n### Page views by path\n\n'
-    out+=table(['Page path','Page views'],[[cell(p['path']),fmt(p['page_views'])] for p in sorted(s['pages'],key=lambda p:-(p['page_views'] or 0))]) if s['pages'] else 'No measured page-level data have been imported.\n'
-    out+='\n### Geographic reach\n\n'+country_table(s['countries'])+'\n### Monthly history — complete calendar months\n\n'
+    out=f'**Reporting period:** {period}.\n\n'+table(['Portal indicator','Count'],[['Page views',fmt(s['page_views'])],['Visits',fmt(s['visits'])],['Countries displayed (≥10 views)',str(len(s['countries'])) if s['countries'] else '—']])+'\n### Page views by page\n\n'
+    out+=table(['Page path','Page views'],[[cell(p['path']),fmt(p['page_views'])] for p in sorted(s['pages'],key=lambda p:-(p['page_views'] or 0))]) if s['pages'] else 'Page statistics are not yet available.\n'
+    out+='\n### Geographic reach\n\n'+country_table(s['countries'])+'\n### Monthly trends\n\n'
     if history:
         out+='**Page views**\n\n'+bars(history,'month','page_views','Monthly page views')+'\n**Visits**\n\n'+bars(history,'month','visits','Monthly visits')+'\n'+table(['Month (UTC)','Page views','Visits'],[[h['month'],fmt(h['page_views']),fmt(h['visits'])] for h in history])
-    else:out+='No completed calendar months have been imported. Missing observations are not zero.\n'
-    out+='\n### Zenodo record metrics\n\nRegistered public records: '+str(len(rows))+'. Version-specific unique-event counts, not distinct readers.\n\n'
+    else:out+='Monthly statistics are not yet available.\n'
+    out+='\n### Zenodo record metrics\n\nPublic records: '+str(len(rows))+'.\n\n'
     for kind,items in by_kind.items():
         out+='#### '+kind.capitalize()+'s\n\n'
-        out+=table(['Record','Unique views','Unique downloads','OSP page views'],[[f'[{cell(r["title"])}]({name})',fmt(v),fmt(d),fmt(p)] for r,name,v,d,p in sorted(items,key=lambda a:-(a[2] if a[2] is not None else -1))]) if items else 'No records registered.\n'
-    write('_metrics_overview.qmd',out);print(f'Records: {len(rows)}; API failures: {failed}; completed months: {len(history)}; portal period: {period}');return int(failed>0)
+        out+=table(['Record','Unique views','Unique downloads','OSP page views'],[[f'[{cell(r["title"])}]({name})',fmt(v),fmt(d),fmt(p)] for r,name,v,d,p in sorted(items,key=lambda a:-(a[2] if a[2] is not None else -1))]) if items else 'No records yet.\n'
+    write('_metrics_overview.qmd',out);portuguese_metrics(s,history,rows,by_kind,period);print(f'Records: {len(rows)}; API failures: {failed}; completed months: {len(history)}; portal period: {period}');return int(failed>0)
 if __name__=='__main__':sys.exit(main())

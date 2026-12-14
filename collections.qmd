@@ -1,11 +1,13 @@
 ---
-title: "Editorial Collections / Coleções editoriais"
+title: "Editorial collections"
+description: "Nine types of scholarly contribution."
 lang: en
 toc: true
-description: The nine OSP editorial collections and their scientific scope.
 ---
 
-OSP organizes editorial publications into nine collections. A collection identifies the principal nature of a contribution, not its subject area or quality level. Each editorial publication receives one primary collection; additional topics and methods are recorded as keywords.
+[Português](pt-colecoes.qmd){.osp-language}
+
+Each publication has one primary collection based on its main contribution. Subjects and methods are recorded as keywords; assessment is reported separately.
 
 ::: {.osp-grid}
 ::: {.osp-panel}
@@ -13,49 +15,49 @@ OSP organizes editorial publications into nine collections. A collection identif
 
 `OSP-RP`
 
-Original theoretical, empirical, experimental and applied research.
+Original theoretical, empirical, experimental or applied research.
 :::
 ::: {.osp-panel}
 ### Mathematical Notes
 
 `OSP-MN`
 
-Mathematical notes, proofs, properties and concise results.
+Notes, proofs, properties, counterexamples and concise results.
 :::
 ::: {.osp-panel}
 ### Methods & Models
 
 `OSP-MM`
 
-Methods, models, estimators, algorithms and optimization.
+Methods, models, estimators, inferential procedures, algorithms and optimization.
 :::
 ::: {.osp-panel}
 ### Review Articles
 
 `OSP-RV`
 
-Critical synthesis of bodies of scientific literature.
+Critical syntheses of the scientific literature.
 :::
 ::: {.osp-panel}
 ### Critical Reviews
 
 `OSP-RC`
 
-Critical reviews of individual books, monographs or articles.
+Critical assessments of individual works or defined sets of works.
 :::
 ::: {.osp-panel}
 ### Biographies & Interviews
 
 `OSP-BI`
 
-Scientific biographies, intellectual trajectories, oral history and scholarly interviews.
+Biographies, intellectual histories, oral history and scholarly interviews.
 :::
 ::: {.osp-panel}
 ### Data Papers
 
 `OSP-DP`
 
-Description and documentation of research datasets.
+Description, curation and documentation of research datasets.
 :::
 ::: {.osp-panel}
 ### Educational Resources
@@ -73,27 +75,6 @@ Scholarly books, monographs, treatises and reference works.
 :::
 :::
 
-## Important distinctions
+## Classification
 
-- **Review Articles (OSP-RV)** synthesize a body of literature; **Critical Reviews (OSP-RC)** assess an individual work or a defined set of works.
-- **Biographies & Interviews (OSP-BI)** covers biographical, historical and intellectual interviews. Interviews used as empirical research instruments belong in OSP-RP and must meet applicable ethics requirements.
-- Philosophy of science is a subject area, not a separate collection. Computational research is an approach, not a separate collection. Technical reports are classified by their substantive contribution. Working papers belong in the separate [Preprints](preprints.qmd) catalogue.
-- For OSP-BI, permissions for names, affiliations, recordings, transcripts, quotations, photographs, audio and video are distinct and must be documented. Interviewees do not automatically become co-authors. Interviews require the applicable authorization form and documented permissions before release. The form does not replace any applicable legal basis for data processing or research ethics approval.
-
-## Português
-
-O OSP organiza as publicações editoriais em nove coleções. A coleção identifica a natureza predominante da contribuição, não sua área temática nem seu nível de qualidade. Cada publicação recebe uma coleção principal; assuntos e métodos adicionais são registrados como palavras-chave.
-
-| Código | Coleção | Escopo |
-|---|---|---|
-| OSP-RP | Research Papers — Artigos de pesquisa | Pesquisa original teórica, empírica, experimental ou aplicada. |
-| OSP-MN | Mathematical Notes — Notas matemáticas | Notas, demonstrações, propriedades e resultados concisos. |
-| OSP-MM | Methods & Models — Métodos e modelos | Métodos, modelos, estimadores, algoritmos e otimização. |
-| OSP-RV | Review Articles — Artigos de revisão | Síntese crítica de conjuntos de literatura científica. |
-| OSP-RC | Critical Reviews — Resenhas críticas | Resenhas críticas de livros, monografias ou artigos individuais. |
-| OSP-BI | Biographies & Interviews — Biografias e entrevistas | Biografias científicas, trajetórias intelectuais, história oral e entrevistas. |
-| OSP-DP | Data Papers — Artigos de dados | Descrição e documentação de conjuntos de dados científicos. |
-| OSP-ER | Educational Resources — Recursos educacionais | Materiais científicos de ensino e aprendizagem. |
-| OSP-BK | Books & Monographs — Livros e monografias | Livros científicos, monografias, tratados e obras de referência. |
-
-Filosofia da ciência é área temática; pesquisa computacional é abordagem; relatórios técnicos são classificados pela contribuição; working papers pertencem ao catálogo separado de preprints. Entrevistas usadas como dados empíricos de pesquisa são classificadas como OSP-RP e seguem os requisitos éticos aplicáveis. Em OSP-BI, cada uso de nome, afiliação, gravação, transcrição, citação, fotografia, áudio ou vídeo exige autorização específica. O entrevistado não se torna coautor automaticamente. Entrevistas exigem formulário de autorização aplicável e registro das permissões necessárias antes da publicação. O formulário não substitui base legal aplicável ao tratamento de dados nem eventual aprovação ética.
+Review Articles synthesize literature; Critical Reviews assess a specific work or defined set. Biographical interviews belong in OSP-BI; interviews used as empirical research data belong in OSP-RP. Philosophy of science is a subject area; computational research is an approach; technical reports are classified by contribution. Working papers may be listed as [preprints](preprints.qmd). See [policies](policies.qmd) for interview permissions and ethics.

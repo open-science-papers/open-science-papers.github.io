@@ -1,0 +1,20 @@
+---
+title: "Preprints"
+description: "Catálogo bibliográfico de preprints públicos."
+lang: pt-BR
+toc: false
+---
+
+[English](preprints.qmd){.osp-language} · [Início](pt-inicio.qmd)
+
+O catálogo oferece acesso bibliográfico a manuscritos disponibilizados pelos autores antes da publicação formal com revisão por pares. A listagem é independente da avaliação editorial do OSP; o estado da revisão é informado apenas quando há evidência pública.
+
+## Catálogo
+
+{{< include _metrics_preprint_pt.qmd >}}
+
+## Inclusão de um preprint
+
+Quando a listagem externa estiver aberta, encaminhe ao [OSP](mailto:open.science.papers@gmail.com) a URL pública ou DOI, título, autores, versão, data e licença. Obtenha a concordância dos coautores e confira direitos autorais, ética, confidencialidade e a política de preprints do periódico de destino antes do depósito.
+
+São necessários apenas metadados públicos e links autorizados. Utilize registros existentes, identifique cada versão e vincule separadamente eventual publicação posterior em periódico. A curadoria e a avaliação seguem as [políticas editoriais](pt.qmd).

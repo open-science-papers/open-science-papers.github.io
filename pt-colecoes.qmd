@@ -1,0 +1,80 @@
+---
+title: "Coleções editoriais"
+description: "Nove tipos de contribuição científica."
+lang: pt-BR
+toc: true
+---
+
+[English](collections.qmd){.osp-language} · [Início](pt-inicio.qmd)
+
+Cada publicação tem uma coleção principal, definida pela natureza da contribuição. Áreas e métodos são registrados como palavras-chave; a avaliação é informada separadamente.
+
+::: {.osp-grid}
+::: {.osp-panel}
+### Artigos de pesquisa
+
+`OSP-RP`
+
+Pesquisa original teórica, empírica, experimental ou aplicada.
+:::
+::: {.osp-panel}
+### Notas matemáticas
+
+`OSP-MN`
+
+Notas, demonstrações, propriedades, contraexemplos e resultados concisos.
+:::
+::: {.osp-panel}
+### Métodos e modelos
+
+`OSP-MM`
+
+Métodos, modelos, estimadores, procedimentos inferenciais, algoritmos e otimização.
+:::
+::: {.osp-panel}
+### Artigos de revisão
+
+`OSP-RV`
+
+Sínteses críticas da literatura científica.
+:::
+::: {.osp-panel}
+### Resenhas críticas
+
+`OSP-RC`
+
+Avaliações críticas de obras individuais ou conjuntos delimitados.
+:::
+::: {.osp-panel}
+### Biografias e entrevistas
+
+`OSP-BI`
+
+Biografias, trajetórias intelectuais, história oral e entrevistas acadêmicas.
+:::
+::: {.osp-panel}
+### Artigos de dados
+
+`OSP-DP`
+
+Descrição, curadoria e documentação de conjuntos de dados científicos.
+:::
+::: {.osp-panel}
+### Recursos educacionais
+
+`OSP-ER`
+
+Recursos científicos de ensino e aprendizagem.
+:::
+::: {.osp-panel}
+### Livros e monografias
+
+`OSP-BK`
+
+Livros científicos, monografias, tratados e obras de referência.
+:::
+:::
+
+## Classificação
+
+Artigos de revisão sintetizam literatura; resenhas críticas avaliam uma obra ou conjunto delimitado. Entrevistas biográficas pertencem a OSP-BI; entrevistas utilizadas como dados de pesquisa empírica pertencem a OSP-RP. Filosofia da ciência é área temática; pesquisa computacional é abordagem; relatórios técnicos são classificados pela contribuição. Working papers podem integrar o catálogo de [preprints](pt-preprints.qmd). Consulte as [políticas](pt.qmd) sobre permissões e ética em entrevistas.

@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Aggregate OSP page views, visits, country reach and version-level Zenodo usage.">
+<meta name="description" content="Descriptive usage metrics for the portal and repository records.">
 
 <title>Statistics &amp; Reach – Open Science Papers</title>
 <style>
@@ -76,7 +76,7 @@ ul.task-list li input[type="checkbox"] {
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="Statistics &amp; Reach – Open Science Papers">
-<meta property="og:description" content="Aggregate OSP page views, visits, country reach and version-level Zenodo usage.">
+<meta property="og:description" content="Descriptive usage metrics for the portal and repository records.">
 <meta property="og:image" content="https://open-science-papers.github.io/assets/osp-logo.png">
 <meta property="og:site_name" content="Open Science Papers">
 <meta property="og:image:alt" content="Open Science Papers — Free, Independent, For All">
@@ -124,7 +124,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="./statistics.html" aria-current="page"> 
-<span class="menu-text">Statistics &amp; Reach</span></a>
+<span class="menu-text">Statistics</span></a>
   </li>  
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
@@ -155,10 +155,53 @@ ul.task-list li input[type="checkbox"] {
   </li>
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./pt.html"> 
-<span class="menu-text">Português</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-português" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Português</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-português">    
+        <li>
+    <a class="dropdown-item" href="./pt-inicio.html">
+ <span class="dropdown-text">Início</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./pt-preprints.html">
+ <span class="dropdown-text">Preprints</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pt-publicacoes.html">
+ <span class="dropdown-text">Publicações</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pt-colecoes.html">
+ <span class="dropdown-text">Coleções</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pt-autores.html">
+ <span class="dropdown-text">Para autores</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pt-estatisticas.html">
+ <span class="dropdown-text">Estatísticas</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pt-sobre.html">
+ <span class="dropdown-text">Sobre</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pt-recursos.html">
+ <span class="dropdown-text">Recursos</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pt.html">
+ <span class="dropdown-text">Políticas editoriais</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pt-conselho.html">
+ <span class="dropdown-text">Conselho Editorial</span></a>
+  </li>  
+    </ul>
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -175,15 +218,11 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#portal-and-record-metrics" id="toc-portal-and-record-metrics" class="nav-link active" data-scroll-target="#portal-and-record-metrics">Portal and record metrics</a>
-  <ul class="collapse">
-  <li><a href="#page-views-by-path" id="toc-page-views-by-path" class="nav-link" data-scroll-target="#page-views-by-path">Page views by path</a></li>
+  <li><a href="#page-views-by-page" id="toc-page-views-by-page" class="nav-link active" data-scroll-target="#page-views-by-page">Page views by page</a></li>
   <li><a href="#geographic-reach" id="toc-geographic-reach" class="nav-link" data-scroll-target="#geographic-reach">Geographic reach</a></li>
-  <li><a href="#monthly-history-complete-calendar-months" id="toc-monthly-history-complete-calendar-months" class="nav-link" data-scroll-target="#monthly-history-complete-calendar-months">Monthly history — complete calendar months</a></li>
+  <li><a href="#monthly-trends" id="toc-monthly-trends" class="nav-link" data-scroll-target="#monthly-trends">Monthly trends</a></li>
   <li><a href="#zenodo-record-metrics" id="toc-zenodo-record-metrics" class="nav-link" data-scroll-target="#zenodo-record-metrics">Zenodo record metrics</a></li>
-  </ul></li>
-  <li><a href="#methodology" id="toc-methodology" class="nav-link" data-scroll-target="#methodology">Methodology</a></li>
-  <li><a href="#português" id="toc-português" class="nav-link" data-scroll-target="#português">Português</a></li>
+  <li><a href="#methods-and-interpretation" id="toc-methods-and-interpretation" class="nav-link" data-scroll-target="#methods-and-interpretation">Methods and interpretation</a></li>
   </ul>
 </nav>
     </div>
@@ -193,12 +232,11 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Statistics &amp; Reach</h1>
-<p class="subtitle lead">Transparent usage indicators for open scientific communication</p>
 </div>
 
 <div>
   <div class="description">
-    Aggregate OSP page views, visits, country reach and version-level Zenodo usage.
+    Descriptive usage metrics for the portal and repository records.
   </div>
 </div>
 
@@ -215,22 +253,8 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="portal-and-record-metrics" class="level2">
-<h2 class="anchored" data-anchor-id="portal-and-record-metrics">Portal and record metrics</h2>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Note
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>These indicators are descriptive, not measures of scientific quality, citation impact or individual readers. No traffic counts are assumed before measurement starts. An unavailable value is not zero.</p>
-</div>
-</div>
-<p><strong>Cloudflare reporting period:</strong> Not yet available.</p>
+<p><a href="./pt-estatisticas.html" class="osp-language">Português</a></p>
+<p><strong>Reporting period:</strong> Not available.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -241,55 +265,47 @@ Note
 <tbody>
 <tr class="odd">
 <td>Page views</td>
-<td>Unavailable</td>
+<td>—</td>
 </tr>
 <tr class="even">
 <td>Visits</td>
-<td>Unavailable</td>
+<td>—</td>
 </tr>
 <tr class="odd">
-<td>Countries shown (threshold ≥10)</td>
-<td>Unavailable</td>
+<td>Countries displayed (≥10 views)</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
-<section id="page-views-by-path" class="level3">
-<h3 class="anchored" data-anchor-id="page-views-by-path">Page views by path</h3>
-<p>No measured page-level data have been imported.</p>
+<section id="page-views-by-page" class="level3">
+<h3 class="anchored" data-anchor-id="page-views-by-page">Page views by page</h3>
+<p>Page statistics are not yet available.</p>
 </section>
 <section id="geographic-reach" class="level3">
 <h3 class="anchored" data-anchor-id="geographic-reach">Geographic reach</h3>
-<p>No country breakdown available for publication.</p>
+<p>Geographic statistics are not yet available.</p>
 </section>
-<section id="monthly-history-complete-calendar-months" class="level3">
-<h3 class="anchored" data-anchor-id="monthly-history-complete-calendar-months">Monthly history — complete calendar months</h3>
-<p>No completed calendar months have been imported. Missing observations are not zero.</p>
+<section id="monthly-trends" class="level3">
+<h3 class="anchored" data-anchor-id="monthly-trends">Monthly trends</h3>
+<p>Monthly statistics are not yet available.</p>
 </section>
 <section id="zenodo-record-metrics" class="level3">
 <h3 class="anchored" data-anchor-id="zenodo-record-metrics">Zenodo record metrics</h3>
-<p>Registered public records: 0. Version-specific unique-event counts, not distinct readers.</p>
+<p>Public records: 0.</p>
 <section id="preprints" class="level4">
 <h4 class="anchored" data-anchor-id="preprints">Preprints</h4>
-<p>No records registered. #### Publications</p>
-<p>No records registered.</p>
+<p>No records yet. #### Publications</p>
+<p>No records yet.</p>
 </section>
 </section>
-</section>
-<section id="methodology" class="level2">
-<h2 class="anchored" data-anchor-id="methodology">Methodology</h2>
-<p>Monthly history contains only completed calendar months with explicitly supplied aggregate counts. It is not reconstructed from cumulative Zenodo totals or missing observations.</p>
-<ul>
-<li><strong>Zenodo:</strong> public record API; unique views and downloads of the specified version (<code>version_unique_views</code>, <code>version_unique_downloads</code>). They are deduplicated events under Zenodo’s counting methodology, not unique people. Counts for distinct versions and concepts must not be added without checking overlap. Preprints deposited elsewhere remain outside the Zenodo counters.</li>
-<li><strong>Cloudflare Web Analytics:</strong> aggregate page views and visits from the OSP website, with a stated reporting period. Traffic on Zenodo is not part of this count. Estimates can be affected by sampling, browser blocking, network conditions and the provider’s counting rules.</li>
-<li><strong>Geography:</strong> country-level approximation from portal traffic, never the reader’s exact location. Only aggregated country cells with at least ten page views are displayed; suppressed or missing categories may prevent totals from matching. The threshold alone does not guarantee anonymity.</li>
-<li>Editorial pages use stable OSP-code paths across versions; preprints use version-record paths. Individual pages use distinct paths so that their own OSP traffic can be measured. A portal visit and a repository view may concern the same person; no deduplicated cross-platform audience is claimed.</li>
-<li>The dashboard does not collect reader identities or publish raw personal data. Cloudflare’s collection and processing conditions must be disclosed before activation. The Cloudflare beacon remains disabled until the responsible party completes the privacy notice and activates it. No raw visitor logs or API credentials are published.</li>
-</ul>
-<p>Sources: <a href="https://zenodo.org/help/statistics">Zenodo usage statistics</a>, <a href="https://developers.cloudflare.com/web-analytics/about/">Cloudflare Web Analytics</a>, <a href="https://developers.cloudflare.com/web-analytics/data-metrics/dimensions/">Cloudflare dimensions</a>. See <a href="./policies.html">editorial policies</a> and <a href="mailto:open.science.papers@gmail.com">contact</a>.</p>
-</section>
-<section id="português" class="level2">
-<h2 class="anchored" data-anchor-id="português">Português</h2>
-<p>Esta página reúne métricas agregadas de visualizações e downloads dos registros Zenodo, separadas dos acessos às páginas do OSP. A localização é aproximada, limitada ao país. Não são divulgados IP, identidade individual nem localização exata. Os dados do portal têm período de referência; valores indisponíveis não são zeros. Os indicadores não medem qualidade científica ou número de leitores distintos.</p>
+<section id="methods-and-interpretation" class="level2">
+<h2 class="anchored" data-anchor-id="methods-and-interpretation">Methods and interpretation</h2>
+<p>These descriptive indicators measure usage, not scientific quality, citations or distinct readers. A dash indicates unavailable data, not zero.</p>
+<p><strong>Zenodo.</strong> Unique views and downloads of the specified version (<code>version_unique_views</code>, <code>version_unique_downloads</code>) are deduplicated events under Zenodo’s methodology. Avoid summing versions or concepts without checking overlap. Preprints deposited elsewhere are outside these counts.</p>
+<p><strong>Portal.</strong> Cloudflare Web Analytics measures aggregate page views and visits over the reporting period, separately from Zenodo. Monthly history covers completed calendar months with reported counts. Estimates may be affected by sampling, browser blocking and network conditions.</p>
+<p><strong>Geography.</strong> Country-level estimates use only portal traffic. Published country cells require at least ten views; suppressed or missing categories can cause totals to differ. The threshold alone does not ensure anonymity. Stable article paths allow page-level measurement; portal and repository events can involve the same person.</p>
+<p><strong>Privacy.</strong> Portal analytics are currently inactive. The privacy notice and configuration must be completed before activation. OSP publishes aggregated data, never individual profiles, IP addresses or exact locations.</p>
+<p>Sources: <a href="https://zenodo.org/help/statistics">Zenodo usage statistics</a>, <a href="https://developers.cloudflare.com/web-analytics/about/">Cloudflare Web Analytics</a>, <a href="https://developers.cloudflare.com/web-analytics/data-metrics/dimensions/">Cloudflare dimensions</a>. <a href="./policies.html">Editorial policies</a>.</p>
 
 
 </section>
@@ -702,7 +718,7 @@ Note
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Open Science Papers · Free access · Continuous publication</p>
+<p>Open Science Papers</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

@@ -1,32 +1,18 @@
 ---
 title: "Open Science Papers"
-description: "Independent open scholarly communication. No submission or publication fees. Continuous publication, preprints and nine scientific collections."
+description: "Independent, multidisciplinary scientific publishing. Free access and continuous publication."
+lang: en
 toc: false
 ---
+
+[Português](pt-inicio.qmd){.osp-language}
 
 ::: {.osp-hero}
 ![Open Science Papers — Free, Independent, For All](assets/osp-logo.png){.osp-brand}
 
-**Open knowledge. Free access. Independent research.**
+Open Science Papers (OSP) is an independent, multidisciplinary scientific publishing initiative dedicated to open knowledge, academic freedom and scientific integrity.
 
-An independent, multidisciplinary initiative for the dissemination, preservation and discussion of scientific knowledge. No submission or publication fees. Editorial contributions are published continuously after approval, individually and without waiting for an issue to close.
-
-[Explore publications](publications.qmd){.btn .btn-primary} [Explore preprints](preprints.qmd){.btn .btn-outline-primary} [For authors](authors.qmd){.btn .btn-outline-primary}
-:::
-
-::: {.osp-pillars}
-::: {.osp-panel}
-### Open access
-Publicly released materials are freely accessible.
-:::
-::: {.osp-panel}
-### Continuous publication
-Each approved contribution receives its own publication date, identifier and persistent record.
-:::
-::: {.osp-panel}
-### Scientific integrity
-Transparent assessment, versioning and human editorial responsibility.
-:::
+Publications are released continuously. OSP charges no submission or publication fees.
 :::
 
 ## Explore OSP
@@ -34,24 +20,20 @@ Transparent assessment, versioning and human editorial responsibility.
 ::: {.osp-grid}
 ::: {.osp-panel}
 ### [Publications](publications.qmd)
-Editorial contributions, organized by year and collection.
+Editorial contributions by year and collection.
 :::
 ::: {.osp-panel}
 ### [Preprints](preprints.qmd)
-Public author-deposited manuscripts; bibliographic listings, separate from editorial publications.
+Public manuscripts deposited by their authors.
 :::
 ::: {.osp-panel}
-### [Editorial collections](collections.qmd)
-Nine collections covering original research, mathematics, methods, reviews, biographies, data, education and books.
+### [Collections](collections.qmd)
+Nine types of scholarly contribution.
 :::
 ::: {.osp-panel}
-### [Statistics & Reach](statistics.qmd)
-Transparent, aggregate usage metrics and geographic reach.
+### [For authors](authors.qmd)
+Submission guidance and manuscript templates.
 :::
 :::
 
-::: {.callout-note}
-Submissions are currently closed. The portal provides institutional information and author guidance. See [For Authors](authors.qmd) for current status.
-:::
-
-[Contact](mailto:open.science.papers@gmail.com) · [Português](pt.qmd) · [Editorial policies](policies.qmd)
+**Editorial submissions are closed.** Opening will be announced on this website.

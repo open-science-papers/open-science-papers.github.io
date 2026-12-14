@@ -2,46 +2,82 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://open-science-papers.github.io/statistics.html</loc>
-    <lastmod>2026-12-14T17:27:00.000Z</lastmod>
+    <lastmod>2026-12-14T15:50:36.027Z</lastmod>
   </url>
   <url>
     <loc>https://open-science-papers.github.io/publications.html</loc>
-    <lastmod>2026-12-14T17:24:02.000Z</lastmod>
+    <lastmod>2026-12-14T15:50:36.023Z</lastmod>
   </url>
   <url>
-    <loc>https://open-science-papers.github.io/preprints.html</loc>
-    <lastmod>2026-12-14T17:24:02.000Z</lastmod>
+    <loc>https://open-science-papers.github.io/pt-sobre.html</loc>
+    <lastmod>2026-12-14T15:50:36.021Z</lastmod>
   </url>
   <url>
-    <loc>https://open-science-papers.github.io/index.html</loc>
-    <lastmod>2026-12-14T17:24:02.000Z</lastmod>
+    <loc>https://open-science-papers.github.io/pt-publicacoes.html</loc>
+    <lastmod>2026-12-14T15:50:36.023Z</lastmod>
   </url>
   <url>
-    <loc>https://open-science-papers.github.io/board.html</loc>
-    <lastmod>2026-12-14T17:24:02.000Z</lastmod>
+    <loc>https://open-science-papers.github.io/pt-inicio.html</loc>
+    <lastmod>2026-12-14T15:50:36.020Z</lastmod>
   </url>
   <url>
-    <loc>https://open-science-papers.github.io/about.html</loc>
-    <lastmod>2026-12-14T17:24:02.000Z</lastmod>
+    <loc>https://open-science-papers.github.io/pt-conselho.html</loc>
+    <lastmod>2026-12-14T15:50:36.025Z</lastmod>
   </url>
   <url>
-    <loc>https://open-science-papers.github.io/authors.html</loc>
-    <lastmod>2026-12-14T17:24:02.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://open-science-papers.github.io/collections.html</loc>
-    <lastmod>2026-12-14T17:24:02.000Z</lastmod>
+    <loc>https://open-science-papers.github.io/pt-autores.html</loc>
+    <lastmod>2026-12-14T15:50:36.024Z</lastmod>
   </url>
   <url>
     <loc>https://open-science-papers.github.io/policies.html</loc>
-    <lastmod>2026-12-14T17:27:00.000Z</lastmod>
+    <lastmod>2026-12-14T15:50:36.029Z</lastmod>
+  </url>
+  <url>
+    <loc>https://open-science-papers.github.io/collections.html</loc>
+    <lastmod>2026-12-14T15:50:36.028Z</lastmod>
+  </url>
+  <url>
+    <loc>https://open-science-papers.github.io/authors.html</loc>
+    <lastmod>2026-12-14T15:50:36.024Z</lastmod>
+  </url>
+  <url>
+    <loc>https://open-science-papers.github.io/about.html</loc>
+    <lastmod>2026-12-14T15:50:36.020Z</lastmod>
+  </url>
+  <url>
+    <loc>https://open-science-papers.github.io/board.html</loc>
+    <lastmod>2026-12-14T15:50:36.025Z</lastmod>
+  </url>
+  <url>
+    <loc>https://open-science-papers.github.io/index.html</loc>
+    <lastmod>2026-12-14T15:50:36.018Z</lastmod>
+  </url>
+  <url>
+    <loc>https://open-science-papers.github.io/preprints.html</loc>
+    <lastmod>2026-12-14T15:50:36.021Z</lastmod>
+  </url>
+  <url>
+    <loc>https://open-science-papers.github.io/pt-colecoes.html</loc>
+    <lastmod>2026-12-14T15:50:36.028Z</lastmod>
+  </url>
+  <url>
+    <loc>https://open-science-papers.github.io/pt-estatisticas.html</loc>
+    <lastmod>2026-12-14T15:50:36.027Z</lastmod>
+  </url>
+  <url>
+    <loc>https://open-science-papers.github.io/pt-preprints.html</loc>
+    <lastmod>2026-12-14T15:50:36.021Z</lastmod>
+  </url>
+  <url>
+    <loc>https://open-science-papers.github.io/pt-recursos.html</loc>
+    <lastmod>2026-12-14T15:50:36.026Z</lastmod>
   </url>
   <url>
     <loc>https://open-science-papers.github.io/pt.html</loc>
-    <lastmod>2026-12-14T17:27:00.000Z</lastmod>
+    <lastmod>2026-12-14T15:50:36.030Z</lastmod>
   </url>
   <url>
     <loc>https://open-science-papers.github.io/resources.html</loc>
-    <lastmod>2026-12-14T17:24:02.000Z</lastmod>
+    <lastmod>2026-12-14T15:50:36.026Z</lastmod>
   </url>
 </urlset>

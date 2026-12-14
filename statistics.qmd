@@ -1,31 +1,24 @@
 ---
 title: "Statistics & Reach"
-subtitle: "Transparent usage indicators for open scientific communication"
+description: "Descriptive usage metrics for the portal and repository records."
 lang: en
 toc: true
-description: Aggregate OSP page views, visits, country reach and version-level Zenodo usage.
 ---
 
-## Portal and record metrics
-
-::: {.callout-note}
-These indicators are descriptive, not measures of scientific quality, citation impact or individual readers. No traffic counts are assumed before measurement starts. An unavailable value is not zero.
-:::
+[Português](pt-estatisticas.qmd){.osp-language}
 
 {{< include _metrics_overview.qmd >}}
 
-## Methodology
+## Methods and interpretation
 
-Monthly history contains only completed calendar months with explicitly supplied aggregate counts. It is not reconstructed from cumulative Zenodo totals or missing observations.
+These descriptive indicators measure usage, not scientific quality, citations or distinct readers. A dash indicates unavailable data, not zero.
 
-- **Zenodo:** public record API; unique views and downloads of the specified version (`version_unique_views`, `version_unique_downloads`). They are deduplicated events under Zenodo’s counting methodology, not unique people. Counts for distinct versions and concepts must not be added without checking overlap. Preprints deposited elsewhere remain outside the Zenodo counters.
-- **Cloudflare Web Analytics:** aggregate page views and visits from the OSP website, with a stated reporting period. Traffic on Zenodo is not part of this count. Estimates can be affected by sampling, browser blocking, network conditions and the provider's counting rules.
-- **Geography:** country-level approximation from portal traffic, never the reader's exact location. Only aggregated country cells with at least ten page views are displayed; suppressed or missing categories may prevent totals from matching. The threshold alone does not guarantee anonymity.
-- Editorial pages use stable OSP-code paths across versions; preprints use version-record paths. Individual pages use distinct paths so that their own OSP traffic can be measured. A portal visit and a repository view may concern the same person; no deduplicated cross-platform audience is claimed.
-- The dashboard does not collect reader identities or publish raw personal data. Cloudflare’s collection and processing conditions must be disclosed before activation. The Cloudflare beacon remains disabled until the responsible party completes the privacy notice and activates it. No raw visitor logs or API credentials are published.
+**Zenodo.** Unique views and downloads of the specified version (`version_unique_views`, `version_unique_downloads`) are deduplicated events under Zenodo’s methodology. Avoid summing versions or concepts without checking overlap. Preprints deposited elsewhere are outside these counts.
 
-Sources: [Zenodo usage statistics](https://zenodo.org/help/statistics), [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/about/), [Cloudflare dimensions](https://developers.cloudflare.com/web-analytics/data-metrics/dimensions/). See [editorial policies](policies.qmd) and [contact](mailto:open.science.papers@gmail.com).
+**Portal.** Cloudflare Web Analytics measures aggregate page views and visits over the reporting period, separately from Zenodo. Monthly history covers completed calendar months with reported counts. Estimates may be affected by sampling, browser blocking and network conditions.
 
-## Português
+**Geography.** Country-level estimates use only portal traffic. Published country cells require at least ten views; suppressed or missing categories can cause totals to differ. The threshold alone does not ensure anonymity. Stable article paths allow page-level measurement; portal and repository events can involve the same person.
 
-Esta página reúne métricas agregadas de visualizações e downloads dos registros Zenodo, separadas dos acessos às páginas do OSP. A localização é aproximada, limitada ao país. Não são divulgados IP, identidade individual nem localização exata. Os dados do portal têm período de referência; valores indisponíveis não são zeros. Os indicadores não medem qualidade científica ou número de leitores distintos.
+**Privacy.** Portal analytics are currently inactive. The privacy notice and configuration must be completed before activation. OSP publishes aggregated data, never individual profiles, IP addresses or exact locations.
+
+Sources: [Zenodo usage statistics](https://zenodo.org/help/statistics), [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/about/), [Cloudflare dimensions](https://developers.cloudflare.com/web-analytics/data-metrics/dimensions/). [Editorial policies](policies.qmd).

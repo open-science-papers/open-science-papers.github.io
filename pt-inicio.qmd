@@ -1,0 +1,39 @@
+---
+title: "Open Science Papers"
+description: "Publicação científica independente e multidisciplinar. Acesso gratuito e fluxo contínuo."
+lang: pt-BR
+toc: false
+---
+
+[English](index.qmd){.osp-language} · [Início](pt-inicio.qmd)
+
+::: {.osp-hero}
+![Open Science Papers — Free, Independent, For All](assets/osp-logo.png){.osp-brand}
+
+O Open Science Papers (OSP) é uma iniciativa independente e multidisciplinar de publicação científica, dedicada ao conhecimento aberto, à liberdade acadêmica e à integridade científica.
+
+As publicações são disponibilizadas em fluxo contínuo. O OSP não cobra taxas de submissão ou publicação.
+:::
+
+## Explore o OSP
+
+::: {.osp-grid}
+::: {.osp-panel}
+### [Publicações](pt-publicacoes.qmd)
+Contribuições editoriais por ano e coleção.
+:::
+::: {.osp-panel}
+### [Preprints](pt-preprints.qmd)
+Manuscritos públicos depositados pelos autores.
+:::
+::: {.osp-panel}
+### [Coleções](pt-colecoes.qmd)
+Nove tipos de contribuição científica.
+:::
+::: {.osp-panel}
+### [Para autores](pt-autores.qmd)
+Orientações de submissão e modelos de manuscrito.
+:::
+:::
+
+**As submissões editoriais estão fechadas.** A abertura será anunciada neste portal.

@@ -1,0 +1,28 @@
+---
+title: "Sobre o OSP"
+description: "Missão, princípios e escopo científico."
+lang: pt-BR
+toc: false
+---
+
+[English](about.qmd){.osp-language} · [Início](pt-inicio.qmd)
+
+Criado em 2026, o Open Science Papers promove a divulgação, a preservação e a discussão do conhecimento científico em diferentes áreas.
+
+## Princípios
+
+Liberdade acadêmica, acesso gratuito, rigor metodológico, respeito à autoria, independência das decisões editoriais e transparência da avaliação orientam nosso trabalho.
+
+O OSP é uma iniciativa independente. Sua identidade institucional distingue-se das universidades e agências de fomento às quais os colaboradores possam estar vinculados.
+
+## Escopo
+
+Matemática, estatística, ciências naturais e agrárias, humanidades e pesquisas interdisciplinares integram o escopo das [nove coleções editoriais](pt-colecoes.qmd).
+
+## Infraestrutura
+
+O portal reúne publicações editoriais e um catálogo independente de preprints. Os registros científicos persistentes são hospedados no [Zenodo](https://zenodo.org/communities/open-science-papers). O OSP ainda não é um periódico indexado.
+
+## Contato
+
+[open.science.papers@gmail.com](mailto:open.science.papers@gmail.com)

@@ -25,3 +25,6 @@ h1,h2,h3 { color:var(--osp-ink); } a { color:#11675d; }
 .osp-number { text-align:right; }
 .table { overflow-wrap:anywhere; }
 @media(max-width:600px){ .osp-hero {padding:1rem;} .osp-bar-row {grid-template-columns:5rem 1fr 4rem;font-size:.85rem;} .osp-panel {padding:.9rem;} }
+
+/* Language links */
+.osp-language { font-size: 0.92rem; font-weight: 600; }

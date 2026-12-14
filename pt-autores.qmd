@@ -1,0 +1,47 @@
+---
+title: "Instruções aos autores"
+description: "Modelos de manuscrito, requisitos e procedimentos editoriais."
+lang: pt-BR
+toc: true
+---
+
+[English](authors.qmd){.osp-language} · [Início](pt-inicio.qmd)
+
+::: {.callout-important}
+As submissões editoriais estão fechadas. A abertura será anunciada aqui. Mantenha os manuscritos inéditos em acesso restrito. Não há taxas de submissão ou publicação.
+:::
+
+## Modelos de manuscrito
+
+Word e LaTeX são formatos igualmente aceitos. Os modelos e exemplos estão disponíveis para consulta; a adoção definitiva está pendente. Os exemplos ilustram a formatação.
+
+::: {.osp-grid}
+::: {.osp-panel}
+### LaTeX
+[ZIP com fontes](downloads/OSP_LaTeX_Submission_v0.9-rc2.zip){.btn .btn-primary}
+
+[Exemplo em PDF](downloads/OSP_LaTeX_Example_v0.9-rc2.pdf)
+:::
+::: {.osp-panel}
+### Word
+[DOCX editável](downloads/OSP_Submission_Template_v0.9-rc2.docx){.btn .btn-primary}
+
+[ZIP com instruções](downloads/OSP_Word_Submission_v0.9-rc2.zip) · [Exemplo em PDF](downloads/OSP_Word_Example_v0.9-rc2.pdf)
+:::
+:::
+
+## Preparação do manuscrito
+
+Indique uma [coleção](pt-colecoes.qmd). Inclua título, nomes dos autores, afiliações autorizadas, ORCID quando disponível, autor correspondente, resumo, palavras-chave, manuscrito, referências e versão. Apresente hipóteses e demonstrações, delineamento e incerteza, ou escopo e critérios de seleção da revisão, conforme o trabalho. Dados, código e simulações são exigidos somente quando pertinentes.
+
+Confirme a concordância dos autores, contribuições, financiamento, conflitos, ética, direitos, licença proposta, disponibilidade de dados e código e uso substantivo de IA (ferramenta e finalidade). Substitua os campos de exemplo; o OSP atribui os identificadores editoriais, a modalidade de avaliação e o DOI durante a publicação.
+
+## Procedimento de submissão
+
+Após a abertura, envie para [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com), com assunto **OSP Submission — Título curto**, coleção proposta, tipo e versão. Envie PDF e ZIP das fontes editáveis para LaTeX, ou DOCX editável para Word, com material suplementar e declarações pertinentes. Limite: 20 MB por mensagem. Solicite transferência com acesso restrito para arquivos maiores. Mantenha materiais sensíveis ou confidenciais fora do e-mail e de links públicos.
+
+## Avaliação e publicação
+
+Todos os autores devem autorizar expressamente a assistência editorial por IA a cada versão submetida, antes do processamento, após conhecer as condições da ferramenta e de privacidade. Os autores aprovam mudanças substantivas e a versão final; a responsabilidade permanece com editores e revisores humanos. Entrevistas exigem as permissões e salvaguardas éticas aplicáveis.
+
+Consulte as [políticas editoriais](pt.qmd) sobre avaliação, publicação, licenciamento e privacidade.

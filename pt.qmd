@@ -1,35 +1,44 @@
 ---
 title: "Políticas editoriais"
+description: "Avaliação editorial, integridade, licenciamento e privacidade."
 lang: pt-BR
-description: Políticas editoriais em português, publicação em fluxo contínuo e acesso gratuito.
+toc: true
 ---
 
-O OSP é uma iniciativa científica independente, sem taxas. Não é periódico indexado nem certificação de revisão por pares. As submissões editoriais ainda não estão abertas. O portal apresenta informações institucionais e instruções; a abertura será comunicada oficialmente.
+[English](policies.qmd){.osp-language} · [Início](pt-inicio.qmd)
 
-## Coleções editoriais
-O OSP adota nove coleções: OSP-RP, OSP-MN, OSP-MM, OSP-RV, OSP-RC, OSP-BI, OSP-DP, OSP-ER e OSP-BK. Consulte as [definições das coleções](collections.qmd). OSP-RV sintetiza literatura; OSP-RC é resenha crítica de obra individual. OSP-BI reúne biografias científicas e entrevistas. As permissões do entrevistado para identificação, gravação, transcrição, citações e mídias devem ser específicas e documentadas. A OSP-BI receberá contribuições após a adoção do formulário de autorização; as permissões necessárias devem ser registradas antes da publicação. O formulário não substitui base legal aplicável ao tratamento de dados nem eventual aprovação ética. Entrevistas utilizadas como dados empíricos pertencem à OSP-RP e seguem as exigências éticas aplicáveis.
+## Avaliação editorial
 
-## Governança e integridade
-O OSP possui três instâncias: Fundador, Conselho Editorial e Revisores. O ingresso no Conselho depende de aceite expresso; a divulgação pública de nomes e afiliações exige autorização separada. Nenhum autor decide ou autoriza a liberação do próprio trabalho. A decisão editorial e a liberação técnica são realizadas por duas pessoas distintas e não impedidas.
+| Modalidade | Procedimento |
+|---|---|
+| A — Curadoria editorial | Escopo, direitos, metadados e adequação editorial |
+| B — Verificação técnica | Verificações técnicas documentadas |
+| C — Revisão independente por pares | Parecer humano independente qualificado, resposta dos autores e decisão editorial documentadas |
 
-## Preprints
-O [catálogo de preprints](preprints.qmd) é um serviço separado de divulgação de manuscritos públicos depositados pelos autores, inclusive pelo fundador. A listagem de um link bibliográfico verificado não representa aceitação editorial, verificação técnica ou revisão independente. A inclusão curada ou avaliação editorial pelo OSP permanece sujeita às regras gerais de impedimento. O catálogo não recebe manuscritos confidenciais.
+A e B não correspondem à revisão por pares. A modalidade C exige dois pareceres independentes para artigos de pesquisa; um pode ser suficiente para notas curtas ou recursos de escopo limitado, com escopo e número informados. Pareceres de conselheiros são identificados como internos; revisores não decidem o mesmo caso. A avaliação descreve o procedimento realizado, não um nível de qualidade. Consulte a [governança](pt-conselho.qmd).
 
-## Diretrizes aos autores
-Para submissões editoriais, forneça autoria e ORCID verificados quando disponíveis, direitos, licença, dados e código quando aplicáveis, declarações éticas, financiamento e conflitos. Todos os autores de submissões editoriais devem autorizar expressamente a assistência editorial por IA e aprovar a versão final. Após abertura, enviar o manuscrito por e-mail no template LaTeX ou Word; consulte [instruções para autores](authors.qmd). Antes da abertura, apenas consultas.
+## Integridade e publicação
 
-## Avaliação e publicação
-A: curadoria editorial; B: verificação técnica; C: revisão independente por humanos. Artigos de pesquisa com C exigem dois pareceres independentes; notas curtas podem ter um, com escopo e número declarados. Uma coleção principal e metadados verificáveis são obrigatórios. Um conselheiro não impedido registra a decisão editorial; uma segunda pessoa não impedida realiza a liberação técnica. DOI não certifica revisão. Qualquer alteração do PDF publicado gera nova versão; correções de metadados são registradas.
+As [coleções](pt-colecoes.qmd) classificam contribuições; as [instruções aos autores](pt-autores.qmd) definem requisitos de submissão. A decisão editorial e a liberação técnica exigem duas pessoas distintas, sem conflito de interesse. A aprovação final dos autores e o registro do DOI precedem a publicação em fluxo contínuo. A data original e o identificador OSP permanecem estáveis. Qualquer alteração do PDF publicado, inclusive tipográfica, exige nova versão identificada; correções de metadados são registradas. Mudanças substantivas exigem reavaliação proporcional. Correções e retiradas são documentadas e vinculadas ao registro afetado.
 
-## Fluxo contínuo
+Os [preprints](pt-preprints.qmd) são listagens bibliográficas fora das modalidades de avaliação OSP; os critérios de listagem aplicam-se igualmente a todos os autores. A curadoria segue o fluxo editorial.
 
-Cada contribuição editorial aprovada é publicada individualmente após autorização autoral, decisão editorial, liberação técnica e registro do DOI. O catálogo anual usa o ano da primeira publicação; novas versões são identificadas e vinculadas à contribuição original. Não há espera pelo fechamento de fascículos.
+## Entrevistas
 
-## Inteligência artificial e privacidade
-Uso auxiliar para formatação, revisão, tradução e conferência científica, sem decisão autônoma. Declaração do uso efetivo, validação humana e autorização dos autores para mudanças substantivas. Material confidencial somente em ferramenta validada, sem treinamento; dados sensíveis bloqueados por padrão. Antes de receber trabalhos, o OSP disponibilizará aviso de privacidade e identificará o responsável pelo tratamento. Manuscritos inéditos e pareceres não serão enviados a ferramentas de IA sem verificação das condições de confidencialidade e das autorizações necessárias.
+OSP-BI requer a adoção do formulário de autorização antes da abertura das submissões. Registre permissões específicas para identidade, afiliação, gravação, transcrição, citações, fotografias, áudio e vídeo; transcrição ou tradução por IA exige autorização específica. Entrevistados podem conferir transcrições e citações factuais; os autores mantêm a responsabilidade pela análise e autoria. Mantenha permissões e materiais não públicos em acesso restrito. A autorização editorial é distinta da base legal de tratamento de dados e da aprovação ética aplicável. Entrevistas de pesquisa empírica pertencem a OSP-RP.
 
-## Licenciamento e contato
-CC BY 4.0 preferencial para textos, licença adequada para dados e software, respeitando direitos de terceiros. Reclamações e recursos por open.science.papers@gmail.com, avaliados por pessoa não envolvida na decisão.
+## Inteligência artificial
 
-## Estatísticas de acesso
-O OSP poderá utilizar Cloudflare Web Analytics para métricas agregadas de visualizações por página, visitas e alcance aproximado por país, após a confirmação das condições de privacidade. O código de medição permanece desativado até a confirmação do aviso de privacidade e da configuração. Não serão publicados perfis individuais, IP ou localização exata. As métricas de registros do Zenodo são independentes dos acessos ao portal. Consulte [Statistics & Reach](statistics.qmd).
+Todos os autores devem autorizar expressa e informadamente a assistência editorial por IA a cada versão submetida, antes do processamento. A IA pode auxiliar na redação, tradução, formatação e conferências científicas documentadas; pessoas verificam os resultados materiais, avaliam as contribuições e tomam decisões. Os autores aprovam mudanças substantivas e a versão final. Declare o uso substantivo de IA pelos autores e pela equipe editorial, incluindo ferramenta, finalidade, alcance e verificação humana.
+
+Antes de processar material confidencial, verifique as condições de retenção, treinamento, acesso, transferência e confidencialidade da ferramenta. Serviços que reutilizem material confidencial para treinamento ou cuja confidencialidade não possa ser verificada são inadequados. Minimize dados, restrinja o acesso e evite dados sensíveis por padrão. A autorização não substitui a base legal aplicável.
+
+## Privacidade e licenciamento
+
+Antes de receber submissões ou ativar as estatísticas do portal, o OSP identificará o responsável pelo tratamento e publicará o aviso de privacidade. Arquivos confidenciais e autorizações assinadas permanecem restritos. Entre em contato para solicitações de privacidade. Consulte as [estatísticas](pt-estatisticas.qmd) sobre medição agregada.
+
+O OSP não cobra taxas de submissão ou publicação nem exige transferência de direitos autorais. Cada publicação indica sua licença; CC BY 4.0 é preferencial para textos quando os direitos permitirem, com licenças adequadas para dados e software. Respeite direitos de terceiros e eventuais restrições.
+
+## Reclamações e recursos
+
+Entre em contato por [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com). Uma pessoa que não tenha participado da decisão original avaliará o caso.

@@ -1,37 +1,44 @@
 ---
 title: "Editorial policies"
+description: "Editorial assessment, integrity, licensing and privacy."
 lang: en
-description: Editorial assessment, integrity, continuous publication, AI, licensing and privacy.
+toc: true
 ---
 
-OSP is an independent scholarly initiative without submission or publication fees. It is not an indexed journal or a certification of peer review. Editorial submissions are not yet open; the portal provides institutional information and instructions only.
+[Português](pt.qmd){.osp-language}
 
-## Editorial collections
-OSP uses nine collections: OSP-RP, OSP-MN, OSP-MM, OSP-RV, OSP-RC, OSP-BI, OSP-DP, OSP-ER and OSP-BK. See [collection definitions](collections.qmd). OSP-RV synthesizes bodies of literature; OSP-RC critically assesses individual works. OSP-BI covers scholarly biographies and biographical, historical or intellectual interviews. Interviews used as empirical research data belong in OSP-RP and follow applicable ethics requirements.
+## Editorial assessment
 
-For OSP-BI, permissions for identification, recording, transcription, quotations, photographs, audio and video are separate. The interview authorization form must be adopted before OSP-BI submissions open and required permissions must be recorded before release. The form does not replace any applicable legal basis for data processing or research ethics approval.
+| Mode | Procedure |
+|---|---|
+| A — Editorially Curated | Scope, rights, metadata and editorial suitability |
+| B — Technically Verified | Documented technical checks |
+| C — Independently Peer Reviewed | Qualified independent human review, documented author response and editorial decision |
 
-## Governance and integrity
-The OSP has three bodies: Founder, Editorial Board and Reviewers. Board membership begins only after express acceptance; public names and affiliations require separate permission. No author decides on or authorizes release of their own work. Editorial decision and technical release are performed by two distinct, unconflicted people.
+A and B do not constitute peer review. C requires two independent reports for research articles; one may suffice for short notes or limited-scope resources, with the scope and number disclosed. Reports from Board members are identified as internal; reviewers may not decide the same case. Assessment describes the procedure performed, not a quality ranking. See [governance](board.qmd).
 
-## Preprints
-The [Preprints catalogue](preprints.qmd) is a separate discovery service for public author-deposited manuscripts, including those of the Founder. Listing a verified bibliographic link is not editorial acceptance, technical verification, peer review or OSP endorsement. The same conflict rules apply to any separate OSP curation or editorial assessment. No confidential manuscripts are solicited through this catalogue.
+## Integrity and publication
 
-## Author guidelines
-For editorial submissions, provide verified authorship and ORCID when available, rights, license, data and code where applicable, ethics, funding and conflict declarations. All authors must expressly authorize AI-assisted editorial work before processing and approve the final version. Once intake opens, submit by official email using the LaTeX or Word template; see [Instructions for Authors](authors.qmd).
+The [collections](collections.qmd) classify contributions; the [author instructions](authors.qmd) specify submission requirements. Editorial decisions and technical clearance require two distinct people without conflicts of interest. Final author approval and DOI registration precede publication in continuous flow. The original publication date and OSP identifier remain stable. Any change to a published PDF, including typographical changes, requires a new identified version; metadata corrections are logged. Substantive changes require proportionate reassessment. Corrections and withdrawals are documented and linked to the affected record.
 
-## Assessment and publication
-A: editorial curation; B: technical verification; C: independent human peer review. Research articles claiming C require two independent reports; a short note may have one with scope and count disclosed. A/B are not peer review. The assessment mode must reflect documented work. A non-conflicted Board member records the editorial decision; a second non-conflicted person performs the technical release. DOI is not review certification. Content changes to a published record are handled through a new version; metadata corrections are logged.
+[Preprints](preprints.qmd) are bibliographic listings outside OSP assessment modes; listing criteria apply equally to all authors. Separate curation follows the editorial workflow.
 
-## Continuous publication
+## Interviews
 
-Each approved editorial contribution is released individually after author approval, editorial decision, technical clearance and DOI registration. The annual catalogue uses the year of first publication; later versions are identified and linked to the original contribution. No issue-closing schedule applies.
+OSP-BI requires adoption of the interview authorization form before submissions open. Record specific permissions for identity, affiliation, recordings, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires separate permission. Interviewees may check transcripts and factual quotations; authors retain responsibility for analysis and authorship. Store permissions and non-public material under restricted access. Editorial permission is separate from lawful data processing and applicable research ethics approval. Empirical research interviews belong in OSP-RP.
 
-## Artificial intelligence and privacy
-AI may assist formatting, language, translation and documented scientific checks, never autonomous decisions. Authors authorize editorial AI assistance before processing; human editors verify material outputs and authors approve substantive changes. Confidential manuscripts, reviewer reports, interview recordings and personal data are not sent to AI services unless the tool's confidentiality, retention and training conditions have been checked and the required permissions are recorded. Before intake or analytics activation, the responsible party will identify the applicable data controller and publish the privacy notice. See [author instructions](authors.qmd).
+## Artificial intelligence
 
-## Licensing and contact
-Each publication states its own license. CC BY 4.0 is preferred for texts where authors hold the necessary rights; data and software require suitable licenses and third-party rights must be respected. Complaints and appeals: open.science.papers@gmail.com; assessed by a person uninvolved in the original decision.
+All authors must give express, informed authorization for editorial AI assistance for each submitted version before processing. AI may assist language, translation, formatting and documented scientific checks; humans verify material outputs, assess contributions and make decisions. Authors approve substantive changes and the final version. Disclose substantive author and editorial AI use, including tool, purpose, scope and human verification.
 
-## Website usage statistics
-The OSP may use Cloudflare Web Analytics for aggregate page views, visits and approximate country-level reach after privacy conditions are confirmed. The measurement beacon remains disabled until the applicable privacy notice and configuration are confirmed. Raw visitor logs, individual profiles and precise locations will not be published. Zenodo record counters are independent of portal traffic. See [Statistics & Reach](statistics.qmd).
+Before processing confidential material, verify the tool’s retention, training, access, transfer and confidentiality conditions. Services that reuse confidential material for training or whose confidentiality cannot be verified are unsuitable. Minimize data, restrict access and avoid sensitive data by default. Authorization does not replace the applicable lawful basis.
+
+## Privacy and licensing
+
+Before receiving submissions or activating portal analytics, OSP will identify the data controller and publish its privacy notice. Confidential files and signed authorizations remain restricted. Contact OSP for privacy requests. See [usage statistics](statistics.qmd) for aggregate measurement.
+
+OSP charges no submission or publication fees and requires no copyright transfer. Each publication identifies its license; CC BY 4.0 is preferred for texts where rights permit, with suitable licenses for data and software. Respect third-party rights and any restrictions.
+
+## Complaints and appeals
+
+Contact [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com). A person uninvolved in the original decision will assess the case.
