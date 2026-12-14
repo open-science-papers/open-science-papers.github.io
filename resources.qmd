@@ -13,4 +13,4 @@ toc: false
 
 ## Software and datasets
 
-Public resources will be listed with source, version, license and documentation when available.
+For each public resource, OSP will list the source, version, license and documentation where available.

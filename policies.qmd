@@ -15,7 +15,7 @@ toc: true
 | B — Technically Verified | Documented technical checks |
 | C — Independently Peer Reviewed | Qualified independent human review, documented author response and editorial decision |
 
-A and B do not constitute peer review. C requires two independent reports for research articles; one may suffice for short notes or limited-scope resources, with the scope and number disclosed. Reports from Board members are identified as internal; reviewers may not decide the same case. Assessment describes the procedure performed, not a quality ranking. See [governance](board.qmd).
+Only mode C constitutes independent peer review. C requires two independent reports for research articles; one may suffice for short notes or limited-scope resources, with the scope and number disclosed. Reports from Board members are identified as internal; reviewers may not decide the same case. The assessment label identifies the procedure performed. It is not a quality ranking. See [governance](board.qmd).
 
 ## Integrity and publication
 
@@ -23,7 +23,7 @@ The [collections](collections.qmd) classify contributions; the [author instructi
 
 [Preprints](preprints.qmd) are bibliographic listings outside OSP assessment modes; listing criteria apply equally to all authors. Separate curation follows the editorial workflow.
 
-Listing a preprint in OSP does not entail exclusivity, copyright transfer, editorial submission or a commitment to publish in OSP. Authors may submit the manuscript to any other journal of their choice without seeking OSP's permission, subject to the destination journal's preprint and submission policies and applicable rights and agreements. If the work is subsequently published, inform OSP of the publication DOI or URL so the bibliographic record can be updated.
+Authors may submit a preprint listed in OSP to any other journal without OSP's permission, subject to the destination journal's policies and applicable rights and agreements. Listing entails no exclusivity or transfer of copyright and constitutes neither an editorial submission nor a commitment to publish in OSP. See the [preprint policy](preprints.qmd) for details.
 
 ## Interviews
 
@@ -31,9 +31,9 @@ OSP-BI requires adoption of the interview authorization form before submissions 
 
 ## Artificial intelligence
 
-All authors must give express, informed authorization for editorial AI assistance for each submitted version before processing. AI may assist language, translation, formatting and documented scientific checks; humans verify material outputs, assess contributions and make decisions. Authors approve substantive changes and the final version. Disclose substantive author and editorial AI use, including tool, purpose, scope and human verification.
+All authors must give express, informed authorization for editorial AI assistance for each submitted version before processing. AI may assist language, translation, formatting and documented scientific checks; the editorial team verifies substantive outputs. People assess contributions and make editorial decisions in accordance with OSP governance. Authors approve substantive changes and the final version. Disclose substantive author and editorial AI use, including tool, purpose, scope and human verification.
 
-Before processing confidential material, verify the tool’s retention, training, access, transfer and confidentiality conditions. Services that reuse confidential material for training or whose confidentiality cannot be verified are unsuitable. Minimize data, restrict access and avoid sensitive data by default. Authorization does not replace the applicable lawful basis.
+Before processing confidential material, verify the tool’s retention, training, access, transfer and confidentiality conditions. Services that reuse confidential material for training or whose confidentiality cannot be verified are unsuitable. Use only the data needed, restrict access and avoid processing sensitive data by default. Authorization does not replace the applicable lawful basis.
 
 ## Privacy and licensing
 

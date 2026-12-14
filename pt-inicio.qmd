@@ -30,12 +30,12 @@ toc: false
 </div>
 ```
 
-## Explore o OSP
+## Publicações e recursos
 
 ::: {.osp-grid}
 ::: {.osp-panel}
 ### [Publicações](pt-publicacoes.qmd)
-Contribuições editoriais por ano e coleção.
+Consulte as publicações por ano e coleção.
 :::
 ::: {.osp-panel}
 ### [Preprints](pt-preprints.qmd)

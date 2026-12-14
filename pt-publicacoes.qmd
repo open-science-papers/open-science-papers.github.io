@@ -7,7 +7,7 @@ toc: false
 
 [English](publications.qmd){.osp-language}
 
-As publicações são disponibilizadas em fluxo contínuo após decisão editorial, aprovação final dos autores, liberação técnica e registro do DOI. O catálogo é organizado pelo ano da primeira publicação e pela coleção. Cada contribuição tem identificador OSP permanente, DOI específico da versão e informações documentadas sobre a avaliação.
+O OSP publica os trabalhos em fluxo contínuo após a decisão editorial, a aprovação final dos autores, a liberação técnica e o registro do DOI. O catálogo é organizado pelo ano da primeira publicação e pela coleção. Cada contribuição tem identificador OSP permanente, DOI específico da versão e informações documentadas sobre a avaliação.
 
 [Coleções](pt-colecoes.qmd) · [Avaliação editorial](pt.qmd) · [Preprints](pt-preprints.qmd)
 

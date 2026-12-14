@@ -11,13 +11,13 @@ toc: true
 
 ## Methods and interpretation
 
-These descriptive indicators measure usage, not scientific quality, citations or distinct readers. A dash indicates unavailable data, not zero.
+These indicators describe access and use. They do not measure scientific quality, citations or the number of individual readers. A dash marks unavailable data; it does not represent zero.
 
-**Zenodo.** Unique views and downloads of the specified version (`version_unique_views`, `version_unique_downloads`) are deduplicated events under Zenodo’s methodology. Avoid summing counts across versions or records that group versions without checking for overlap. Preprints deposited elsewhere are outside these counts.
+**Zenodo.** Unique views and downloads of the specified version (`version_unique_views`, `version_unique_downloads`) are deduplicated events under Zenodo’s methodology. Check for overlap before adding counts from different versions or records that group versions. Preprints deposited elsewhere are outside these counts.
 
 **Portal.** Cloudflare Web Analytics measures aggregate page views and visits over the reporting period, separately from Zenodo. Monthly history covers completed calendar months with reported counts. Estimates may be affected by sampling, browser blocking and network conditions.
 
-**Geography.** Country-level estimates use only portal traffic. Published country cells require at least ten views; suppressed or missing categories can cause totals to differ. The threshold alone does not ensure anonymity. Stable article paths allow page-level measurement; portal and repository events can involve the same person.
+**Geography.** Country-level estimates use only portal traffic. Country counts are displayed only when they reach ten views. Totals may differ when categories are suppressed or unavailable. The threshold alone does not ensure anonymity. Stable article paths allow page-level measurement; portal and repository events can involve the same person.
 
 **Privacy.** Portal analytics are currently inactive. The privacy notice and configuration must be completed before activation. OSP publishes aggregated data, never individual profiles, IP addresses or exact locations.
 

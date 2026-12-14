@@ -13,4 +13,4 @@ toc: false
 
 ## Software e conjuntos de dados
 
-Os recursos públicos serão listados com fonte, versão, licença e documentação, quando disponíveis.
+Para cada recurso público, o OSP informará a fonte, a versão, a licença e a documentação, quando disponíveis.

@@ -7,7 +7,7 @@ toc: true
 
 [Português](pt-colecoes.qmd){.osp-language}
 
-Each publication has one primary collection based on its main contribution. Subjects and methods are recorded as keywords; assessment is reported separately.
+Each publication has one primary collection based on its main contribution. Keywords identify subjects and methods. The record also specifies the assessment procedure.
 
 ::: {.osp-grid}
 ::: {.osp-panel}
@@ -77,4 +77,4 @@ Scholarly books, monographs, treatises and reference works.
 
 ## Classification
 
-Review Articles synthesize literature; Critical Reviews assess a specific work or defined set. Biographical interviews belong in OSP-BI; interviews used as empirical research data belong in OSP-RP. Working papers may be listed as [preprints](preprints.qmd). See [policies](policies.qmd) for interview permissions and ethics.
+Review Articles synthesize literature. Critical Reviews examine a particular work or a defined set of works. Biographical interviews belong in OSP-BI; interviews used as empirical research data belong in OSP-RP. Working papers may be listed as [preprints](preprints.qmd). See [policies](policies.qmd) for interview permissions and ethics.

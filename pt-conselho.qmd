@@ -15,14 +15,14 @@ Responsável pela administração, infraestrutura e identidade institucional.
 
 ## Conselho Editorial
 
-O Conselho define políticas, indica revisores e toma decisões editoriais. O ingresso requer aceite expresso; nomes e afiliações são divulgados com autorização.
+O Conselho define políticas, indica revisores e toma decisões editoriais. Os conselheiros devem aceitar expressamente o convite. Seus nomes e afiliações são divulgados com autorização.
 
 - **Maicon Nardino** — Universidade Federal de Viçosa (UFV), Brasil.
 - **Rodrigo Barros Rocha** — Embrapa, Brasil.
 
 ## Revisores
 
-Pesquisadores são convidados conforme competência e disponibilidade. Emitem pareceres fundamentados. As decisões editoriais cabem ao Conselho. O conselheiro que avaliar uma contribuição fica impedido de decidir o mesmo caso; seu parecer é identificado como interno.
+O Conselho convida pesquisadores conforme sua competência e disponibilidade. Os revisores emitem pareceres fundamentados, e o Conselho toma as decisões editoriais. O conselheiro que avaliar uma contribuição fica impedido de decidir o mesmo caso; seu parecer é identificado como interno.
 
 ## Independência editorial
 

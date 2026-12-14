@@ -7,7 +7,7 @@ toc: true
 
 [English](collections.qmd){.osp-language}
 
-Cada publicação tem uma coleção principal, definida pela natureza da contribuição. Áreas e métodos são registrados como palavras-chave; a avaliação é informada separadamente.
+Cada publicação tem uma coleção principal, definida pela natureza da contribuição. As palavras-chave identificam as áreas e os métodos. O registro informa também a modalidade de avaliação.
 
 ::: {.osp-grid}
 ::: {.osp-panel}
@@ -77,4 +77,4 @@ Livros científicos, monografias, tratados e obras de referência.
 
 ## Classificação
 
-Artigos de revisão sintetizam literatura; resenhas críticas avaliam uma obra ou conjunto delimitado. Entrevistas biográficas pertencem a OSP-BI; entrevistas utilizadas como dados de pesquisa empírica pertencem a OSP-RP. Textos de trabalho (working papers) podem integrar o catálogo de [preprints](pt-preprints.qmd). Consulte as [políticas](pt.qmd) sobre permissões e ética em entrevistas.
+Artigos de revisão sintetizam a literatura científica. Resenhas críticas examinam uma obra ou um conjunto delimitado de obras. Entrevistas biográficas pertencem a OSP-BI; entrevistas utilizadas como dados de pesquisa empírica pertencem a OSP-RP. Textos de trabalho (working papers) podem integrar o catálogo de [preprints](pt-preprints.qmd). Consulte as [políticas](pt.qmd) sobre permissões e ética em entrevistas.

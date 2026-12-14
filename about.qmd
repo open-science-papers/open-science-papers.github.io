@@ -13,11 +13,11 @@ Established in 2026, Open Science Papers promotes the dissemination, preservatio
 
 Academic freedom, free access, methodological rigor, respect for authorship, independent editorial decisions and transparent assessment guide our work.
 
-OSP is an independent initiative. Its institutional identity is distinct from the research institutions and funding agencies with which contributors may be affiliated.
+OSP is an independent initiative. OSP has its own institutional identity, separate from the research institutions and funding agencies affiliated with its contributors.
 
 ## Scope
 
-Mathematics, statistics, natural and agricultural sciences, humanities and interdisciplinary research are welcome within the [nine editorial collections](collections.qmd).
+The scope includes mathematics, statistics, natural and agricultural sciences, humanities and interdisciplinary research across the [nine editorial collections](collections.qmd).
 
 ## Infrastructure
 

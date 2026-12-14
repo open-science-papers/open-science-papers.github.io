@@ -15,14 +15,14 @@ Responsible for administration, infrastructure and institutional identity.
 
 ## Editorial Board
 
-The Board defines policies, appoints reviewers and makes editorial decisions. Membership requires express acceptance; names and affiliations are published with permission.
+The Board defines policies, appoints reviewers and makes editorial decisions. Members must expressly accept the invitation. Their names and affiliations are published with permission.
 
 - **Maicon Nardino** — Universidade Federal de Viçosa (UFV), Brazil.
 - **Rodrigo Barros Rocha** — Embrapa, Brazil.
 
 ## Reviewers
 
-Researchers are invited according to their expertise and availability. They provide reasoned reports. Editorial decisions remain with the Board. A Board member who reviews a contribution may not decide the same case; their report is identified as internal.
+Researchers are invited according to their expertise and availability. Reviewers provide reasoned reports to the Board, which makes editorial decisions. A Board member who reviews a contribution may not decide the same case; their report is identified as internal.
 
 ## Editorial independence
 

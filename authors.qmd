@@ -17,7 +17,7 @@ Open Science Papers (OSP) publishes independent, multidisciplinary scholarly con
 
 ## Templates and file preparation
 
-Word and LaTeX are equally accepted formats; format choice does not affect scientific assessment. Choose the version in the manuscript language and adapt headings and sections to the contribution. Editable templates are separate from formatting examples. The templates are available for consultation; final adoption remains subject to editorial approval.
+Authors may use Word or LaTeX. Both formats follow the same scientific assessment criteria. Choose the version in the manuscript language and adapt headings and sections to the contribution. Editable templates are separate from formatting examples. The templates are available for consultation; final adoption remains subject to editorial approval.
 
 ::: {.osp-grid}
 ::: {.osp-panel}
@@ -36,7 +36,7 @@ Word and LaTeX are equally accepted formats; format choice does not affect scien
 
 ## Collections and scientific organization
 
-Propose one [primary collection](collections.qmd). The following organization is guidance; a single Introduction, Methods, Results and Discussion (IMRaD) structure is not mandatory for all contributions.
+Propose one [primary collection](collections.qmd). Adapt the manuscript structure to the contribution. The table below gives suggestions for each collection, including work for which the IMRaD format is unsuitable.
 
 | Collection | Recommended elements |
 |---|---|
@@ -50,7 +50,7 @@ Propose one [primary collection](collections.qmd). The following organization is
 | OSP-ER — Educational Resources | Audience, learning objectives, content, activities and guidance for use. |
 | OSP-BK — Books & Monographs | Scope, audience, chapter organization, development, references and relevant materials. |
 
-For OSP-BI, intake depends on adoption of the F09 authorization form. Record permissions separately for identity, affiliation, recording, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires specific authorization. Signed records remain restricted. Interviews used as empirical research data belong in OSP-RP. See the [editorial policies](policies.qmd). Provide data, code and simulations when relevant to the contribution. Theoretical works and reviews should provide the evidence appropriate to their design.
+The interview authorization form must be adopted before submissions to OSP-BI can open. Record permissions separately for identity, affiliation, recording, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires specific authorization. Signed records remain restricted. Interviews used as empirical research data belong in OSP-RP. See the [editorial policies](policies.qmd). Provide data, code and simulations when relevant to the contribution. Theoretical works and reviews should provide the evidence appropriate to their nature.
 
 ## Manuscript formatting
 
@@ -92,7 +92,7 @@ In the recommended author–date system:
 
 ### Reference examples by output type
 
-The real examples below have traceable identifiers or sources. Schematic formats marked as templates must be completed with the details of the actual work used; they are not real references. In the reference list, record authors according to the chosen style; preferably identify all authors when feasible.
+The examples below include real references and reference templates. Replace the placeholders in each template with the details of the work consulted. In the reference list, record authors according to the chosen style; preferably identify all authors when feasible.
 
 **Journal article.** Benjamini, Y., & Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. *Journal of the Royal Statistical Society: Series B (Methodological), 57*(1), 289–300. <https://doi.org/10.1111/j.2517-6161.1995.tb02031.x>
 
@@ -150,7 +150,7 @@ Substantive AI use must identify the tool, purpose, scope and human verification
 
 After official opening, email [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com) with subject `OSP Submission — Short title`, proposed collection, contribution type and version. For Word, provide editable DOCX (an additional PDF if needed to check layout); for LaTeX, provide a compiled PDF and editable source ZIP, including the necessary bibliography and figures. Attach relevant supplements and declarations. A brief accompanying message may summarize the main contribution, related preprints or publications, and any special formatting or access needs. Disclose substantial overlap with previous work and explain the distinct contribution. Obtain necessary permissions for reused materials. The operational 20 MB limit per message concerns file transfer, not scholarly length; request named restricted transfer for larger files.
 
-Screening, technical verification and independent peer review are distinct procedures. The actual assessment mode will be identified according to the [editorial policies](policies.qmd). Release requires an editorial decision, final author approval, technical clearance and DOI registration. Preprint listing is a [separate workflow](preprints.qmd). Listing a preprint in OSP does not entail exclusivity, copyright transfer, editorial submission or a commitment to publish in OSP. Authors may submit the manuscript to any other journal of their choice without seeking OSP's permission, subject to the destination journal's preprint and submission policies and applicable rights and agreements. If the work is subsequently published, inform OSP of the publication DOI or URL so the bibliographic record can be updated.
+Screening, technical verification and independent peer review are distinct procedures. The actual assessment mode will be identified according to the [editorial policies](policies.qmd). Release requires an editorial decision, final author approval, technical clearance and DOI registration. Preprint listing is a [separate workflow](preprints.qmd). Authors may submit a preprint listed in OSP to any other journal without OSP's permission, subject to the destination journal's policies and applicable rights and agreements. Listing entails no exclusivity or transfer of copyright and constitutes neither an editorial submission nor a commitment to publish in OSP. See the [preprint policy](preprints.qmd) for details.
 
 ## Preparation checklist
 

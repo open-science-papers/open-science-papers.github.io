@@ -17,7 +17,7 @@ O Open Science Papers (OSP) publica contribuições científicas independentes e
 
 ## Modelos e preparação dos arquivos
 
-Word e LaTeX são formatos igualmente aceitos; a escolha do formato não influencia a avaliação científica. Escolha a versão no idioma do manuscrito e adapte os títulos e seções à contribuição. Os arquivos preenchíveis são separados dos exemplos de formatação. Os modelos estão disponíveis para consulta; a adoção definitiva permanece sujeita à aprovação editorial.
+Os autores podem utilizar Word ou LaTeX. Os critérios de avaliação científica são os mesmos para ambos os formatos. Escolha a versão no idioma do manuscrito e adapte os títulos e seções à contribuição. Os arquivos preenchíveis são separados dos exemplos de formatação. Os modelos estão disponíveis para consulta; a adoção definitiva permanece sujeita à aprovação editorial.
 
 ::: {.osp-grid}
 ::: {.osp-panel}
@@ -36,7 +36,7 @@ Word e LaTeX são formatos igualmente aceitos; a escolha do formato não influen
 
 ## Coleções e organização científica
 
-Indique uma [coleção principal](pt-colecoes.qmd). A organização abaixo é orientativa; não existe uma estrutura obrigatória de introdução, métodos, resultados e discussão (IMRaD) para todos os trabalhos.
+Indique uma [coleção principal](pt-colecoes.qmd). Adapte a estrutura do manuscrito à contribuição. A tabela apresenta sugestões para cada coleção, inclusive para trabalhos aos quais não se aplica a estrutura IMRaD (introdução, métodos, resultados e discussão).
 
 | Coleção | Elementos recomendados |
 |---|---|
@@ -50,7 +50,7 @@ Indique uma [coleção principal](pt-colecoes.qmd). A organização abaixo é or
 | OSP-ER — Recursos educacionais | Público, objetivos de aprendizagem, conteúdo, atividades e orientações de uso. |
 | OSP-BK — Livros e monografias | Escopo, público, organização em capítulos, desenvolvimento, referências e materiais pertinentes. |
 
-Para OSP-BI, a recepção depende da adoção do formulário de autorização F09. Registre separadamente as permissões para identidade, afiliação, gravação, transcrição, citações, fotografias, áudio e vídeo; eventual transcrição ou tradução por IA exige autorização específica. Os documentos assinados permanecem em acesso restrito. Entrevistas empregadas como dados de pesquisa empírica integram OSP-RP. Consulte as [políticas editoriais](pt.qmd). Forneça dados, códigos e simulações quando pertinentes à contribuição. Trabalhos teóricos e revisões devem apresentar as evidências adequadas ao seu desenho.
+A recepção de trabalhos na coleção OSP-BI depende da adoção do formulário de autorização de entrevistas. Registre separadamente as permissões para identidade, afiliação, gravação, transcrição, citações, fotografias, áudio e vídeo; eventual transcrição ou tradução por IA exige autorização específica. Os documentos assinados permanecem em acesso restrito. Entrevistas empregadas como dados de pesquisa empírica integram OSP-RP. Consulte as [políticas editoriais](pt.qmd). Forneça dados, códigos e simulações quando pertinentes à contribuição. Trabalhos teóricos e revisões devem apresentar fundamentação adequada à sua natureza.
 
 ## Formatação do manuscrito
 
@@ -92,7 +92,7 @@ No padrão autor-data recomendado:
 
 ### Exemplos de referências por tipo de produção
 
-Os exemplos reais abaixo possuem identificadores ou fontes consultáveis. Os formatos esquemáticos, identificados como modelos, devem ser preenchidos com os dados da obra efetivamente utilizada; não são referências reais. Na lista final, registre os autores conforme o estilo escolhido; preferencialmente, identifique todos quando viável.
+Os exemplos a seguir incluem referências reais e modelos de preenchimento. Preencha os modelos com os dados da obra consultada. Na lista final, registre os autores conforme o estilo escolhido; preferencialmente, identifique todos quando viável.
 
 **Artigo de periódico.** Benjamini, Y., & Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. *Journal of the Royal Statistical Society: Series B (Methodological), 57*(1), 289–300. <https://doi.org/10.1111/j.2517-6161.1995.tb02031.x>
 
@@ -150,7 +150,7 @@ O uso substantivo de IA deve identificar ferramenta, finalidade, alcance e verif
 
 Após a abertura oficial, envie a mensagem para [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com), com assunto `OSP Submission — Título curto`, coleção proposta, tipo de contribuição e versão. Para Word, envie DOCX editável (PDF adicional se necessário para conferir a apresentação); para LaTeX, PDF compilado e ZIP das fontes editáveis, incluindo bibliografia e figuras necessárias. Anexe suplementos e declarações pertinentes. Uma breve mensagem de apresentação pode sintetizar a contribuição principal, preprints ou publicações relacionados e eventuais necessidades especiais de formatação ou acesso. Informe sobreposição substantiva com trabalhos anteriores e esclareça a contribuição distinta. Obtenha as permissões necessárias para reutilização de materiais. O limite operacional de 20 MB por mensagem refere-se ao transporte de arquivos, não à extensão científica; para arquivos maiores, solicite transferência nominal restrita.
 
-A triagem, a verificação técnica e a revisão independente são procedimentos distintos. A modalidade efetivamente realizada será identificada conforme as [políticas editoriais](pt.qmd). A liberação requer decisão editorial, aprovação final autoral, conferência técnica e registro do DOI. A listagem de preprints é um [fluxo separado](pt-preprints.qmd). A listagem de um preprint no OSP não implica exclusividade, transferência de direitos autorais, submissão editorial ou compromisso de publicação no OSP. Os autores podem submeter o manuscrito a qualquer outro periódico de sua escolha, sem necessidade de autorização do OSP, observadas as políticas de preprints e submissão do periódico de destino e os direitos e acordos aplicáveis. Caso o trabalho seja publicado posteriormente, informe ao OSP o DOI ou a URL da publicação para atualização do registro bibliográfico.
+A triagem, a verificação técnica e a revisão independente são procedimentos distintos. A modalidade efetivamente realizada será identificada conforme as [políticas editoriais](pt.qmd). A liberação requer decisão editorial, aprovação final autoral, conferência técnica e registro do DOI. A listagem de preprints é um [fluxo separado](pt-preprints.qmd). Os autores podem submeter um preprint listado no OSP a qualquer outro periódico, sem autorização do OSP, respeitadas as políticas do periódico de destino e os direitos e acordos aplicáveis. A inclusão no catálogo não implica exclusividade ou transferência de direitos autorais nem constitui submissão editorial ou compromisso de publicação no OSP. Consulte a [política de preprints](pt-preprints.qmd).
 
 ## Checklist de preparação
 
