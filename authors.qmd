@@ -17,7 +17,7 @@ Open Science Papers (OSP) publishes independent, multidisciplinary scholarly con
 
 ## Templates and file preparation
 
-Word and LaTeX templates serve the same editorial purpose. Choose the version in the manuscript language and adapt headings and sections to the contribution. Editable templates are separate from formatting examples. The rc3 templates are available for consultation; final adoption remains subject to editorial approval.
+Word and LaTeX are equally accepted formats; format choice does not affect scientific assessment. Choose the version in the manuscript language and adapt headings and sections to the contribution. Editable templates are separate from formatting examples. The rc3 templates are available for consultation; final adoption remains subject to editorial approval.
 
 ::: {.osp-grid}
 ::: {.osp-panel}
@@ -36,7 +36,7 @@ Word and LaTeX templates serve the same editorial purpose. Choose the version in
 
 ## Collections and scientific organization
 
-Propose one [primary collection](collections.qmd). The following organization is guidance; a single IMRaD structure is not mandatory for all contributions.
+Propose one [primary collection](collections.qmd). The following organization is guidance; a single Introduction, Methods, Results and Discussion (IMRaD) structure is not mandatory for all contributions.
 
 | Collection | Recommended elements |
 |---|---|
@@ -50,7 +50,7 @@ Propose one [primary collection](collections.qmd). The following organization is
 | OSP-ER — Educational Resources | Audience, learning objectives, content, activities and guidance for use. |
 | OSP-BK — Books & Monographs | Scope, audience, chapter organization, development, references and relevant materials. |
 
-For OSP-BI, intake depends on adoption of the F09 authorization form. Record permissions separately for identity, affiliation, recording, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires specific authorization. Signed records remain restricted. Interviews used as empirical research data belong in OSP-RP. See the [editorial policies](policies.qmd). Data, scripts and simulations are relevant only when they support the contribution; theoretical works and reviews need not create nonexistent materials.
+For OSP-BI, intake depends on adoption of the F09 authorization form. Record permissions separately for identity, affiliation, recording, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires specific authorization. Signed records remain restricted. Interviews used as empirical research data belong in OSP-RP. See the [editorial policies](policies.qmd). Provide data, code and simulations when relevant to the contribution. Theoretical works and reviews should provide the evidence appropriate to their design.
 
 ## Manuscript formatting
 
@@ -74,28 +74,90 @@ Preserve the template identity without assigning an OSP publication code, public
 - Number figures, cite them in the text and place self-contained captions below. Prefer vector files for plots and diagrams; use raster images of adequate resolution at their final size (300 dpi as a practical reference). Include alternative text or an equivalent description and do not rely solely on color to communicate differences.
 - Place figures and tables near their first mention when this aids reading. Supply original editable or high-quality files where relevant.
 
-## References and supplementary materials
+## Citations and references
 
-Check correspondence between citations and references and the accuracy of authors, titles, dates and identifiers. Cite datasets, software and versions used. Identify supplementary materials in the text and provide clearly organized files. Extended proofs, additional results, data and code may be placed in supplements when this preserves the intelligibility of the main text. Include reproduction instructions and access restrictions where applicable. Do not send credentials, identifiable data or private materials through public channels.
+OSP recommends an author–date system, with references alphabetized by first-author surname or responsible institution. Other consistent scholarly styles are accepted. Use the same style throughout the manuscript and check correspondence between citations and references. Preserve titles in their original language, author order, and the details of the edition or version actually consulted. Present the DOI as a link `https://doi.org/...` when available; otherwise use the appropriate persistent identifier or URL.
+
+### In-text citations
+
+In the recommended author–date system:
+
+- One author: Wickham (2016) or (Wickham, 2016).
+- Two authors: Benjamini and Hochberg (1995) or (Benjamini and Hochberg, 1995).
+- Three or more authors: Surname et al. (Year) or (Surname et al., Year).
+- Institutional author: World Health Organization (2024) or (World Health Organization, 2024). An abbreviation may be used after definition, consistently.
+- Multiple works in one citation: (Benjamini and Hochberg, 1995; Wickham, 2016). Separate works by semicolons and use a consistent order.
+- Works by the same author(s) in the same year: add letters (2024a, 2024b) to the citations and corresponding references according to the chosen ordering.
+- Direct quotation: also give a page, section, paragraph or other available locator, e.g. (Surname, Year, p. 42). Use quotation marks or a block quotation as appropriate and respect copyright. Attribute paraphrased ideas to their sources.
+
+### Reference examples by output type
+
+The real examples below have traceable identifiers or sources. Schematic formats marked as templates must be completed with the details of the actual work used; they are not real references. In the reference list, record authors according to the chosen style; preferably identify all authors when feasible.
+
+**Journal article.** Benjamini, Y., & Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. *Journal of the Royal Statistical Society: Series B (Methodological), 57*(1), 289–300. <https://doi.org/10.1111/j.2517-6161.1995.tb02031.x>
+
+Include volume, issue when applicable, and pages or article number.
+
+**Book or monograph.** Wickham, H. (2016). *ggplot2: Elegant graphics for data analysis* (2nd ed.). Springer. <https://doi.org/10.1007/978-3-319-24277-4>
+
+Include the edition when relevant, publisher and DOI if available.
+
+**Book chapter.** **Template:** Surname, I. (Year). Chapter title. In I. Surname (Ed.), *Book title* (pp. xx–yy). Publisher. DOI or URL.
+
+**Master’s thesis or doctoral dissertation.** **Template:** Surname, I. (Year). *Title* [Master’s thesis or doctoral dissertation, institution]. Repository. DOI or URL.
+
+**Conference proceedings paper.** **Template:** Surname, I. (Year). Paper title. In *Proceedings title* (pp. xx–yy). Publisher or organizing body. DOI or URL.
+
+**Technical or institutional report.** World Health Organization. (2024). *World health statistics 2024: Monitoring health for the SDGs, Sustainable Development Goals*. <https://www.who.int/publications/i/item/9789240094703/>
+
+Also include the report number or series when available.
+
+**Dataset.** Fisher, R. (1936). *Iris* [Dataset]. UCI Machine Learning Repository. <https://doi.org/10.24432/C56C76>
+
+Include the version if identified and the repository; cite the data used, not merely the article describing them.
+
+**Software or computational package.** Gommers, R., et al. (2024). *scipy/scipy: SciPy 1.13.1* (v1.13.1) [Software]. Zenodo. <https://doi.org/10.5281/zenodo.11255513>
+
+Use the developers’ recommended citation and record the version used. Authorship is abbreviated here to illustrate a record with many authors; expand it according to the chosen style.
+
+**Preprint.** Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). *Attention is all you need* [Preprint, v1]. arXiv. <https://arxiv.org/abs/1706.03762v1>
+
+Identify the version consulted; if subsequently published, cite the corresponding publication when it is the source used.
+
+**Web page or online document.** **Template:** Author or institution (Year or n.d.). *Page title*. Site name (if distinct from the author). URL. Include the access date when content is mutable or lacks a stable version.
+
+**Published interview or audiovisual material.** **Template:** Author or responsible creator (Year). *Title* [Interview, video or audio]. Repository or outlet. DOI or URL. Identify participant roles and dates where relevant.
+
+**Technical standard or normative document.** **Template:** Responsible body (Year). *Standard title* (number, edition or version). URL or DOI when available.
+
+**Publication in OSP.** **Template:** Author(s). (Year). *Title* (version). Open Science Papers, actually assigned editorial code. DOI of the published version. This template applies to editorial collections; listed-only preprints are cited through their original record.
+
+### Bibliographic integrity
+
+Check original records and identifiers before submission; do not invent references, DOIs, page ranges, dates or authors. Avoid duplicates, unnecessary secondary citations and references not consulted. When citing a secondary source because the original could not be consulted, make this explicit. For non-public materials, respect permission, confidentiality and ethics; personal communications must not be presented as publicly retrievable sources. Cite data and software in the version used; [DataCite](https://datacite-metadata-schema.readthedocs.io/en/4.6/introduction/citation/) provides additional guidance.
+
+## Supplementary materials
+
+Identify each supplement in the text and organize files by content and version. Extended proofs, additional results, data and code may be placed in supplements when this preserves the intelligibility of the main text. Include reproduction instructions, provenance, license and access restrictions where applicable. Do not send credentials, identifiable data or private materials through public channels.
 
 ## Author declarations
 
-Include, as appropriate to the contribution, authorship and contributions (CRediT is an option), funding, competing interests, ethics and consent, data and code availability, third-party rights, proposed license (CC BY 4.0 is preferred for texts where rights permit), substantive AI use and acknowledgments. Where an item does not apply, state this truthfully. All authors must agree to submission and approve the final version.
+Identify all authors and their contributions (CRediT is an option). Report funding, competing interests, ethics and consent, data and code availability, third-party rights, proposed license (CC BY 4.0 is preferred for texts where rights permit), substantive AI use and acknowledgments, as applicable. Where an item does not apply, state this explicitly when needed; report no funding or no competing interests only if true. All authors must agree to submission and approve the final version.
 
 Substantive AI use must identify the tool, purpose, scope and human verification. Editorial AI assistance requires express and informed authorization from all authors for each version before processing, subject to the tool and privacy conditions. Humans remain responsible for authorship, assessment and editorial decisions. See the [editorial policies](policies.qmd) for the full rules.
 
 ## Submission and editorial assessment
 
-**Submissions are closed.** After official opening, email [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com) with subject `OSP Submission — Short title`, proposed collection, contribution type and version. For Word, provide editable DOCX (an additional PDF if needed to check layout); for LaTeX, provide a compiled PDF and editable source ZIP, including the necessary bibliography and figures. Attach relevant supplements and declarations. The operational 20 MB limit per message concerns file transfer, not scholarly length; request named restricted transfer for larger files. While intake remains closed, send inquiries only.
+After official opening, email [open.science.papers@gmail.com](mailto:open.science.papers@gmail.com) with subject `OSP Submission — Short title`, proposed collection, contribution type and version. For Word, provide editable DOCX (an additional PDF if needed to check layout); for LaTeX, provide a compiled PDF and editable source ZIP, including the necessary bibliography and figures. Attach relevant supplements and declarations. A brief accompanying message may summarize the main contribution, related preprints or publications, and any special formatting or access needs. Disclose substantial overlap with previous work and explain the distinct contribution. Obtain necessary permissions for reused materials. The operational 20 MB limit per message concerns file transfer, not scholarly length; request named restricted transfer for larger files.
 
 Screening, technical verification and independent peer review are distinct procedures. The actual assessment mode will be identified according to the [editorial policies](policies.qmd). Release requires an editorial decision, final author approval, technical clearance and DOI registration. Preprint listing is a [separate workflow](preprints.qmd).
 
 ## Preparation checklist
 
-- [ ] Proposed collection, title, authors, affiliations, corresponding author, abstract and keywords.
-- [ ] Structure, notation, equations, figures, tables and references checked.
-- [ ] Truthful declarations, permissions and author agreement recorded.
-- [ ] Editable sources and relevant supplements organized; access and licenses identified.
+- [ ] Proposed collection, contribution type, manuscript version, title, authors, authorized affiliations, ORCID when available, corresponding author, abstract and keywords.
+- [ ] Structure, notation, equations, figures, tables, captions, alternative descriptions and citations checked; every reference matches its source.
+- [ ] Truthful funding, conflicts, ethics, AI use, data/code availability and license declarations; permissions and author agreement recorded.
+- [ ] Editable sources, required PDF for LaTeX and relevant supplements organized; access and licenses identified. Related work and preprints disclosed where pertinent.
 - [ ] Files checked, with no residual examples or invented editorial identifiers.
 
 ## Contact

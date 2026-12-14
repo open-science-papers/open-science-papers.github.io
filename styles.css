@@ -75,3 +75,15 @@ h1,h2,h3 { color:var(--osp-ink); } a { color:#11675d; }
 /* Direct language switch: independent of dropdown JavaScript. */
 .navbar .osp-lang-switch {border:1px solid #ffffff70;border-radius:4px;padding:.35rem .8rem!important;white-space:nowrap;display:inline-block;}
 .navbar .osp-lang-switch:hover,.navbar .osp-lang-switch:focus-visible {background:#ffffff20;color:#fff!important;}
+
+/* Authors2: justified continuous prose; retain natural alignment of interface elements. */
+@media (min-width: 700px) {
+  main.content > p, main.content > section > p, main.content section section > p, main.content .osp-home-copy > p { text-align:justify; hyphens:auto; }
+  main.content p:has(> a.osp-language), main.content .osp-panel p, main.content .callout p, main.content .osp-record p { text-align:start; hyphens:manual; }
+  main.content p a { overflow-wrap:anywhere; }
+}
+@media (max-width: 699px) { main.content p { text-align:start; } }
+
+/* Bibliographic examples retain natural spacing and readable persistent links. */
+main.content section[id^="reference-examples"] > p:not(:first-of-type),
+main.content section[id^="exemplos-de-refer"] > p:not(:first-of-type) {text-align:start;hyphens:manual;}
