@@ -34,7 +34,7 @@ Methods, models, estimators, inferential procedures, algorithms and optimization
 ::: {.osp-panel}
 ### Review Articles
 
-`OpenSci-RV`
+`OpenSci-RA`
 
 Critical syntheses of the scientific literature.
 :::
@@ -69,7 +69,7 @@ Scholarly teaching and learning resources.
 ::: {.osp-panel}
 ### Books & Monographs
 
-`OpenSci-BK`
+`OpenSci-BM`
 
 Scholarly books, monographs, treatises and reference works.
 :::
