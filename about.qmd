@@ -13,7 +13,7 @@ Established in 2026, Open Science Papers promotes the dissemination, preservatio
 
 Academic freedom, free access, methodological rigor, respect for authorship, independent editorial decisions and transparent assessment guide our work.
 
-OpenSci is an independent initiative. OpenSci has its own institutional identity, separate from the research institutions and funding agencies affiliated with its contributors.
+OpenSci is an independent initiative with its own institutional identity, separate from the research institutions and funding agencies affiliated with its contributors.
 
 ## Scope
 
