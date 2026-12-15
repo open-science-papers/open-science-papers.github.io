@@ -52,6 +52,8 @@ Propose one [primary collection](collections.qmd) and adapt the manuscript struc
 
 The interview authorization form must be adopted before submissions to OpenSci-BI can open. Record permissions separately for identity, affiliation, recording, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires specific authorization. Signed records remain restricted. Interviews used as empirical research data belong in OpenSci-RP. See the [editorial policies](policies.qmd). Provide data, code and simulations when relevant to the contribution. Theoretical works and reviews should provide the evidence appropriate to their nature.
 
+Rights holders retain copyright. Publication of texts under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) requires non-exclusive permission. Interviewees may choose interviewer-only or shared authorship, subject to authorship criteria. Written approval of the final version and licensing of contributions is required before publication. Photographs and documents require individual permission; materials excluded from the general license are identified in captions.
+
 ## Manuscript formatting
 
 | Element | Recommended standard |
@@ -142,7 +144,7 @@ Identify each supplement in the text and organize files by content and version. 
 
 ## Author declarations
 
-Identify all authors and provide the individual CRediT contribution statement. Report funding, competing interests, ethics and consent, data and code availability, third-party rights, proposed license (CC BY 4.0 is preferred for texts where rights permit), substantive AI use and acknowledgments, as applicable. Where an item does not apply, state this explicitly when needed; report no funding or no competing interests only if true. All authors must agree to submission and approve the final version.
+Identify all authors and provide the individual CRediT contribution statement. Report funding, competing interests, ethics and consent, data and code availability, third-party rights, permission for non-exclusive publication of texts under CC BY 4.0, with identified third-party exceptions, substantive AI use and acknowledgments, as applicable. Where an item does not apply, state this explicitly when needed; report no funding or no competing interests only if true. All authors must agree to submission and approve the final version.
 
 Substantive AI use must identify the tool, purpose, scope and human verification. Editorial AI assistance requires express and informed authorization from all authors for each version before processing, subject to the tool and privacy conditions. Humans remain responsible for authorship, assessment and editorial decisions. See the [editorial policies](policies.qmd) for the full rules.
 
