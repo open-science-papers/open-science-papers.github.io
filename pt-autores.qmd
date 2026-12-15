@@ -52,6 +52,8 @@ Indique uma [coleção principal](pt-colecoes.qmd). Adapte a estrutura do manusc
 
 A recepção de trabalhos na coleção OpenSci-BI depende da adoção do formulário de autorização de entrevistas. Registre separadamente as permissões para identidade, afiliação, gravação, transcrição, citações, fotografias, áudio e vídeo; eventual transcrição ou tradução por IA exige autorização específica. Os documentos assinados permanecem em acesso restrito. Entrevistas empregadas como dados de pesquisa empírica integram OpenSci-RP. Consulte as [políticas editoriais](pt.qmd). Forneça dados, códigos e simulações quando pertinentes à contribuição. Trabalhos teóricos e revisões devem apresentar fundamentação adequada à sua natureza.
 
+Os titulares conservam os direitos autorais. A publicação de textos sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) depende de autorização não exclusiva. Nas entrevistas, o entrevistado poderá optar por autoria do entrevistador ou compartilhada, observados os critérios autorais. A versão final e o licenciamento das contribuições devem ser aprovados por escrito antes da publicação. Fotografias e documentos exigem autorização individual; materiais excluídos da licença geral serão identificados nas legendas.
+
 ## Formatação do manuscrito
 
 | Elemento | Padrão recomendado |
@@ -142,7 +144,7 @@ Identifique cada suplemento no texto e organize os arquivos por conteúdo e vers
 
 ## Declarações dos autores
 
-Identifique todos os autores e apresente a declaração individual de contribuições CRediT. Informe financiamento, conflitos de interesse, ética e consentimento, disponibilidade de dados e código, direitos de terceiros, licença proposta (CC BY 4.0 é preferencial para textos quando os direitos permitirem), uso substantivo de IA e agradecimentos, conforme aplicável. Quando um item não se aplicar, indique isso expressamente quando necessário; declare ausência de financiamento ou de conflitos somente quando verdadeira. Todos os autores devem concordar com a submissão e aprovar a versão final.
+Identifique todos os autores e apresente a declaração individual de contribuições CRediT. Informe financiamento, conflitos de interesse, ética e consentimento, disponibilidade de dados e código, direitos de terceiros, autorização de publicação não exclusiva sob CC BY 4.0 para textos, com exceções de terceiros identificadas, uso substantivo de IA e agradecimentos, conforme aplicável. Quando um item não se aplicar, indique isso expressamente quando necessário; declare ausência de financiamento ou de conflitos somente quando verdadeira. Todos os autores devem concordar com a submissão e aprovar a versão final.
 
 O uso substantivo de IA deve identificar ferramenta, finalidade, alcance e verificação humana. A assistência editorial por IA depende de autorização expressa e informada de todos os autores para cada versão, antes do processamento, conforme as condições de privacidade e da ferramenta. Pessoas permanecem responsáveis pela autoria, avaliação e decisão editorial. Consulte as [políticas editoriais](pt.qmd) para as regras completas.
 
