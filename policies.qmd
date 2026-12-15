@@ -39,7 +39,7 @@ Each editorial publication will include a contribution statement for every autho
 
 ## Interviews
 
-OpenSci-BI requires adoption of the interview authorization form before submissions open. Record specific permissions for identity, affiliation, recordings, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires separate permission. Interviewees may check transcripts and factual quotations; authors retain responsibility for analysis and authorship. Store permissions and non-public material under restricted access. Editorial permission is separate from lawful data processing and applicable research ethics approval. Empirical research interviews belong in OpenSci-RP.
+OpenSci-BI permits interviewer-only authorship or shared authorship with the interviewee, subject to the interviewee's preference, substantial intellectual contribution, review, final approval and acceptance of authorship responsibilities. Bibliographic authorship and copyright ownership are distinct. Before publication, all relevant rights holders must approve the final version and provide written permission for non-exclusive publication and licensing of their textual contributions under CC BY 4.0. Interviewees may withdraw permission before publication; subsequent corrections or withdrawals follow editorial policy and applicable law without retroactively revoking a valid license. Editorial assessment and decisions must be independent when a participant serves on the editorial team. Record separate permissions for identity, affiliation, recording, transcription, quotations, photographs, audio and video; AI-assisted transcription or translation requires specific permission. Keep authorizations and non-public materials restricted. Editorial permission does not replace the lawful basis for data processing or applicable ethics approval. Empirical research interviews belong in OpenSci-RP. Opening submissions depends on validation of these procedures and forms.
 
 ## Artificial intelligence
 
@@ -51,7 +51,9 @@ Before processing confidential material, verify the tool’s retention, training
 
 Before receiving submissions or activating portal analytics, OpenSci will identify the data controller and publish its privacy notice. Confidential files and signed authorizations remain restricted. Contact OpenSci for privacy requests. See [usage statistics](statistics.qmd) for aggregate measurement.
 
-OpenSci charges no submission or publication fees and requires no copyright transfer. Each publication identifies its license; CC BY 4.0 is preferred for texts where rights permit, with suitable licenses for data and software. Respect third-party rights and any restrictions.
+OpenSci follows a Diamond Open Access model, with immediate access and no submission or publication fees. Authors and other legitimate rights holders retain copyright; the journal receives non-exclusive permission for first publication, dissemination, distribution and preservation. Texts are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with rights holders' permission. Reuse, translation and adaptation, including commercial use, require appropriate attribution, license identification and indication of changes. The license is irrevocable for compliant uses. Applicable moral, image, privacy and other rights must be respected. Data and software receive appropriate licenses. Repository deposits are permitted subject to third-party rights.
+
+Photographs and historical documents require verification of ownership, credit, image rights and use conditions. Possession of a copy does not establish copyright ownership. Third-party materials authorized only for this publication are expressly excluded from the general license in their captions. Materials without documented permission or other applicable legal basis will not be published. Trademarks and visual identity are treated separately.
 
 ## Complaints and appeals
 
